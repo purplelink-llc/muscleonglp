@@ -119,6 +119,16 @@
   ],
   "ozempic-vs-mounjaro-vs-zepbound-muscle": [
     {
+      "date": "2026-11-30",
+      "title": "Deep Learning CT Body Composition Reveals Preferential Visceral Adipose Loss After Metabolic and Bariatric Surgery Versus Incretin-Based Therapy.",
+      "venue": "Obesity surgery",
+      "is_preprint": false,
+      "pub_date": "2026-11-30",
+      "url": "https://doi.org/10.1007/s11695-026-09069-3",
+      "summary": "This retrospective exploratory study used deep-learning CT body composition analysis to compare tissue-specific changes in 46 patients (12 on incretin-based therapy, 34 after metabolic/bariatric surgery) over up to 90 months. Metabolic/bariatric surgery was associated with greater reductions in visceral adipose tissue area and VAT:SAT ratio than incretin-based therapy, though these differences were attenuated after adjusting for total weight loss. Longitudinal analyses showed more rapid fat loss after surgery but no significant differences in skeletal muscle trajectories between the two groups. The authors note the small sample size and retrospective design as key limitations.",
+      "why": "The finding that skeletal muscle trajectories did not differ significantly between surgical and GLP-1-based weight loss is directly relevant to understanding muscle preservation across major weight-loss modalities."
+    },
+    {
       "date": "2026-11-02",
       "title": "Real-world effectiveness of 6-month tirzepatide therapy on body weight and composition in adults with overweight and obesity.",
       "venue": "Journal of diabetes and its complications",
@@ -275,6 +285,18 @@
       "url": "https://doi.org/10.1016/j.joca.2026.11.011",
       "summary": "This narrative review examines the musculoskeletal and nutritional implications of GLP-1 therapy in the context of knee osteoarthritis. It highlights that weight loss with these agents carries risks of muscle and bone loss and malnutrition, and argues that success should be judged by improvements in physical function, body composition, and musculoskeletal health rather than weight loss magnitude alone. The authors call for combining pharmacotherapy with evidence-based nutrition and exercise strategies.",
       "why": "The review directly addresses muscle and bone loss as inadvertent consequences of GLP-1-driven weight loss and frames exercise and nutrition as essential co-interventions."
+    }
+  ],
+  "ozempic-type-2-diabetes-muscle": [
+    {
+      "date": "2026-11-30",
+      "title": "Complementary Metabolic Effects of Exercise and GLP-1-Based Pharmacotherapy in Type 2 Diabetes: A Systematic Review and Multilevel Meta-Analysis.",
+      "venue": "Diabetes, obesity & metabolism",
+      "is_preprint": false,
+      "pub_date": "2026-11-23",
+      "url": "https://doi.org/10.1111/dom.71574",
+      "summary": "This systematic review and multilevel meta-analysis of 23 studies examined the effects of adding exercise to GLP-1-based pharmacotherapy, and vice versa, in people with type 2 diabetes. Adding exercise to drug therapy reduced HbA1c, fasting glucose, total cholesterol, and triglycerides; adding drug therapy to exercise-incorporating care reduced HbA1c, fasting glucose, body weight, and waist circumference. The authors note that body composition and tolerability require monitoring, and that optimal dosing and synergy between exercise and drug therapy remain unproven. Exercise adherence was seldom quantified across included studies.",
+      "why": "This meta-analysis directly addresses the combination of exercise and GLP-1-based therapy, with body composition and cardiometabolic outcomes relevant to people trying to preserve lean mass during pharmacological weight loss."
     }
   ]
 }
