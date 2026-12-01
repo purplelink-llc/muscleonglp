@@ -145,6 +145,12 @@ export const PRODUCTS = {
     title: "GLP-1 & Muscle: Research Review, October 2026",
     file: "research-review-2026-10.pdf",
   },
+  "research-review-2026-11": {
+    envKey: "STRIPE_PRICE_RESEARCH_REVIEW_2026_11",
+    successPath: "/success/research-review-2026-11/",
+    title: "GLP-1 & Muscle: Research Review, November 2026",
+    file: "research-review-2026-11.pdf",
+  },
 };
 
 /**
