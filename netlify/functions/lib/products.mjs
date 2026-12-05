@@ -24,6 +24,7 @@
  */
 export const PRODUCTS = {
   "muscleonglp-guide": {
+    displayPrice: 19, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     envKey: "STRIPE_PRICE_MUSCLEONGLP_GUIDE",
     successPath: "/success/",
     title: "Preserving Lean Mass on GLP-1 Therapy",
@@ -31,7 +32,7 @@ export const PRODUCTS = {
     bonus: "creatine-glp1",
   },
   // The Complete Pack: the main guide + all four companion guides merged into
-  // one 60-page PDF. A distinct product with its own Stripe Price and its own
+  // one 78-page PDF. A distinct product with its own Stripe Price and its own
   // merged file, so it rides the exact same single-file download/webhook path
   // as every other product (no multi-file fulfillment code). This is the
   // headline "best value" tier — it lifts the typical order from the $5 main
@@ -41,6 +42,7 @@ export const PRODUCTS = {
   // pack was strictly worse than buying à la carte under this promo, which
   // made the "best value" badge false.
   "complete-pack": {
+    displayPrice: 29, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     envKey: "STRIPE_PRICE_COMPLETE_PACK",
     successPath: "/success/complete-pack/",
     title: "The Complete GLP-1 Muscle Pack",
@@ -54,6 +56,7 @@ export const PRODUCTS = {
   // because download.mjs needs its file key, and because one real order for
   // it exists (2026-08-31) whose link must keep working.
   "protein-playbook": {
+    displayPrice: 5, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     envKey: "STRIPE_PRICE_PROTEIN_PLAYBOOK",
     successPath: "/success/protein-playbook/",
     title: "The Protein Playbook",
@@ -61,6 +64,7 @@ export const PRODUCTS = {
     bonus: "creatine-glp1",
   },
   "creatine-glp1": {
+    displayPrice: 5, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     envKey: "STRIPE_PRICE_CREATINE_GLP1",
     successPath: "/success/creatine-glp1/",
     title: "Creatine on a GLP-1",
@@ -69,6 +73,7 @@ export const PRODUCTS = {
     bonus: "no-gym-plan",
   },
   "no-gym-plan": {
+    displayPrice: 5, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     envKey: "STRIPE_PRICE_NO_GYM_PLAN",
     successPath: "/success/no-gym-plan/",
     title: "The No-Gym Plan",
@@ -76,6 +81,7 @@ export const PRODUCTS = {
     bonus: "creatine-glp1",
   },
   "off-ramp": {
+    displayPrice: 5, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     envKey: "STRIPE_PRICE_OFF_RAMP",
     successPath: "/success/off-ramp/",
     title: "The GLP-1 Off-Ramp",
@@ -83,9 +89,10 @@ export const PRODUCTS = {
     bonus: "creatine-glp1",
   },
   // The "template tier" ($12-$19): printable/guided PDFs that fill the gap
-  // between the $9 Complete Pack and nothing above it. Same single-file
+  // between the $29 Complete Pack and the $39 bundle. Same single-file
   // download/webhook path as every other product.
   "tracker": {
+    displayPrice: 9, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     envKey: "STRIPE_PRICE_TRACKER",
     successPath: "/success/tracker/",
     title: "The Muscle-on-GLP-1 Tracker",
@@ -93,6 +100,7 @@ export const PRODUCTS = {
     bonus: "creatine-glp1",
   },
   "workbook": {
+    displayPrice: 19, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     envKey: "STRIPE_PRICE_WORKBOOK",
     successPath: "/success/workbook/",
     title: "The Muscle-on-GLP-1 Workbook",
@@ -104,6 +112,7 @@ export const PRODUCTS = {
   // week 1, charts). Priced inline (`amount`/`name`, Checkout price_data), so it
   // needs no Stripe dashboard Price. `type` is the file's MIME type for download.mjs.
   "tracker-sheet": {
+    displayPrice: 12, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     amount: 1200,
     name: "The Muscle-on-GLP-1 Tracker, spreadsheet edition",
     successPath: "/success/tracker-sheet/",
@@ -119,6 +128,7 @@ export const PRODUCTS = {
   // upload it as `file` before the bundle is advertised. No bonus: it already
   // holds everything but the research reviews.
   "everything-bundle": {
+    displayPrice: 39, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     amount: 3900,
     name: "The Lift While You Lose Everything Bundle",
     successPath: "/success/everything-bundle/",
@@ -127,6 +137,7 @@ export const PRODUCTS = {
     type: "application/zip",
   },
   "research-review-2026-08": {
+    displayPrice: 5, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     envKey: "STRIPE_PRICE_RESEARCH_REVIEW_2026_08",
     successPath: "/success/research-review-2026-08/",
     title: "GLP-1 & Muscle: Research Review, August 2026",
@@ -134,18 +145,21 @@ export const PRODUCTS = {
     bonus: "creatine-glp1",
   },
   "research-review-2026-09": {
+    displayPrice: 5, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     envKey: "STRIPE_PRICE_RESEARCH_REVIEW_2026_09",
     successPath: "/success/research-review-2026-09/",
     title: "GLP-1 & Muscle: Research Review, September 2026",
     file: "research-review-2026-09.pdf",
   },
   "research-review-2026-10": {
+    displayPrice: 5, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     envKey: "STRIPE_PRICE_RESEARCH_REVIEW_2026_10",
     successPath: "/success/research-review-2026-10/",
     title: "GLP-1 & Muscle: Research Review, October 2026",
     file: "research-review-2026-10.pdf",
   },
   "research-review-2026-11": {
+    displayPrice: 5, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     envKey: "STRIPE_PRICE_RESEARCH_REVIEW_2026_11",
     successPath: "/success/research-review-2026-11/",
     title: "GLP-1 & Muscle: Research Review, November 2026",
