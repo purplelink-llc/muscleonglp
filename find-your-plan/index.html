@@ -159,7 +159,7 @@
             </button>
             <button type="button" class="fyp-option" data-q="q2" data-value="stopping_soon">
               <span class="fyp-option-t">Planning to stop soon</span>
-              <span class="fyp-option-s">Tapering off before long</span>
+              <span class="fyp-option-s">With my prescriber, in the next few months</span>
             </button>
             <button type="button" class="fyp-option" data-q="q2" data-value="stopped">
               <span class="fyp-option-t">Already stopped</span>
@@ -196,14 +196,14 @@
         <noscript>
           <div class="fyp-noscript">
             <p>This guided tool needs JavaScript. You can still find your next step from these pages:</p>
-            <p><a href="/guides/">Browse the mini-guides</a>, each covering one problem, or read the <a href="/#faq">frequently asked questions</a>. If you are coming off the medication, start with <a href="/guides/off-ramp/">The GLP-1 Off-Ramp</a>. For protein, use the <a href="/protein-calculator/">calorie, protein and macro calculator</a>. The full system is the <a href="/#pricing">$19 handbook</a>.</p>
+            <p><a href="/guides/">Browse the mini-guides</a>, each covering one problem, or read the <a href="/#faq">frequently asked questions</a>. If you and your prescriber have decided to stop, start with <a href="/guides/off-ramp/">The GLP-1 Off-Ramp</a>. For protein, use the <a href="/protein-calculator/">calorie, protein and macro calculator</a>. The full system is the <a href="/#pricing">$19 handbook</a>.</p>
           </div>
         </noscript>
       </div>
 
       <div class="article" style="margin-top:40px">
         <h2>Why two questions is enough</h2>
-        <p>Muscle preservation on a GLP-1 comes down to the same short list for almost everyone: enough protein, resistance training, and a plan for the day you come off. What changes is the emphasis. Someone losing weight quickly needs to lock in protein before the muscle goes with the fat. Someone tapering off needs a maintenance reserve, because about two-thirds of lost weight was regained within a year of stopping semaglutide in the STEP 1 trial extension.<sup><a href="#ref-1">1</a></sup> This tool reads your medication and your stage, then points you at the action that matters most right now.</p>
+        <p>Muscle preservation on a GLP-1 comes down to the same short list for almost everyone: enough protein, resistance training, and a plan in case you stop. What changes is the emphasis. Someone losing weight quickly needs to lock in protein before the muscle goes with the fat. Someone planning to stop needs a maintenance reserve, because about two-thirds of lost weight was regained within a year of stopping semaglutide in the STEP 1 trial extension.<sup><a href="#ref-1">1</a></sup> This tool reads your medication and your stage, then points you at the action that matters most right now.</p>
         <p>Every recommendation here traces to the same research the rest of the site is built on: a protein target of 1.2 to 1.6 g/kg a day from a four-society GLP-1 advisory,<sup><a href="#ref-2">2</a></sup> with 1.6 to 2.2 g/kg as the range used in lean-mass studies,<sup><a href="#ref-3">3</a></sup> the finding that resistance training offsets roughly 93.5 percent of the lean mass that dieting alone would cost,<sup><a href="#ref-4">4</a></sup> and a review reporting lean mass at anywhere from about 15 percent to 40 to 60 percent of GLP-1 weight loss, depending on the study.<sup><a href="#ref-5">5</a></sup> Nothing here is invented, and nothing here replaces your clinician.</p>
       </div>
 
@@ -315,8 +315,8 @@
         };
       case "stopping_soon":
         return {
-          h: "Build your maintenance reserve now and map the taper.",
-          p: "The muscle you hold onto now is your insurance for after the medication, because " + C.regain + ". Muscle preserved during the loss phase is what carries the maintenance phase, so plan the off-ramp before your last dose.",
+          h: "Build your maintenance reserve now, before the stop date.",
+          p: "The muscle you hold onto now is your insurance for after the medication, because " + C.regain + ". Muscle preserved during the loss phase is what carries the maintenance phase, so plan training and protein before the stop date you agree with your prescriber.",
           links: [L.offRampCalc, L.offRampGuide, L.strength, L.learnStopped]
         };
       case "stopped":
