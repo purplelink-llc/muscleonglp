@@ -120,9 +120,9 @@ export const PRODUCTS = {
   // holds everything but the research reviews.
   "everything-bundle": {
     amount: 3900,
-    name: "The MuscleOnGLP Everything Bundle",
+    name: "The Lift While You Lose Everything Bundle",
     successPath: "/success/everything-bundle/",
-    title: "The MuscleOnGLP Everything Bundle",
+    title: "The Lift While You Lose Everything Bundle",
     file: "muscleonglp-everything-bundle.zip",
     type: "application/zip",
   },
@@ -177,7 +177,7 @@ export const TERMS_VERSION = "1.0 (effective 2026-07-10)";
  * We collect the agreement ourselves rather than using Stripe's
  * `consent_collection[terms_of_service]`, because that reads the Terms of
  * service URL from *account-wide* public details. This Stripe account also
- * serves purplelink.llc, so pointing it at the MuscleOnGLP terms would show a
+ * serves purplelink.llc, so pointing it at the Lift While You Lose terms would show a
  * GLP-1 fitness disclaimer to purplelink.llc's academic-tools customers.
  *
  * checkout.mjs writes the record before it hands back a Checkout URL, so

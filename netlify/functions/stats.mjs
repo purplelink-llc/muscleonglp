@@ -1,5 +1,5 @@
 /**
- * Netlify Function — analytics reader/aggregator (MuscleOnGLP), owner-only.
+ * Netlify Function — analytics reader/aggregator (Lift While You Lose), owner-only.
  *
  * GET /.netlify/functions/stats?token=SECRET&days=14
  *

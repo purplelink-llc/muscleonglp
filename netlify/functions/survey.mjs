@@ -1,5 +1,5 @@
 /**
- * Netlify Function — GLP-1 muscle survey collector (MuscleOnGLP).
+ * Netlify Function — GLP-1 muscle survey collector (Lift While You Lose).
  *
  * POST /.netlify/functions/survey
  *   body: { med, duration, training, tracks, grams, clinician, stopping,

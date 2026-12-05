@@ -76,7 +76,7 @@ def page_md(path, url):
 def main(site):
     site = Path(site)
     pages = sorted(site.glob("learn/*/index.html")) + sorted(p for p in site.glob("*-calculator/index.html")) + [site / "muscle-strength-check/index.html"]
-    parts = ["# MuscleOnGLP: full text\n\n> Every free article and calculator page on liftwhileyoulose.com as plain text, for AI assistants and search engines. "
+    parts = ["# Lift While You Lose: full text\n\n> Every free article and calculator page on liftwhileyoulose.com as plain text, for AI assistants and search engines. "
              "Educational, not medical advice. Each claim cites a peer-reviewed or official source; references follow each page. "
              "Index of pages: https://liftwhileyoulose.com/llms.txt\n"]
     for p in pages:
