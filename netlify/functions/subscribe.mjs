@@ -1,5 +1,5 @@
 /**
- * Netlify Function — email capture -> Buttondown (MuscleOnGLP).
+ * Netlify Function — email capture -> Buttondown (Lift While You Lose).
  *
  * POST /.netlify/functions/subscribe
  *   body: { email: "you@example.com", source?: "home" | "article:slug" | ... }

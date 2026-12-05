@@ -1,4 +1,4 @@
-// First-party, cookieless analytics beacon (MuscleOnGLP).
+// First-party, cookieless analytics beacon (Lift While You Lose).
 // Sends a pageview on load and exposes window.mogTrack(type, meta) for events
 // (wired from checkout.js -> "checkout_click" and subscribe.js -> "subscribe").
 // No cookies, no fingerprinting. Honors Do Not Track. Same-origin only, so no

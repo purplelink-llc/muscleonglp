@@ -1,4 +1,4 @@
-# MuscleOnGLP: full text
+# Lift While You Lose: full text
 
 > Every free article and calculator page on liftwhileyoulose.com as plain text, for AI assistants and search engines. Educational, not medical advice. Each claim cites a peer-reviewed or official source; references follow each page. Index of pages: https://liftwhileyoulose.com/llms.txt
 
@@ -3108,7 +3108,7 @@ In practice the score matters less than the blend. A single plant protein usuall
 
 ## Plant-based protein shakes and protein powders compared
 
-On the days solid food will not go down, a plant-based protein shake or a scoop of vegan protein powder is the most efficient way to get 15 to 35 g of protein in. These are six widely sold options, with every figure taken from the maker's own product page or nutrition panel. [9] This is not a ranking, and none of these links earns MuscleOnGLP anything.
+On the days solid food will not go down, a plant-based protein shake or a scoop of vegan protein powder is the most efficient way to get 15 to 35 g of protein in. These are six widely sold options, with every figure taken from the maker's own product page or nutrition panel. [9] This is not a ranking, and none of these links earns Lift While You Lose anything.
 
 | Product | Protein | Calories | Protein source | Serving size |
 | --- | --- | --- | --- | --- |

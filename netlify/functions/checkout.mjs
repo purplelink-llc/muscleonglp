@@ -1,5 +1,5 @@
 /**
- * Netlify Function — Stripe Checkout session creator (MuscleOnGLP).
+ * Netlify Function — Stripe Checkout session creator (Lift While You Lose).
  *
  * POST /.netlify/functions/checkout
  *   body: { product: "muscleonglp-guide" | "protein-playbook" | ... }

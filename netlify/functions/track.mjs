@@ -1,5 +1,5 @@
 /**
- * Netlify Function — first-party, cookieless analytics collector (MuscleOnGLP).
+ * Netlify Function — first-party, cookieless analytics collector (Lift While You Lose).
  *
  * POST /.netlify/functions/track
  *   body: { t: "pageview"|"subscribe"|"checkout_click"|..., p: path,

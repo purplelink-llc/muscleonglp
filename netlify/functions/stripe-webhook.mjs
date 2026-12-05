@@ -1,5 +1,5 @@
 /**
- * Netlify Function — MuscleOnGLP Stripe webhook receiver (email fulfillment).
+ * Netlify Function — Lift While You Lose Stripe webhook receiver (email fulfillment).
  *
  * POST /.netlify/functions/stripe-webhook
  *
@@ -42,7 +42,7 @@ const RESEND_API_URL = "https://api.resend.com/emails";
 // the subdomain returns HTTP 403 "domain is not verified", which would mean a
 // paying customer never receives their download link. Only use an address on
 // a domain that is actually verified in the Resend dashboard.
-const FROM_ADDRESS = "MuscleOnGLP <guides@purplelink.llc>";
+const FROM_ADDRESS = "Lift While You Lose <guides@purplelink.llc>";
 const OPERATOR_EMAIL = "ben@purplelink.llc";
 const SUPPORT_EMAIL = "ben@purplelink.llc";
 
@@ -198,7 +198,7 @@ export default async function handler(request) {
   // checkout.session.completed out to BOTH endpoints. A purplelink sale
   // (product metadata like "moderntex") therefore arrives here signed and
   // valid — and until 2026-09-11 fell into the "unknown product" branch
-  // below, which emailed the buyer "Your MuscleOnGLP purchase … we hit a
+  // below, which emailed the buyer "Your Lift While You Lose purchase … we hit a
   // snag" for a purchase they made on a different site, and paged the
   // operator. purplelink's webhook has ignored foreign products since day
   // one; this is the mirror. A product key we don't recognise that is NOT
@@ -222,14 +222,14 @@ export default async function handler(request) {
   if (!entry) {
     const buyerResult = await sendEmail({
       to: buyerEmail,
-      subject: "Your MuscleOnGLP purchase",
+      subject: "Your Lift While You Lose purchase",
       html: fallbackEmailHtml(),
       text: `Thanks for your purchase. We hit a snag identifying which guide to send automatically; a human will email your download link shortly. Questions: ${SUPPORT_EMAIL}`,
     });
     try {
       await sendEmail({
         to: OPERATOR_EMAIL,
-        subject: `[MuscleOnGLP] ACTION NEEDED: unknown product "${product || "(none)"}"`,
+        subject: `[Lift While You Lose] ACTION NEEDED: unknown product "${product || "(none)"}"`,
         text: `A checkout completed with a product key we do not recognise.\nBuyer: ${buyerEmail}\nproduct metadata: ${product || "(none)"}\nSession: ${session.id || "unknown"}\nAmount: ${session.amount_total ?? "unknown"} ${session.currency || ""}\nBuyer notification send status: ${buyerResult.status}\n\nSend this buyer their file manually, then reconcile the product key against lib/products.mjs.`,
       });
     } catch (_) {
@@ -253,14 +253,14 @@ export default async function handler(request) {
   if (!acceptance) {
     const buyerResult = await sendEmail({
       to: buyerEmail,
-      subject: "Your MuscleOnGLP purchase",
+      subject: "Your Lift While You Lose purchase",
       html: fallbackEmailHtml(),
       text: `Thanks for your purchase. We need to finish one step before your download link works; a human will email it to you shortly. Questions: ${SUPPORT_EMAIL}`,
     });
     try {
       await sendEmail({
         to: OPERATOR_EMAIL,
-        subject: `[MuscleOnGLP] ACTION NEEDED: no terms record on ${session.id || "unknown"}`,
+        subject: `[Lift While You Lose] ACTION NEEDED: no terms record on ${session.id || "unknown"}`,
         text: `A checkout completed with NO recorded terms-of-service acceptance.\nBuyer: ${buyerEmail}\nProduct: ${product}\nSession: ${session.id || "unknown"}\nBuyer notification send status: ${buyerResult.status}\n\ndownload.mjs will refuse to serve this file. Check that checkout.mjs still writes the acceptance record to the "${TOS_STORE}" blob store before returning a Checkout URL.`,
       });
     } catch (_) {
@@ -289,7 +289,7 @@ export default async function handler(request) {
   try {
     await sendEmail({
       to: OPERATOR_EMAIL,
-      subject: `[MuscleOnGLP] Sale: ${entry.title} to ${buyerEmail}`,
+      subject: `[Lift While You Lose] Sale: ${entry.title} to ${buyerEmail}`,
       text: `New sale.\nProduct: ${product} (${entry.title})\nBuyer: ${buyerEmail}\nSession: ${session.id || "unknown"}\nAmount: ${session.amount_total ?? "unknown"} ${session.currency || ""}\nDownload link sent: ${link}\n\n--- Terms of Service acceptance ---\nAccepted: yes\nVersion: ${acceptance.termsVersion || TERMS_VERSION}\nAccepted at: ${acceptance.acceptedAt}\nIP (sha256, truncated): ${acceptance.ipHash}\nUser agent: ${acceptance.userAgent || "(none)"}\nTerms: ${"https://liftwhileyoulose.com/terms/"}\nCustomer email send status: ${customerResult.status}${customerResult.detail ? ` (${customerResult.detail})` : ""}`,
       html: undefined,
     });

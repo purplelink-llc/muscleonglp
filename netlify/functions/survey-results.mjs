@@ -1,5 +1,5 @@
 /**
- * Netlify Function — aggregate the GLP-1 muscle survey (MuscleOnGLP).
+ * Netlify Function — aggregate the GLP-1 muscle survey (Lift While You Lose).
  *
  * GET /.netlify/functions/survey-results?token=...
  *   -> { n, since, until, results: { field: { option: count } }, crosstabs }
