@@ -63,7 +63,10 @@
           var thanks = document.createElement("div");
           thanks.className = "subscribe-thanks";
           thanks.innerHTML =
-            "<p><strong>You're in.</strong> The Protein Playbook is ready below, and a copy of this link is on its way to your inbox with the weekly research digest.</p>" +
+            (data && data.status === "saved"
+              // Saved for later (provider down): no email goes out yet, so do not promise one.
+              ? "<p><strong>You're in.</strong> The Protein Playbook is ready below. Download it now; the emails will start once our mailing service is back.</p>"
+              : "<p><strong>You're in.</strong> The Protein Playbook is ready below, and a copy of this link is on its way to your inbox with the weekly research digest.</p>") +
             (link
               ? '<a class="btn btn-primary btn-lg" href="' + escapeHtml(link) + '">Download The Protein Playbook &rarr;</a>'
               : "<p>Your download link is on its way to your inbox.</p>");
