@@ -108,6 +108,11 @@ def main():
             elif display.get(prod) != dp.group(1):
                 errors.append(f"{f}: Buy button for {prod} says ${dp.group(1)}, products.mjs says ${display.get(prod)}")
 
+    # The storefront nav label is "Guides" (PR 3, 2026-12-05); the old "Mini-Guides" label must not come back.
+    for f, s in sorted(pages.items()):
+        if re.search(r'<a href="/guides/">Mini-Guides', s):
+            errors.append(f"{f}: nav still says Mini-Guides; the label is Guides")
+
     # The two protein calculators must give the same daily target (Ben 2026-12-05:
     # 1.2 to 1.6 g/kg everywhere; 1.6 to 2.2 only as the range used in lean-mass studies).
     pc = re.search(r"P_LOW = ([\d.]+), P_HIGH = ([\d.]+)", Path("protein-calculator/calc.js").read_text(encoding="utf-8"))
