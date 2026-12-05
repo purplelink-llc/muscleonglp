@@ -132,7 +132,7 @@ Start with two full-body sessions a week on non-consecutive days, with 2 to 3 se
 # The best exercises to preserve muscle while losing weight on a GLP-1
 
 URL: https://liftwhileyoulose.com/learn/best-exercises-preserve-muscle-glp1/
-Updated: 2026-10-27
+Updated: 2026-11-23
 
 Training on a GLP-1
 
@@ -235,6 +235,32 @@ No. A 2023 meta-analysis of 13 studies found no meaningful difference in muscle 
 **Q:** Will cardio make me lose muscle on Ozempic or Wegovy?
 
 Not when it is programmed sensibly. An updated 2022 meta-analysis found that concurrent aerobic and strength training does not compromise strength or muscle size; only explosive power took a small hit, mostly when both were trained in the same session. Separate hard runs from heavy lifting, keep most running easy, and if you must combine them, lift first.
+
+## What newer research adds
+
+Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Effects of Anti-Diabetic Drugs on Satellite Cell Function: A Mini Review.
+
+American journal of physiology. Cell physiology · November 2026
+
+This mini-review examines emerging evidence on whether metformin, GLP-1 receptor agonists, and SGLT2 inhibitors modulate satellite cell function in skeletal muscle. Satellite cells are muscle stem cells important for adaptation to stimuli such as exercise. The review notes that the mechanisms by which these drugs produce off-target effects on skeletal muscle — including potential satellite cell involvement — are not yet clear, and asks whether this represents a relevant therapeutic target.
+
+Why it matters: Understanding whether GLP-1 receptor agonists affect the muscle stem cells responsible for repair and adaptation to exercise is directly relevant to the question of how these drugs interact with resistance training outcomes.
+
+Read the paper →
+
+### Resistance exercise to attenuate lean mass loss during tirzepatide therapy for obesity: a randomized controlled trial.
+
+Nature medicine · November 2026
+
+This two-arm RCT (120 adults with overweight or obesity, 40 weeks) randomized participants to tirzepatide alone or tirzepatide plus thrice-weekly resistance exercise training. Both groups achieved similar total weight loss (~22 kg). Resistance exercise did not significantly alter fat-mass loss but significantly reduced loss of total lean soft tissue mass (tirzepatide alone: −4.67 kg; tirzepatide plus resistance exercise: −3.57 kg; between-group difference 1.09 kg, 95% CI 0.43–1.75 kg). Upper and lower body muscle strength decreased with tirzepatide alone but increased with the addition of resistance exercise across all three measured exercises.
+
+Why it matters: This RCT provides direct, quantified evidence that resistance exercise training preserves lean mass and increases muscle strength during tirzepatide-induced weight loss, where tirzepatide alone reduced strength.
+
+Read the paper →
+
+Every paper we track is in the weekly research roundups.
 
 ## References
 
@@ -568,7 +594,7 @@ Two to three full-body sessions a week, with 2 to 3 sets of 8 to 15 repetitions 
 # Can you build new muscle on a GLP-1, or only preserve what you have?
 
 URL: https://liftwhileyoulose.com/learn/build-new-muscle-on-glp1/
-Updated: 2026-10-28
+Updated: 2026-11-23
 
 Training & recomposition
 
@@ -630,7 +656,7 @@ If a gym is not accessible, that is not a reason to skip training. Our bodyweigh
 
 ## What the evidence does NOT say
 
-A few honest limits are worth stating plainly. First, no trial has tested a structured hypertrophy program in GLP-1 users with muscle gain as the primary endpoint; everything above about recomposition on these drugs specifically is an extrapolation from general weight-loss populations, not a direct finding. Second, the strongest recomposition trial cited here used young, previously untrained, physically active men on an unusually intense six-day training schedule over just four weeks; it does not tell us what happens to an older adult, a person with a much higher starting body fat percentage, or someone training two days a week over a full year of GLP-1 therapy. Third, "close to zero lean mass change" in the 2025 network meta-analysis is not the same as guaranteed muscle gain for every individual; some people in low-recomposition-potential categories, trained lifters already near their genetic ceiling, will likely still lose some lean mass even with good training and protein. This article gives no medical, dosing or sourcing advice. The split-dose calculator only does arithmetic on the prescription numbers you enter, so confirm any change with your prescriber or pharmacist.
+A few honest limits are worth stating plainly. First, no trial has tested a structured hypertrophy program in GLP-1 users with muscle gain as the primary endpoint; everything above about recomposition on these drugs specifically is an extrapolation from general weight-loss populations, not a direct finding. Second, the strongest recomposition trial cited here used young, previously untrained, physically active men on an unusually intense six-day training schedule over just four weeks; it does not tell us what happens to an older adult, a person with a much higher starting body fat percentage, or someone training two days a week over a full year of GLP-1 therapy. Third, "close to zero lean mass change" in the 2025 network meta-analysis is not the same as guaranteed muscle gain for every individual; some people in low-recomposition-potential categories, trained lifters already near their genetic ceiling, will likely still lose some lean mass even with good training and protein. This article gives no medical, dosing or sourcing advice.
 
 ## The bottom line
 
@@ -649,6 +675,22 @@ Preservation is the realistic primary goal for most people on a GLP-1, given the
 **Q:** Has any study tested muscle building specifically in GLP-1 users?
 
 Not yet with hypertrophy or strength gain as the primary outcome. A 2026 review in the European Journal of Clinical Investigation stated that no randomized or prospective human study has demonstrated a clinically significant increase in measured muscle strength with GLP-1 receptor agonists. Registered trials, including a 2025 Stage 1 Registered Report on resistance training during GLP-1 therapy and the LEAN-PREP trial, are now underway to fill that gap.
+
+## What newer research adds
+
+Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Testosterone Added to Incretin Therapy in Men With Overweight or Obesity: A Systematic Review of Body Composition Evidence and Gaps.
+
+Diabetes, obesity & metabolism · November 2026
+
+This PROSPERO-registered systematic review searched seven databases for evidence on testosterone replacement therapy (TRT) added to incretin treatment in men with overweight or obesity and hypogonadism. Only two reports with very low certainty evidence were identified: a nonrandomized pilot (five men per group) showing a lean-mass difference of +2.70 kg (95% CI −1.75 to +7.15) and a randomized conference report attributing a smaller proportion of weight loss to fat-free mass with TRT versus without. No usable strength, function, or safety comparisons were found. The authors conclude that available evidence does not establish incremental TRT benefit for body composition or muscle outcomes, and that TRT solely for lean-tissue preservation is unsupported.
+
+Why it matters: This is a direct, rigorously conducted systematic review of whether adding testosterone to incretin therapy preserves muscle mass — a question highly relevant to men on GLP-1 medications — and it finds the evidence base is essentially absent.
+
+Read the paper →
+
+Every paper we track is in the weekly research roundups.
 
 ## References
 
@@ -772,7 +814,7 @@ For the best combination of outcomes, yes. Resistance training is the specific l
 # Can you take creatine with a GLP-1 like Ozempic, Zepbound or Mounjaro?
 
 URL: https://liftwhileyoulose.com/learn/creatine-and-ozempic/
-Updated: 2026-10-27
+Updated: 2026-11-02
 
 GLP-1 & supplements
 
@@ -920,6 +962,22 @@ It can add some water weight, but that water is held inside muscle cells rather 
 
 It can. Creatine is converted to creatinine, so supplementing can raise serum creatinine, a marker used to estimate kidney function, without any change in the kidney itself. That can make kidney function look worse on paper than it is. Tell whoever orders your bloodwork that you take creatine, so an unexplained creatinine bump does not trigger an unnecessary workup. If you already have kidney disease, discuss creatine with your clinician before starting.
 
+## What newer research adds
+
+Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Creatine for glucagon-like peptide-1-associated muscle loss.
+
+Clinical nutrition (Edinburgh, Scotland) · September 2026
+
+This hypothesis paper proposes that rapid weight loss and associated reductions in energy and protein intake, mechanical loading, and potentially physical activity during GLP-1-based therapy may create conditions of increased skeletal muscle bioenergetic vulnerability. The authors hypothesize that creatine supplementation could be a biologically plausible adjunct to support muscle energetics and function in this setting. The paper explicitly states this is hypothesis-generating and that no randomized clinical trial has directly evaluated creatine supplementation during GLP-1-based pharmacological weight loss.
+
+Why it matters: The paper directly frames the mechanistic rationale for a specific muscle-preservation adjunct during GLP-1 therapy, while being transparent that clinical evidence is currently absent.
+
+Read the paper →
+
+Every paper we track is in the weekly research roundups.
+
 ## References
 
 - Kreider RB, et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. Journal of the International Society of Sports Nutrition. 2017. pmc.ncbi.nlm.nih.gov/articles/PMC5469049
@@ -953,7 +1011,7 @@ It can. Creatine is converted to creatinine, so supplementing can raise serum cr
 # Is a DEXA or InBody scan worth it on a GLP-1?
 
 URL: https://liftwhileyoulose.com/learn/dexa-inbody-scan-glp1/
-Updated: 2026-10-28
+Updated: 2026-11-23
 
 Body composition
 
@@ -1038,6 +1096,22 @@ There is no clinical trial that has established an ideal interval for GLP-1 user
 **Q:** Do I need a DEXA scan to know if I'm losing muscle on a GLP-1?
 
 No. A scan is a useful data point, not a requirement. A free protein-target calculator combined with tracking strength on a few basic movements over time gives you an accessible, ongoing signal, while a periodic scan adds a composition snapshot on top of that. For most people, getting protein and resistance training right matters more than which measurement tool confirms it.
+
+## What newer research adds
+
+Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Body Composition Monitoring in Older Adults on GLP-1 Receptor Agonists A Narrative Review of Assessment Methods Preprint
+
+Preprint · November 2026
+
+This preprint narrative review evaluated body composition assessment methods for monitoring older adults receiving GLP-1 receptor agonists, noting that a meaningful proportion of GLP-1-driven weight loss is lean tissue and that bone effects remain uncertain. DXA was identified as the most practical reference method but its precision declined with obesity. Bioelectrical impedance analysis was highly repeatable but accuracy varied widely between devices. Smartphone apps and 3D optical imaging were the most scalable but have not been validated in older adults or for tracking change, and none of the accessible methods measured bone. The authors conclude no current method is both valid and scalable for this population.
+
+Why it matters: This review directly addresses the practical challenge of monitoring muscle and lean mass loss in older adults on GLP-1 therapy — a core concern for this readership — and maps the limitations of available tools.
+
+Read the preprint →
+
+Every paper we track is in the weekly research roundups.
 
 ## References
 
@@ -1847,7 +1921,7 @@ Several small servings work better than one large meal when appetite is low. Abo
 # High-protein meals and shakes for GLP-1 nausea days
 
 URL: https://liftwhileyoulose.com/learn/glp1-high-protein-meals-nausea/
-Updated: 2026-10-28
+Updated: 2026-11-16
 
 Nutrition
 
@@ -1933,6 +2007,22 @@ The same target applies regardless of appetite: most lean-mass research supports
 
 Yes. In a pooled analysis of the STEP 1 to 3 trials, 43.9 percent of people on semaglutide 2.4 mg reported nausea versus 16.1 percent on placebo. Symptoms occurred most often during or shortly after each dose increase, with a median nausea episode lasting about 8 days, and cumulative new cases leveled off by around week 20.
 
+## What newer research adds
+
+Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Nutritional Strategies for Managing Gastrointestinal Adverse Effects Associated with GLP-1 Receptor Agonist and Dual GIP/GLP-1 Receptor Agonist Therapy: A Narrative Review with Practical Recommendations Preprint
+
+Preprint · November 2026
+
+This preprint narrative review examines gastrointestinal adverse effects of GLP-1 and dual GIP/GLP-1 receptor agonists — including nausea, vomiting, constipation, and bloating — and their impact on dietary quality and nutritional adequacy. The authors present symptom-specific dietary recommendations covering meal distribution, fat and fiber intake, hydration, and food choices. A key theme is that GI side effects can compromise protein intake, increase micronutrient deficiency risk, and threaten muscle mass preservation during treatment.
+
+Why it matters: Directly links GLP-1-induced gastrointestinal side effects to reduced protein intake and muscle-mass risk, and proposes practical nutritional strategies to mitigate these effects.
+
+Read the preprint →
+
+Every paper we track is in the weekly research roundups.
+
 ## References
 
 - USDA FoodData Central. Agricultural Research Service, U.S. Department of Agriculture. Entries used: Yogurt, Greek, plain, nonfat (fdcId 330137); Cheese, cottage, lowfat, 2% milkfat (fdcId 328841); Protein powder, whey based (fdcId 173180); Tofu, raw, firm, prepared with calcium sulfate (fdcId 172475); Edamame, frozen, prepared (fdcId 168411); Fish, tuna, light, canned in water, drained solids (fdcId 334194); Chicken, broilers or fryers, breast, meat and skin, cooked, roasted (fdcId 171075); Egg, whole, cooked, fried (fdcId 173423); Peanut butter, smooth style, without salt (fdcId 172470). fdc.nal.usda.gov
@@ -1952,7 +2042,7 @@ Yes. In a pooled analysis of the STEP 1 to 3 trials, 43.9 percent of people on s
 # Intermittent fasting on a GLP-1: is it safe for muscle?
 
 URL: https://liftwhileyoulose.com/learn/glp1-intermittent-fasting-muscle/
-Updated: 2026-10-27
+Updated: 2026-11-02
 
 Nutrition
 
@@ -2055,6 +2145,22 @@ For most people taking a GLP-1 alone, low blood sugar is not the main risk. It i
 
 Many people with diabetes choose to fast. If you do, plan it with your clinician one to two months ahead, as diabetes guidance recommends. The Australian Diabetes Society, drawing on IDF-DAR guidelines, describes GLP-1 receptor agonists as well tolerated and a safer choice than sulfonylureas during Ramadan. People on insulin or a sulfonylurea should monitor their glucose. For muscle, make both suhoor and iftar protein-rich, since two meals carry the whole day.
 
+## What newer research adds
+
+Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Combined time-restricted feeding and resistance training enhance tirzepatide-induced improvements in adiposity and whole-body insulin sensitivity in female mice.
+
+The Journal of physiology · October 2026
+
+This mouse study (female Swiss mice with diet-induced obesity) tested tirzepatide alone or combined with time-restricted feeding (TRF) and/or resistance training over 8 weeks. Tirzepatide reduced body weight gain and feed efficiency; combining it with TRF and resistance training produced greater reductions in body weight and adiposity. Resistance training improved strength performance and increased skeletal muscle mass during tirzepatide-induced weight loss. Combined tirzepatide plus TRF improved glucose tolerance, and all interventions reduced hepatic lipid accumulation. This is an animal study and findings may not translate directly to humans.
+
+Why it matters: The study directly demonstrates, in an animal model, that resistance training preserves and increases skeletal muscle mass during tirzepatide-induced weight loss, while the drug-plus-exercise combination amplifies fat loss and metabolic benefits.
+
+Read the paper →
+
+Every paper we track is in the weekly research roundups.
+
 ## References
 
 - Cozma D, Văcărescu C, Stoicescu C. Added value to GLP-1 receptor agonist: intermittent fasting and lifestyle modification to improve therapeutic effects and outcomes. Biomedicines. 2025;13(12):3079. pmc.ncbi.nlm.nih.gov/articles/PMC12730251
@@ -2080,7 +2186,7 @@ Many people with diabetes choose to fast. If you do, plan it with your clinician
 # GLP-1s and knee osteoarthritis pain: what the trial actually showed
 
 URL: https://liftwhileyoulose.com/learn/glp1-knee-osteoarthritis-pain/
-Updated: 2026-10-27
+Updated: 2026-11-23
 
 Evidence review
 
@@ -2193,6 +2299,22 @@ Probably mostly, but the trial was not designed to separate the two. Weight loss
 **Q:** Is a GLP-1 an arthritis drug?
 
 No. These medications are approved for weight management and for type 2 diabetes, not for osteoarthritis, and a 2025 systematic review describes their use in knee osteoarthritis as an emerging area rather than established therapy. No human trial has shown that a GLP-1 regrows cartilage. Losing weight and getting stronger around the joint remain the interventions with the longest track record.
+
+## What newer research adds
+
+Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Clinical Considerations With GLP-1 Therapies for Obesity and Knee Osteoarthritis: A Focus on Musculoskeletal Health and Nutritional Concerns.
+
+Osteoarthritis and cartilage · November 2026
+
+This narrative review examines the musculoskeletal and nutritional implications of GLP-1 therapy in the context of knee osteoarthritis. It highlights that weight loss with these agents carries risks of muscle and bone loss and malnutrition, and argues that success should be judged by improvements in physical function, body composition, and musculoskeletal health rather than weight loss magnitude alone. The authors call for combining pharmacotherapy with evidence-based nutrition and exercise strategies.
+
+Why it matters: The review directly addresses muscle and bone loss as inadvertent consequences of GLP-1-driven weight loss and frames exercise and nutrition as essential co-interventions.
+
+Read the paper →
+
+Every paper we track is in the weekly research roundups.
 
 ## References
 
@@ -2428,7 +2550,7 @@ Ask your clinician about testing if you feel persistently tired, have been eatin
 # GLP-1 muscle loss by the numbers
 
 URL: https://liftwhileyoulose.com/learn/glp1-muscle-loss-statistics/
-Updated: 2026-10-27
+Updated: 2026-11-16
 
 Reference
 
@@ -2457,6 +2579,32 @@ Writing a story on GLP-1 and muscle? We are happy to point you to the primary li
 Read together, these figures tell one story. A large share of GLP-1 weight loss is muscle rather than fat, the medication makes hitting a protective protein target harder by cutting intake, and the two levers that reverse it are a higher protein target from complete sources and resistance training. None of these numbers is a verdict on any individual; they are population findings, and body composition, kidney health, and clinician judgment all shape what is right for a given person.
 
 Want the number scaled to your own weight? The free calculator applies the protein range and projects muscle retention with versus without training. For the full protocol behind these figures, the protein guide and the exercise guide walk through the how.
+
+## What newer research adds
+
+Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Weight, Fat Mass, and Lean Mass Changes After Bariatric Surgery and GLP-1-Based Therapy: A Systematic Review and Meta-Analysis.
+
+Obesity surgery · November 2026
+
+This systematic review and meta-analysis of 31 studies (5,616 participants) compared body composition changes after metabolic/bariatric surgery versus GLP-1-based therapy at 12 months. Bariatric surgery was associated with greater total weight loss and absolute fat-mass loss than GLP-1-based therapy; greater absolute lean-mass loss accompanied the larger weight reduction with surgery, but the analysis did not establish poorer proportional lean-mass preservation for either approach. The authors note substantial heterogeneity and call for standardized comparative studies incorporating muscle strength and physical function.
+
+Why it matters: Directly quantifies absolute and proportional lean-mass loss with GLP-1-based therapy versus surgery, highlighting that absolute lean-mass loss is a real concern and that strength and function data are currently missing from the evidence base.
+
+Read the paper →
+
+### More than just adipose: the impact of GLP1RA on lean tissue.
+
+American journal of physiology. Cell physiology · October 2026
+
+This review discusses evidence that GLP-1 receptor agonists, while producing robust weight loss, also result in reductions in lean tissue including skeletal muscle and bone. It covers approaches that have been studied to mitigate these changes and identifies important areas for future research. The abstract does not provide specific numerical estimates of lean tissue loss.
+
+Why it matters: The paper is directly focused on the lean tissue and bone consequences of GLP-1 RA treatment and mitigation strategies.
+
+Read the paper →
+
+Every paper we track is in the weekly research roundups.
 
 ## References
 
@@ -2503,7 +2651,7 @@ Citing these figures? A link to this page or the underlying study is appreciated
 # GLP-1s and muscle loss in women over 50: why menopause changes the math
 
 URL: https://liftwhileyoulose.com/learn/glp1-muscle-loss-women-over-50/
-Updated: 2026-10-28
+Updated: 2026-11-16
 
 Women's health
 
@@ -2579,6 +2727,32 @@ Not with precision. Most published GLP-1 trials and meta-analyses report lean-ma
 
 The same two levers with the strongest evidence for anyone: resistance training and adequate protein. In a meta-analysis of older adults, resistance training during caloric restriction offset about 93.5 percent of diet-induced lean-mass loss. Protein intake near 1.6 grams per kilogram of body weight per day is the point beyond which added protein stops improving training gains in pooled data.
 
+## What newer research adds
+
+Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Nutrition Care Strategies at the Intersection of Menopause and Obesity Pharmacotherapy.
+
+The Journal of nutrition · November 2026
+
+This narrative review examines nutritional risks for perimenopausal women using incretin mimetic pharmacotherapies. It identifies overlapping vulnerabilities: estrogen deficiency combined with GLP-1-driven appetite suppression, reduced energy intake, and gastrointestinal side effects that together heighten risk for sarcopenic obesity and osteoporosis. Clinical strategies discussed include protein optimization, micronutrient monitoring, menopausal hormone therapy for musculoskeletal health, and multidisciplinary care.
+
+Why it matters: Identifies perimenopausal women on GLP-1 therapy as a group with compounded risk for lean-mass and bone loss, and frames protein and micronutrient adequacy as central mitigation strategies.
+
+Read the paper →
+
+### Semaglutide in postmenopausal women: Clinical implications for weight loss, muscle health, and sleep-disordered breathing.
+
+Maturitas · September 2026
+
+This narrative mini-review examines semaglutide use in postmenopausal women, focusing on muscle health and sleep-disordered breathing. It notes that GLP-1 RA-induced weight loss is associated with decreases in lean body mass, though the functional consequences remain incompletely understood, and that reductions in lean body mass do not necessarily reflect clinically meaningful skeletal muscle loss. The review highlights that overcoming anabolic resistance through adequate protein and micronutrient intake and resistance exercise may help preserve musculoskeletal health, though evidence in semaglutide-treated postmenopausal women remains indirect.
+
+Why it matters: The paper addresses the intersection of GLP-1-induced lean mass changes and the heightened sarcopenia risk of postmenopause, a population where anabolic resistance makes muscle preservation particularly challenging.
+
+Read the paper →
+
+Every paper we track is in the weekly research roundups.
+
 ## References
 
 - Sipilä S, Törmäkangas T, Sillanpää E, et al. Muscle and bone mass in middle-aged women: role of menopausal status and physical activity. Journal of Cachexia, Sarcopenia and Muscle. 2020;11(3):698-709. pmc.ncbi.nlm.nih.gov/articles/PMC7296268
@@ -2608,7 +2782,7 @@ The same two levers with the strongest evidence for anyone: resistance training 
 # Coming off a GLP-1 after 65: sarcopenia, falls, and why the plan changes
 
 URL: https://liftwhileyoulose.com/learn/glp1-off-ramp-older-adults/
-Updated: 2026-10-27
+Updated: 2026-11-16
 
 Older adults
 
@@ -2683,6 +2857,52 @@ No trial has shown that GLP-1 medications directly cause falls. A large meta-ana
 **Q:** What should someone over 65 do before stopping a GLP-1?
 
 Keep resistance training and a real protein target in place through the transition rather than easing off as appetite returns; a meta-analysis in older adults found resistance training offset about 93.5 percent of diet-induced lean-mass loss during caloric restriction. Track grip strength or a simple functional test and gait speed rather than relying on the scale or a lean-mass number alone, since gait speed is the measure most consistently linked to fall risk in the research. Any decision about the timeline for stopping, and any bone-health or fall-risk screening, belongs with a prescribing clinician who knows the full medical picture.
+
+## What newer research adds
+
+Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Aging exacerbates muscle loss induced by semaglutide treatment in female mice Preprint
+
+Preprint · November 2026
+
+This preprint mouse study treated 21-month-old obese C57BL/6J mice with semaglutide for 3 weeks and assessed skeletal muscle mass and strength. Semaglutide induced dose-dependent weight loss in both sexes. Lean-mass loss was substantially greater in females (8.6–8.3%) than males (2.3–6.6%), and female mice showed up to 14.2% reduction in quadriceps mass at the higher dose. Muscle force-generating capacity was not compromised in females but was reduced by 19.2% in males at the higher dose. The authors note this contrasts with findings in young mice and highlight age as a potentially important modifier. As a preprint animal study, findings require confirmation in humans.
+
+Why it matters: Provides preclinical evidence that aging may amplify semaglutide-induced skeletal muscle loss and functional impairment, with notable sex differences, raising questions about risk in older adults on GLP-1 therapy.
+
+Read the preprint →
+
+### Falls, fractures, lean mass and age with GLP-1receptor agonists and tirzepatide: meta-analysis of 162 placebo-controlled trials andage-subgroup data for adults aged 75 years orolder Preprint
+
+Preprint · November 2026
+
+This preprint meta-analysis of 162 placebo-controlled trials (over 83,000 participants on GLP-1 RAs or tirzepatide) found that serious falls, any serious fracture, and hip/femur fracture were not increased overall, and meta-regression found no association between trial mean age and fall or fracture risk. However, within the large SELECT trial, fracture risk rose with age: at 75 years or older, hip and pelvis fractures occurred in 17 of 703 treated participants versus 4 of 663 on placebo. Lean mass fell by a mean of 2.76 kg more than placebo across 9 DXA trials, and by 4.12 kg in semaglutide or tirzepatide trials specifically. Six-minute walk distance improved by a mean of 15.2 m. Notably, no placebo-controlled trial reported grip strength, gait speed, or the Short Physical Performance Battery. This is a preprint.
+
+Why it matters: This is the largest systematic synthesis to date of falls, fractures, and lean-mass loss with GLP-1 RAs and tirzepatide, and the age-stratified fracture signal in SELECT at 75+ years is a clinically important finding that has not previously been quantified at this scale.
+
+Read the preprint →
+
+### Obesity Medications in Older Adults: A Geriatrics 5Ms Framework for Safe and Patient-Centered Prescribing.
+
+Journal of the American Geriatrics Society · October 2026
+
+This clinically oriented review applies the Geriatrics 5Ms Framework to guide GLP-1/GIP and related obesity medication prescribing in older adults. It highlights that a substantial proportion of medication-associated weight loss may result in loss of lean mass, raising particular concerns for older adults already at risk of sarcopenia and frailty. The authors identify resistance training, adequate protein intake, and ongoing functional monitoring as essential co-interventions, and call for age-stratified clinical trials that routinely include body composition and physical function outcomes.
+
+Why it matters: The paper directly addresses lean mass loss risk from GLP-1 therapies in the population most vulnerable to sarcopenia and frames resistance training, protein, and monitoring as non-negotiable components of safe prescribing.
+
+Read the paper →
+
+### The use of glucagon-like peptide-1 agonists as a treatment for obesity in older people: risks and benefits.
+
+Current opinion in clinical nutrition and metabolic care · October 2026
+
+This narrative review summarizes evidence on GLP-1 RA use in adults aged 65 and older. It reports that GLP-1 RAs produce clinically meaningful weight loss in older adults comparable to younger populations, along with cardiovascular benefits. Key concerns flagged include gastrointestinal intolerance, sarcopenia-related muscle loss, ophthalmologic complications, and hypoglycemia risk when combined with insulin or sulfonylureas. Polypharmacy and age-related physiological changes may also increase drug interaction risk.
+
+Why it matters: The review explicitly identifies sarcopenia-related muscle loss as a primary safety concern when prescribing GLP-1 RAs to older adults, a population where functional consequences of lean mass loss are most severe.
+
+Read the paper →
+
+Every paper we track is in the weekly research roundups.
 
 ## References
 
@@ -3920,7 +4140,7 @@ That has not been directly tested. Excess skin after major weight loss is well d
 # Does Ozempic cause muscle loss? How much, and how to stop it
 
 URL: https://liftwhileyoulose.com/learn/ozempic-muscle-loss/
-Updated: 2026-10-27
+Updated: 2026-11-23
 
 GLP-1 & muscle
 
@@ -4023,6 +4243,52 @@ Not on its own. About two-thirds of lost weight returned within a year of stoppi
 
 Watch strength and function rather than the scale: the same lifts or carries getting harder over several weeks, or getting up from a chair or the floor becoming harder. A DXA lean-mass reading includes water and organ tissue, so it is an imperfect proxy for muscle, and short-term trials often showed grip strength holding steady even as lean mass fell. See our guide to the signs of muscle loss on a GLP-1.
 
+## What newer research adds
+
+Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Liraglutide Therapy and Weight Control in Adolescents with Severe Obesity: A Real-World Experience.
+
+Turkish archives of pediatrics · November 2026
+
+This retrospective real-world cohort study followed 29 adolescents (ages 12–19) with severe obesity treated with liraglutide. After 3 months, lean mass percentage increased and total fat percentage decreased (both p < 0.05), alongside significant reductions in BMI-SDS, total cholesterol, fasting insulin, and insulin resistance. Gastrointestinal adverse events were common, and three patients discontinued due to intolerance. The authors note this is a small, retrospective study and call for longer prospective work.
+
+Why it matters: The finding that lean mass percentage increased — not decreased — during liraglutide treatment in adolescents is notable for a population where muscle preservation during GLP-1-driven weight loss is a concern, though the small, retrospective design limits conclusions.
+
+Read the paper →
+
+### Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial.
+
+Lancet (London, England) · November 2026
+
+The COURAGE phase 2 RCT (975 participants with obesity, BMI ≥30) tested antibodies blocking myostatin (trevogrumab) and activin A (garetosmab) added to semaglutide 2.4 mg weekly for 26 weeks (Part A) or 52 weeks (Part B). In Part A, the semaglutide-plus-placebo group lost 6.6% of lean mass; trevogrumab at both doses attenuated this loss, with an estimated treatment difference of +3.1% (95% CI 1.9 to [truncated]) versus placebo. The combination of trevogrumab and garetosmab was also evaluated. This is a phase 2 trial; full efficacy and safety data are pending.
+
+Why it matters: This is the first large phase 2 RCT to quantify semaglutide-induced lean-mass loss and demonstrate that pharmacological blockade of negative muscle regulators can meaningfully attenuate it.
+
+Read the paper →
+
+### GLP-1 and GIP receptor agonism does not directly drive skeletal muscle atrophy or impair myogenesis in primary human myotubes.
+
+GeroScience · November 2026
+
+This cell study used primary human myotubes isolated from older adults with obesity to test whether semaglutide or GIP peptide directly causes muscle atrophy. Neither drug altered atrophy-related gene expression, the muscle cell secretome, myotube thickness, or differentiation. Semaglutide modestly reduced glycolytic ATP production and lactate secretion, but mitochondrial parameters were unaffected; GIP actually increased myotube thickness after 8 days. The authors conclude that the lean-mass loss seen clinically with these drugs is likely an indirect consequence of caloric restriction and reduced mechanical loading rather than a direct pharmacological effect on muscle.
+
+Why it matters: This is the first primary human myotube study to directly test whether semaglutide or GIP cause muscle atrophy, and its finding that the mechanism appears indirect has important implications for whether behavioral countermeasures like resistance training and adequate protein intake could offset lean-mass loss.
+
+Read the paper →
+
+### Skeletal Muscle in Vulnerable Populations Receiving Cardiorenal-Metabolic Therapies: SGLT2 Inhibitors, Incretin-Based Therapies, and the Challenge of Precision Medicine.
+
+Advances in therapy · October 2026
+
+This narrative review critically evaluates the effects of SGLT2 inhibitors and incretin-based therapies on skeletal muscle, drawing on randomized trials, observational studies, and mechanistic investigations. It concludes that both drug classes preferentially reduce adipose tissue, with accompanying lean tissue reductions generally proportional to the magnitude of weight loss. Importantly, the review states that current evidence does not consistently demonstrate clinically meaningful impairment in muscle strength or physical performance, though it cautions that vulnerable populations — older adults, those with frailty, sarcopenia, or chronic kidney disease — remain underrepresented in trials. Practical strategies highlighted include resistance exercise, adequate protein intake, and individualized monitoring.
+
+Why it matters: The review provides a comprehensive synthesis of the current evidence base on lean tissue changes with GLP-1 and SGLT2 therapies, directly addressing whether observed lean mass reductions translate to functional impairment and identifying who is most at risk.
+
+Read the paper →
+
+Every paper we track is in the weekly research roundups.
+
 ## References
 
 - Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
@@ -4054,7 +4320,7 @@ Watch strength and function rather than the scale: the same lifts or carries get
 # Ozempic for type 2 diabetes: does muscle preservation work the same as for weight loss?
 
 URL: https://liftwhileyoulose.com/learn/ozempic-type-2-diabetes-muscle/
-Updated: 2026-07-17
+Updated: 2026-11-30
 
 Type 2 diabetes
 
@@ -4134,6 +4400,22 @@ Yes, consistently. A 2025 meta-analysis of 10 randomized trials found semaglutid
 
 The two evidence-based levers, resistance training and adequate protein, are the same regardless of diabetes status. What may differ is the starting point: sarcopenia is more common in type 2 diabetes even before any medication is introduced, so the case for prioritizing training and protein from day one may be stronger, not weaker. People with kidney involvement from diabetes should discuss any protein target with their clinician before increasing intake.
 
+## What newer research adds
+
+Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Complementary Metabolic Effects of Exercise and GLP-1-Based Pharmacotherapy in Type 2 Diabetes: A Systematic Review and Multilevel Meta-Analysis.
+
+Diabetes, obesity & metabolism · November 2026
+
+This systematic review and multilevel meta-analysis of 23 studies examined the effects of adding exercise to GLP-1-based pharmacotherapy, and vice versa, in people with type 2 diabetes. Adding exercise to drug therapy reduced HbA1c, fasting glucose, total cholesterol, and triglycerides; adding drug therapy to exercise-incorporating care reduced HbA1c, fasting glucose, body weight, and waist circumference. The authors note that body composition and tolerability require monitoring, and that optimal dosing and synergy between exercise and drug therapy remain unproven. Exercise adherence was seldom quantified across included studies.
+
+Why it matters: This meta-analysis directly addresses the combination of exercise and GLP-1-based therapy, with body composition and cardiometabolic outcomes relevant to people trying to preserve lean mass during pharmacological weight loss.
+
+Read the paper →
+
+Every paper we track is in the weekly research roundups.
+
 ## References
 
 - Hong B, Kim H, Lee D, Kim K. Weight loss effects of once-weekly semaglutide 2.4 mg in adults with and without type 2 diabetes: a systematic review and meta-analysis. Pharmaceuticals. 2025;18(7):1058. pmc.ncbi.nlm.nih.gov/PMC12300051
@@ -4159,7 +4441,7 @@ The two evidence-based levers, resistance training and adequate protein, are the
 # Ozempic vs Mounjaro vs Zepbound: which preserves more muscle?
 
 URL: https://liftwhileyoulose.com/learn/ozempic-vs-mounjaro-vs-zepbound-muscle/
-Updated: 2026-10-27
+Updated: 2026-11-30
 
 Comparing GLP-1 medications
 
@@ -4236,6 +4518,32 @@ The evidence does not support a firm ranking. A routine-care preprint that has n
 **Q:** Which GLP-1 should I choose to protect muscle?
 
 Medication choice belongs to you and your clinician, and it turns on efficacy, side effects, insurance coverage, and your health history, not on muscle preservation. The muscle-preserving levers are the same on every GLP-1: resistance training and enough protein. A meta-analysis found resistance training during caloric restriction offset about 93.5 percent of diet-induced lean-mass loss, and pooled data place the useful protein target near 1.6 grams per kilogram of body weight per day.
+
+## What newer research adds
+
+Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Deep Learning CT Body Composition Reveals Preferential Visceral Adipose Loss After Metabolic and Bariatric Surgery Versus Incretin-Based Therapy.
+
+Obesity surgery · November 2026
+
+This retrospective exploratory study used deep-learning CT body composition analysis to compare tissue-specific changes in 46 patients (12 on incretin-based therapy, 34 after metabolic/bariatric surgery) over up to 90 months. Metabolic/bariatric surgery was associated with greater reductions in visceral adipose tissue area and VAT:SAT ratio than incretin-based therapy, though these differences were attenuated after adjusting for total weight loss. Longitudinal analyses showed more rapid fat loss after surgery but no significant differences in skeletal muscle trajectories between the two groups. The authors note the small sample size and retrospective design as key limitations.
+
+Why it matters: The finding that skeletal muscle trajectories did not differ significantly between surgical and GLP-1-based weight loss is directly relevant to understanding muscle preservation across major weight-loss modalities.
+
+Read the paper →
+
+### Real-world effectiveness of 6-month tirzepatide therapy on body weight and composition in adults with overweight and obesity.
+
+Journal of diabetes and its complications · September 2026
+
+This 24-week real-world retrospective study of 122 adults with overweight or obesity (without diabetes) receiving tirzepatide alongside a low-carbohydrate diet and tailored physical activity found mean body weight reduction of approximately 16%, with fat mass reduced by 35% and fat-free mass slightly decreased by 5%. Skeletal muscle mass was preserved (non-significant change). Metabolic parameters including HbA1c, fasting glucose, fasting insulin, and HOMA-IR also improved. The authors note the 16% weight loss at 24 weeks matched what was observed at 72 weeks in the SURMOUNT-1 trial, suggesting a comprehensive clinical approach may accelerate outcomes.
+
+Why it matters: The study reports skeletal muscle mass preservation alongside substantial fat loss during tirzepatide treatment combined with diet and physical activity in a real-world setting, directly relevant to the body composition question.
+
+Read the paper →
+
+Every paper we track is in the weekly research roundups.
 
 ## References
 
@@ -4363,7 +4671,7 @@ Not mainly, as far as the evidence shows. A plateau is the expected shape of the
 # How much protein do you actually need on a GLP-1?
 
 URL: https://liftwhileyoulose.com/learn/protein-on-glp1/
-Updated: 2026-10-28
+Updated: 2026-11-23
 
 GLP-1 & protein
 
@@ -4454,6 +4762,42 @@ The medication reduces overall energy intake by roughly a quarter in controlled 
 **Q:** How do I hit my protein target when I have no appetite?
 
 Eat by schedule rather than by hunger, eat the protein on the plate first before anything else, and spread intake across at least four small meals at roughly 0.4 grams per kilogram each. On nausea days or after a dose increase, a protein shake delivering 20 to 30 grams goes down when solid food will not. The full lookup table, four-meal system, and sample days are in The Protein Playbook.
+
+## What newer research adds
+
+Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Nutrition in the Era of Incretin-Based Therapies: Clinical Strategies for Optimizing Care.
+
+Current gastroenterology reports · November 2026
+
+This narrative review summarizes current evidence and practical nutrition strategies for patients on GLP-1 receptor agonists and dual GIP/GLP-1 agonists. It identifies reduced oral intake, gastrointestinal side effects, lean mass loss, and potential micronutrient inadequacy as key concerns. The review covers individualized dietary approaches for gastrointestinal symptoms and special populations, and concludes that nutrition care is a critical component of incretin-based treatment to preserve lean body mass, optimize nutrient intake, and support long-term adherence.
+
+Why it matters: The paper directly addresses lean mass loss and nutritional adequacy as central management challenges during GLP-1 therapy, with practical dietary framing.
+
+Read the paper →
+
+### Nutritional and lifestyle strategies in obesity management during incretin-based therapy: a narrative review with practical recommendations.
+
+Nutrition (Burbank, Los Angeles County, Calif.) · November 2026
+
+This narrative review, graded using Oxford Centre for Evidence-Based Medicine levels, synthesizes nutritional strategies for patients on GLP-1 and dual GLP-1/GIP receptor agonists. It identifies adequate protein intake (cited as 1.2–1.6 g/kg/day in the abstract), body composition monitoring, resistance exercise, hydration, and micronutrient surveillance as particularly relevant pillars. The authors propose three expert-derived frameworks — the Incretin Plate Model, the Metabolic Hourglass Model, and a muscle-preservation/deficiency-screening framework — while noting these have not yet been validated.
+
+Why it matters: This review directly synthesizes the nutritional and exercise evidence for preserving muscle mass during incretin-based therapy and proposes structured monitoring frameworks, though the frameworks themselves await prospective validation.
+
+Read the paper →
+
+### Structured nutritional management of insulin resistance in women with PMOS (formerly PCOS) receiving GLP-1RA therapy.
+
+Diabetes research and clinical practice · November 2026
+
+This structured review examined GLP-1 receptor agonist use in women with Polyendocrine Metabolic Ovarian Syndrome (PMOS, formerly PCOS). GLP-1RAs produced consistent reductions in weight, androgens, and fasting insulin, but insulin-resistance outcomes were heterogeneous and reversed after treatment withdrawal. The authors identify appetite suppression as a driver of inadequate protein intake and micronutrient depletion, and propose a three-phase clinical nutrition protocol emphasizing protein optimization, micronutrient repletion, and resistance exercise alongside GLP-1RA therapy.
+
+Why it matters: The review explicitly links GLP-1RA-induced appetite suppression to inadequate protein intake and lean-mass risk in a specific female population, and proposes structured nutritional and exercise countermeasures.
+
+Read the paper →
+
+Every paper we track is in the weekly research roundups.
 
 ## References
 
@@ -4585,7 +4929,7 @@ No. As of October 2026, retatrutide is not approved by the FDA for any use. The 
 # Signs you're losing muscle, not just fat, on a GLP-1
 
 URL: https://liftwhileyoulose.com/learn/signs-of-muscle-loss-glp1/
-Updated: 2026-10-28
+Updated: 2026-11-09
 
 GLP-1 & muscle
 
@@ -4662,6 +5006,22 @@ Not on its own. Fatigue and feeling weaker can come from eating far less, dehydr
 **Q:** When should I talk to my doctor about muscle loss on a GLP-1?
 
 This article is educational and not a diagnosis. Talk to your clinician if you notice a lasting drop in strength or function, if everyday tasks like climbing stairs or getting up from the floor become harder, if you feel unusually weak or unsteady, or if you are an older adult, since longer-term data in older adults points to strength declines beyond mass alone. Your clinician can assess you and, where appropriate, order a body-composition scan.
+
+## What newer research adds
+
+Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Weaker or Just Lighter? Monitoring Strength and Function, Not Just Lean Mass, During GLP-1 Weight Loss.
+
+Diabetes, obesity & metabolism · November 2026
+
+This narrative review argues that body-composition studies of GLP-1-based therapy report lean-mass changes but rarely measure whether patients are actually getting weaker. The review notes that in older adults, strength declines roughly three times faster than lean mass and predicts mortality where lean mass does not. A 2026 review of 35 body-composition trials found none that measured objective physical function. The authors propose a pragmatic (but explicitly unvalidated) monitoring schedule using grip strength, five-times chair-stand time, and usual gait speed at baseline, 3, 6, and 12 months, with particular attention to older adults, those with low baseline strength, frailty, or rapid weight loss.
+
+Why it matters: This review directly challenges the assumption that tracking lean mass is sufficient during GLP-1-based weight loss, proposing that functional strength measures may be a more meaningful and mortality-relevant signal.
+
+Read the paper →
+
+Every paper we track is in the weekly research roundups.
 
 ## References
 
@@ -4886,11 +5246,11 @@ URL: https://liftwhileyoulose.com/off-ramp-calculator/
 
 Free tool
 
-What happens to your weight after you stop, and how a gradual taper and the muscle you kept change the trajectory. Anchored to the STEP 1 trial data, honest about what is measured and what is modeled.
+What happens to your weight after you stop, and how the muscle you kept changes the trajectory. Anchored to the STEP 1 trial data, honest about what is measured and what is modeled.
 
-Illustrative projection, not a prediction or medical advice. Only the 12-month cold-stop figure is trial-measured. Decisions about stopping or tapering belong to you and your prescriber.
+Illustrative projection, not a prediction or medical advice. On this curve, only the 12-month semaglutide cold-stop point is trial-measured; the muscle line is modeled. Decisions about stopping belong to you and your prescriber.
 
-Example person: 170 lb, 40 lb lost, gradual taper. Change any field above to use your own numbers.
+Example person: 170 lb, 40 lb lost. Change any field above to use your own numbers.
 
 Projected regain (12 mo) Weight at 12 months Share of loss you keep Cold-stop baseline
 
@@ -4912,17 +5272,17 @@ Two endings from the same start. Run the calculator above to see which muscle li
 
 The anchor is trial-measured. In the STEP 1 trial extension, people who stopped semaglutide regained about two-thirds of their lost weight within twelve months: mean net weight loss fell from 17.3 percent to 5.6 percent. [1] That two-thirds figure is the red line, and it is what the best available trial shows for a full stop. Most people face this transition, since roughly 65 percent discontinue within a year. [2]
 
-The taper and muscle lines are modeled, not measured. No trial isolates a taper schedule or a muscle-preservation protocol against regain, so the calculator projects a gradual taper and preserved muscle as reducing regain relative to a cold stop. That direction is well supported in principle, a slower return of appetite, continued treatment, and more metabolically active muscle all blunt rebound, but the exact size of the effect is an estimate. Treat the green line as a direction you can influence, not a promise.
+The muscle line is modeled, not measured. No trial isolates a muscle-preservation protocol against regain, so the calculator projects preserved muscle as reducing regain relative to a cold stop. The direction has support, since muscle is metabolically active tissue, but the exact size of the effect is an estimate. Treat the green line as a direction you can influence, not a promise.
 
-Why muscle changes the picture. Reviews of GLP-1 body-composition data place lean mass at anywhere from about 15 percent to 40 to 60 percent of total weight lost, [3] and resistance training has been shown to offset most diet-induced lean loss. [4] The regain risk is not only how many pounds return but their composition: regaining fat while muscle stays low trends toward sarcopenic obesity. [5] Arriving at your exit with muscle intact is the variable you most control.
+Why muscle changes the picture. Reviews of GLP-1 body-composition data place lean mass at anywhere from about 15 percent to 40 to 60 percent of total weight lost, [3] and in older adults dieting without a GLP-1, resistance training offset most diet-induced lean loss. [4] The regain risk is not only how many pounds return but their composition: regaining fat while muscle stays low trends toward sarcopenic obesity. [5] Arriving at your exit with muscle intact is the variable you most control.
 
 ## The four phases, and where muscle decides the ending
 
-The diagram above traces the journey in four phases. During active loss the medication suppresses appetite and weight falls fast, and this is when composition is set, because without countermeasures anywhere from about 15 percent to 40 to 60 percent of what you lose can be lean mass. [3] The plateau is where weight settles. The off-ramp, whether a cold stop or a gradual taper, is where appetite returns: in the STEP 1 trial extension people regained about two-thirds of their lost weight within a year of stopping semaglutide, and since roughly 65 percent of users discontinue within twelve months, most people reach this phase. [1] [2] Maintenance is the ending, and it splits in two. If you preserved muscle on the way down, you arrive with more metabolically active tissue and more reserve. If you did not, weight can return as fat while muscle stays low, the pattern that trends toward sarcopenic obesity. [5] The muscle you build during the loss phase is the reserve you spend later.
+The diagram above traces the journey in four phases. During active loss the medication suppresses appetite and weight falls fast, and this is when composition is set, because without countermeasures anywhere from about 15 percent to 40 to 60 percent of what you lose can be lean mass. [3] The plateau is where weight settles. The off-ramp is where appetite returns: in the STEP 1 trial extension people regained about two-thirds of their lost weight within a year of stopping semaglutide, and since roughly 65 percent of users discontinue within twelve months, most people reach this phase. [1] [2] Maintenance is the ending, and it splits in two. If you preserved muscle on the way down, you arrive with more metabolically active tissue and more reserve. If you did not, weight can return as fat while muscle stays low, the pattern that trends toward sarcopenic obesity. [5] The muscle you build during the loss phase is the reserve you spend later.
 
 ## Honest limits
 
-The two-thirds figure comes from one population (semaglutide, STEP 1) and your result may differ. For tirzepatide (Zepbound, Mounjaro), the SURMOUNT-4 trial points the same way: people switched to placebo after 36 weeks regained 14.0 percent of their body weight over the next year, and only 16.6 percent kept at least 80 percent of their loss. [6] The taper and muscle adjustments are illustrative projections, not trial outcomes, and the curve shape assumes regain is front-loaded and then plateaus. This is a planning tool to show the shape of the risk and the levers you hold, not a prediction of your body. Decisions about staying on, tapering, or stopping a GLP-1 belong to you and your prescriber.
+The two-thirds figure comes from one population (semaglutide, STEP 1) and your result may differ. For tirzepatide (Zepbound, Mounjaro), the SURMOUNT-4 trial points the same way: people switched to placebo after 36 weeks regained 14.0 percent of their body weight over the next year, and only 16.6 percent kept at least 80 percent of their loss. [6] The muscle adjustment is an illustrative projection, not a trial outcome, and the curve shape assumes regain is front-loaded and then plateaus. This is a planning tool to show the shape of the risk and the levers you hold, not a prediction of your body. Decisions about staying on or stopping a GLP-1 belong to you and your prescriber.
 
 ## Frequently asked
 
@@ -4930,17 +5290,13 @@ The two-thirds figure comes from one population (semaglutide, STEP 1) and your r
 
 In the best-documented trial, the STEP 1 extension, participants regained about two-thirds of their lost weight within a year of stopping semaglutide: mean net weight loss fell from 17.3 percent at the end of treatment to 5.6 percent twelve months later. That is the trial-level expectation for a full stop with nothing replacing the medication's effect on appetite.
 
-**Q:** Does tapering off slowly reduce weight regain?
-
-There is no trial that isolates a taper schedule, so the calculator models a gradual taper as reducing regain relative to a cold stop, based on the principle that a slower return of appetite and continued lifestyle habits blunt rebound. Treat the taper and muscle lines as directional projections; the one trial-measured figure is the two-thirds regained after a full stop.
-
 **Q:** Why does preserving muscle matter for regain?
 
 Muscle is metabolically active tissue, so arriving at your exit with more of it means a higher resting metabolism and more reserve. The bigger risk is composition: if you regain fat while muscle stays low, you trend toward a sarcopenic-obesity pattern. The loss phase, while you are still on the medication, is when you have the most control over how much muscle you carry into maintenance.
 
 **Q:** What happens to muscle across the phases of a GLP-1 journey?
 
-There are four phases. In active loss, weight falls fast and composition is set, since without countermeasures anywhere from about 15 percent to 40 to 60 percent of what you lose can be lean mass. The plateau is where weight settles. The off-ramp, whether a cold stop or a taper, is where appetite returns and most people regain about two-thirds of their lost weight within a year of stopping. Maintenance is the ending, and it splits by how much muscle you kept: preserve it during the loss phase and you carry a reserve into maintenance; lose it and weight can return as fat while muscle stays low, the pattern that trends toward sarcopenic obesity.
+There are four phases. In active loss, weight falls fast and composition is set, since without countermeasures anywhere from about 15 percent to 40 to 60 percent of what you lose can be lean mass. The plateau is where weight settles. The off-ramp is where appetite returns: in the STEP 1 trial extension, people regained about two-thirds of their lost weight within a year of stopping semaglutide. Maintenance is the ending, and it splits by how much muscle you kept: preserve it during the loss phase and you carry a reserve into maintenance; lose it and weight can return as fat while muscle stays low, the pattern that trends toward sarcopenic obesity.
 
 ## References
 
@@ -5165,73 +5521,6 @@ A large egg has about 6 g of protein, according to USDA FoodData Central. Three 
 
 ---
 
-# GLP-1 split dose calculator
-
-URL: https://liftwhileyoulose.com/split-dose-calculator/
-
-Free tool
-
-Divide a weekly dose into smaller injections on an even schedule. This is arithmetic on the weekly dose your prescriber set. It does not suggest a dose, and splitting is not the schedule on the label.
-
-Arithmetic only. This is not medical or dosing advice. It divides the weekly dose you enter and recommends no dose or schedule. A split schedule is not the one on the label. Confirm any change with your prescriber or pharmacist.
-
-Example numbers: 1 mg a week split into 2 injections, semaglutide. Enter the weekly dose your prescriber set.
-
-| Day | Dose | Spacing |
-| --- | --- | --- |
-
-Splitting a weekly dose is not the labeled schedule. Ozempic and Zepbound are labeled for one injection a week, and we know of no published trial of splitting a weekly dose into smaller injections, so it has not been shown to be safer, better tolerated or more effective. This tool only does the division. Tell your prescriber before you change how you inject, and ask your pharmacist whether your pen or vial can deliver the smaller dose.
-
-## How this is calculated
-
-The dose. Each injection is the weekly total divided by the number of injections you pick, shown in milligrams to three decimals. Under the schedule the calculator adds the injections back up so you can see the weekly total is unchanged.
-
-The days. Injections are spread as evenly as a seven-day week allows, counting from your first injection day. Two injections fall three and four days apart, three fall two, two and three days apart, and seven are daily.
-
-What it leaves out. It works in milligrams only. It does not convert to syringe units or milliliters, because for a vial that depends on the concentration printed on the label and a mistake there changes the dose you inject. It knows nothing about your device, your dose history or your prescriber's instructions.
-
-## What the labels say
-
-The Ozempic label says to administer once weekly on the same day each week, at any time of day, with or without meals, and gives a half-life of approximately 1 week. [1] The Zepbound label says once weekly, at any time of day, tells patients to take a missed dose within 4 days (96 hours) or skip it, and gives a half-life of approximately 5 to 6 days. [2] The Zepbound label also lists single-dose pens and single-dose vials that each hold one labeled dose, and a multi-dose vial and KwikPen that hold four. [2] The missed-dose rules above belong to once-weekly dosing; they do not carry over to a split schedule.
-
-## What is not known
-
-Searches for a split dose calculator turn up many tools and many clinic blogs. What they do not turn up is trial data. The approved labels and the trials behind them used one injection a week, and we know of no published study of splitting a weekly dose into smaller injections. That does not make it dangerous, and it does not make it useful. It means nobody has measured it, so any claim that a split schedule is gentler or works better is a guess. If your prescriber recommended a split schedule, this page is a way to check the arithmetic. If you are considering one yourself, the conversation to have first is with them.
-
-## Honest limits
-
-The division is exact; everything around it is not. Rounding can leave the total a hair off, your device may not be able to deliver the smaller dose, and a schedule that is not on the label is one your prescriber and insurer may not expect. Treat the result as a way to talk to your prescriber, not a plan.
-
-## Frequently asked
-
-**Q:** How do I split a weekly Ozempic or GLP-1 dose?
-
-Divide the weekly total your prescriber set by the number of injections, then space the injections as evenly as the week allows: two injections land on days 0 and 3 (for example Monday and Thursday). That is all this calculator does. Splitting is not the labeled schedule, so tell your prescriber before you change how you inject, and ask your pharmacist whether your pen or vial can deliver the smaller dose.
-
-**Q:** Is it safe to split a weekly GLP-1 dose into two injections?
-
-It has not been shown to be. The Ozempic and Zepbound labels specify one injection a week, and we know of no published trial of splitting a weekly dose into smaller injections, so there is no evidence that it is safer, better tolerated or more effective. If your prescriber chose a split schedule for you, follow their instructions. If you are thinking about it on your own, ask them first.
-
-**Q:** Does splitting change the total weekly dose?
-
-No. Two injections of half the weekly dose add up to the same total. The calculator shows that sum under the schedule, including when rounding to three decimals makes the total differ slightly.
-
-**Q:** Does this convert milligrams to units or milliliters?
-
-No, deliberately. It works in milligrams only. Converting to syringe units or milliliters for a vial depends on the concentration printed on that vial, and a mistake there changes the dose you inject. Ask your pharmacist or prescriber for that step.
-
-**Q:** Does it work for tirzepatide (Mounjaro, Zepbound)?
-
-The arithmetic is the same. The device is the catch: the Zepbound label lists single-dose pens and single-dose vials that each hold one labeled dose, so they cannot be divided, while its multi-dose vial and KwikPen hold four doses. Check your own product's label and ask your pharmacist.
-
-## References
-
-- Novo Nordisk. Ozempic (semaglutide) injection, prescribing information, section 2.1 (administration and missed dose) and clinical pharmacology (half-life). novo-pi.com/ozempic.pdf
-
-- Eli Lilly and Company. Zepbound (tirzepatide) injection, prescribing information, section 2.3 (missed dose), dosage forms and strengths, and clinical pharmacology (half-life). pi.lilly.com/us/zepbound-uspi.pdf
-
----
-
 # GLP-1 weight loss calculator
 
 URL: https://liftwhileyoulose.com/weight-loss-calculator/
@@ -5266,7 +5555,7 @@ The muscle estimate uses the same model as the site's other calculators. Reviews
 
 ## Honest limits
 
-Three limits apply. First, an average hides a wide spread: in STEP 1 about half of participants lost 15% or more, and some lost little. [1] Second, the trials ran 48 to 72 weeks, so the figures say nothing about year three or what happens after stopping (most people regain about two thirds of the loss within a year of stopping semaglutide). [8] Third, trial participants had close follow-up and counseling that everyday care may not match. Use this as a starting point for a conversation with your prescriber, not as a target.
+Three limits apply. First, an average hides a wide spread: in STEP 1 about half of participants lost 15% or more, and some lost little. [1] Second, the trials ran 48 to 72 weeks, so the figures say nothing about year three or what happens after stopping (in the STEP 1 extension, participants regained about two thirds of the loss within a year of stopping semaglutide). [8] Third, trial participants had close follow-up and counseling that everyday care may not match. Use this as a starting point for a conversation with your prescriber, not as a target.
 
 ## Frequently asked
 

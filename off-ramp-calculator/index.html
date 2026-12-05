@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Weight Regain Calculator: Ozempic, Wegovy and Zepbound</title>
-<meta name="description" content="Free calculator: how much weight you are likely to regain after stopping a GLP-1, and how a taper and preserved muscle change it. Anchored to STEP 1 trial data.">
+<meta name="description" content="Free calculator: how much weight you are likely to regain after stopping a GLP-1, and how preserved muscle changes the picture. Anchored to STEP 1 trial data.">
 <meta name="keywords" content="glp-1 weight regain calculator, weight regain after ozempic, stopping wegovy weight gain, mounjaro off-ramp, how much weight regain after glp-1, zepbound maintenance calculator">
 <link rel="canonical" href="https://liftwhileyoulose.com/off-ramp-calculator/">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lift While You Lose">
 <meta property="og:title" content="GLP-1 Weight Regain Calculator: What Happens After You Stop">
-<meta property="og:description" content="How much weight you're likely to regain after stopping a GLP-1, and how a taper plus preserved muscle change the picture. Anchored to trial data.">
+<meta property="og:description" content="How much weight you're likely to regain after stopping a GLP-1, and how preserved muscle changes the picture. Anchored to trial data.">
 <meta property="og:url" content="https://liftwhileyoulose.com/off-ramp-calculator/">
 <meta property="og:image" content="https://liftwhileyoulose.com/assets/og/weight-regain-calculator.jpg">
 <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="Weight regain calculator: what happens after Ozempic, Wegovy or Zepbound">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="GLP-1 Weight Regain Calculator">
-<meta name="twitter:description" content="Project your weight regain after stopping a GLP-1, and how a taper plus muscle change it. Based on trial data.">
+<meta name="twitter:description" content="Project your weight regain after stopping a GLP-1, and how preserved muscle changes it. Based on trial data.">
 <meta name="twitter:image" content="https://liftwhileyoulose.com/assets/og/weight-regain-calculator.jpg">
 <script type="application/ld+json">
 {
@@ -31,7 +31,7 @@
   "applicationCategory": "HealthApplication",
   "operatingSystem": "Any (web browser)",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "description": "Free calculator projecting weight regain after stopping a GLP-1 medication, anchored to the STEP 1 trial extension, with the effect of a gradual taper and preserved muscle."
+  "description": "Free calculator projecting weight regain after stopping a GLP-1 medication, anchored to the STEP 1 trial extension, with the modeled effect of preserved muscle."
 }
 </script>
 <script type="application/ld+json">
@@ -46,18 +46,13 @@
     },
     {
       "@type": "Question",
-      "name": "Does tapering off slowly reduce weight regain?",
-      "acceptedAnswer": { "@type": "Answer", "text": "There is no trial that isolates a taper schedule, so the calculator models a gradual taper as reducing regain relative to a cold stop, based on the principle that a slower return of appetite and continued lifestyle habits blunt rebound. Treat the taper and muscle lines as directional projections; the one trial-measured figure is the two-thirds regained after a full stop." }
-    },
-    {
-      "@type": "Question",
       "name": "Why does preserving muscle matter for regain?",
       "acceptedAnswer": { "@type": "Answer", "text": "Muscle is metabolically active tissue, so arriving at your exit with more of it means a higher resting metabolism and more reserve. The bigger risk is composition: if you regain fat while muscle stays low, you trend toward a sarcopenic-obesity pattern. The loss phase, while you are still on the medication, is when you have the most control over how much muscle you carry into maintenance." }
     },
     {
       "@type": "Question",
       "name": "What happens to muscle across the phases of a GLP-1 journey?",
-      "acceptedAnswer": { "@type": "Answer", "text": "There are four phases. In active loss, weight falls fast and composition is set, since without countermeasures anywhere from about 15 percent to 40 to 60 percent of what you lose can be lean mass. The plateau is where weight settles. The off-ramp, whether a cold stop or a taper, is where appetite returns and most people regain about two-thirds of their lost weight within a year of stopping. Maintenance is the ending, and it splits by how much muscle you kept: preserve it during the loss phase and you carry a reserve into maintenance; lose it and weight can return as fat while muscle stays low, the pattern that trends toward sarcopenic obesity." }
+      "acceptedAnswer": { "@type": "Answer", "text": "There are four phases. In active loss, weight falls fast and composition is set, since without countermeasures anywhere from about 15 percent to 40 to 60 percent of what you lose can be lean mass. The plateau is where weight settles. The off-ramp is where appetite returns: in the STEP 1 trial extension, people regained about two-thirds of their lost weight within a year of stopping semaglutide. Maintenance is the ending, and it splits by how much muscle you kept: preserve it during the loss phase and you carry a reserve into maintenance; lose it and weight can return as fat while muscle stays low, the pattern that trends toward sarcopenic obesity." }
     }
   ]
 }
@@ -90,7 +85,7 @@
       <p class="crumbs"><a href="/">Home</a><span>/</span>Weight-regain calculator</p>
       <p class="article-eyebrow">Free tool</p>
       <h1>GLP-1 weight-regain calculator</h1>
-      <p class="article-dek">What happens to your weight after you stop, and how a gradual taper and the muscle you kept change the trajectory. Anchored to the STEP 1 trial data, honest about what is measured and what is modeled.</p>
+      <p class="article-dek">What happens to your weight after you stop, and how the muscle you kept changes the trajectory. Anchored to the STEP 1 trial data, honest about what is measured and what is modeled.</p>
     </div>
   </header>
 
@@ -111,14 +106,6 @@
               <input id="lost" name="lost" type="number" inputmode="decimal" min="1" step="0.1" placeholder="e.g. 40" class="calc-in" autocomplete="off">
             </div>
             <div>
-              <label for="plan" class="calc-label">Your exit plan</label>
-              <select id="plan" name="plan" class="calc-in">
-                <option value="cold">Stop cold</option>
-                <option value="taper" selected>Gradual taper</option>
-                <option value="stay">Stay on a maintenance dose</option>
-              </select>
-            </div>
-            <div>
               <label for="muscle" class="calc-label">Muscle preservation during loss</label>
               <select id="muscle" name="muscle" class="calc-in">
                 <option value="yes" selected>Resistance training + enough protein</option>
@@ -133,8 +120,8 @@
 
       <p id="liveSummary" class="sr-only" role="status" aria-live="polite"></p>
       <div id="out" hidden style="margin-top:26px">
-        <p class="calc-caution"><strong>Illustrative projection, not a prediction or medical advice.</strong> Only the 12-month cold-stop figure is trial-measured. Decisions about stopping or tapering belong to you and your prescriber.</p>
-        <p id="exampleCaption" class="calc-example-note" style="margin:14px 0">Example person: 170 lb, 40 lb lost, gradual taper. Change any field above to use your own numbers.</p>
+        <p class="calc-caution"><strong>Illustrative projection, not a prediction or medical advice.</strong> On this curve, only the 12-month semaglutide cold-stop point is trial-measured; the muscle line is modeled. Decisions about stopping belong to you and your prescriber.</p>
+        <p id="exampleCaption" class="calc-example-note" style="margin:14px 0">Example person: 170 lb, 40 lb lost. Change any field above to use your own numbers.</p>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px">
           <div class="calc-stat"><span class="calc-n" id="regain"></span><span class="calc-l">Projected regain (12 mo)</span></div>
           <div class="calc-stat"><span class="calc-n" id="wt12"></span><span class="calc-l">Weight at 12 months</span></div>
@@ -154,7 +141,7 @@
         </div>
 
         <aside class="inline-capture">
-          <p><strong>Which line you follow is decided before you stop, not after.</strong> The free Protein Playbook has the protein target and the meal system that hold muscle through the taper. A short weekly digest of new research comes with it.</p>
+          <p><strong>Which line you follow is decided before you stop, not after.</strong> The free Protein Playbook has the protein target and the meal system that hold muscle through the months after you stop. A short weekly digest of new research comes with it.</p>
           <form data-subscribe data-source="calc:off-ramp" class="subscribe-form" novalidate>
             <input type="email" name="email" data-email placeholder="you@example.com" aria-label="Email address" autocomplete="email" required>
             <button type="submit" class="btn btn-primary">Email me the Protein Playbook</button>
@@ -168,7 +155,7 @@
         <p style="margin:0 0 14px;color:#45524c;font-size:var(--fs-body)">One journey, two endings. Lines are shown as a percentage of your starting level. This is an illustrative diagram of the trajectory, not tied to the numbers above.</p>
         <svg viewBox="0 0 720 400" width="100%" role="img" aria-labelledby="phaseTitle phaseDesc" style="max-width:100%;height:auto">
           <title id="phaseTitle">The four phases of a GLP-1 journey and what happens to muscle in each</title>
-          <desc id="phaseDesc">A timeline across four phases: active loss, plateau, off-ramp or taper, and maintenance. Body weight falls during active loss and the plateau, then partly regains during the off-ramp and maintenance. Muscle held with adequate protein and resistance training stays near its starting level. Muscle without those countermeasures falls steadily and stays low, the pattern that trends toward sarcopenic obesity when fat returns.</desc>
+          <desc id="phaseDesc">A timeline across four phases: active loss, plateau, off-ramp, and maintenance. Body weight falls during active loss and the plateau, then partly regains during the off-ramp and maintenance. Muscle held with adequate protein and resistance training stays near its starting level. Muscle without those countermeasures falls steadily and stays low, the pattern that trends toward sarcopenic obesity when fat returns.</desc>
           <rect x="56" y="44" width="161" height="286" fill="#f8fafc"/>
           <rect x="217" y="44" width="161" height="286" fill="#f1f5f9"/>
           <rect x="378" y="44" width="161" height="286" fill="#f8fafc"/>
@@ -186,7 +173,7 @@
           <text x="48" y="322" text-anchor="end" font-size="11" fill="#6b7280">70%</text>
           <text x="136.5" y="18" text-anchor="middle" font-size="12.5" font-weight="650" fill="#374151">Active loss</text>
           <text x="297.5" y="18" text-anchor="middle" font-size="12.5" font-weight="650" fill="#374151">Plateau</text>
-          <text x="458.5" y="18" text-anchor="middle" font-size="12.5" font-weight="650" fill="#374151">Off-ramp / taper</text>
+          <text x="458.5" y="18" text-anchor="middle" font-size="12.5" font-weight="650" fill="#374151">Off-ramp</text>
           <text x="619.5" y="18" text-anchor="middle" font-size="12.5" font-weight="650" fill="#374151">Maintenance</text>
           <text x="136.5" y="34" text-anchor="middle" font-size="10.5" fill="#9ca3af">weight falls fast</text>
           <text x="297.5" y="34" text-anchor="middle" font-size="10.5" fill="#9ca3af">weight settles</text>
@@ -215,30 +202,29 @@
       <div class="article" style="margin-top:34px">
         <h2>How this is calculated (and the research behind it)</h2>
         <p><strong>The anchor is trial-measured.</strong> In the STEP 1 trial extension, people who stopped semaglutide regained about two-thirds of their lost weight within twelve months: mean net weight loss fell from 17.3 percent to 5.6 percent.<sup><a href="#ref-1">1</a></sup> That two-thirds figure is the red line, and it is what the best available trial shows for a full stop. Most people face this transition, since roughly 65 percent discontinue within a year.<sup><a href="#ref-2">2</a></sup></p>
-        <p><strong>The taper and muscle lines are modeled, not measured.</strong> No trial isolates a taper schedule or a muscle-preservation protocol against regain, so the calculator projects a gradual taper and preserved muscle as reducing regain relative to a cold stop. That direction is well supported in principle, a slower return of appetite, continued treatment, and more metabolically active muscle all blunt rebound, but the exact size of the effect is an estimate. Treat the green line as a direction you can influence, not a promise.</p>
-        <p><strong>Why muscle changes the picture.</strong> Reviews of GLP-1 body-composition data place lean mass at anywhere from about 15 percent to 40 to 60 percent of total weight lost,<sup><a href="#ref-3">3</a></sup> and resistance training has been shown to offset most diet-induced lean loss.<sup><a href="#ref-4">4</a></sup> The regain risk is not only how many pounds return but their composition: regaining fat while muscle stays low trends toward sarcopenic obesity.<sup><a href="#ref-5">5</a></sup> Arriving at your exit with muscle intact is the variable you most control.</p>
+        <p><strong>The muscle line is modeled, not measured.</strong> No trial isolates a muscle-preservation protocol against regain, so the calculator projects preserved muscle as reducing regain relative to a cold stop. The direction has support, since muscle is metabolically active tissue, but the exact size of the effect is an estimate. Treat the green line as a direction you can influence, not a promise.</p>
+        <p><strong>Why muscle changes the picture.</strong> Reviews of GLP-1 body-composition data place lean mass at anywhere from about 15 percent to 40 to 60 percent of total weight lost,<sup><a href="#ref-3">3</a></sup> and in older adults dieting without a GLP-1, resistance training offset most diet-induced lean loss.<sup><a href="#ref-4">4</a></sup> The regain risk is not only how many pounds return but their composition: regaining fat while muscle stays low trends toward sarcopenic obesity.<sup><a href="#ref-5">5</a></sup> Arriving at your exit with muscle intact is the variable you most control.</p>
 
         <h2>The four phases, and where muscle decides the ending</h2>
-        <p>The diagram above traces the journey in four phases. During <strong>active loss</strong> the medication suppresses appetite and weight falls fast, and this is when composition is set, because without countermeasures anywhere from about 15 percent to 40 to 60 percent of what you lose can be lean mass.<sup><a href="#ref-3">3</a></sup> The <strong>plateau</strong> is where weight settles. The <strong>off-ramp</strong>, whether a cold stop or a gradual taper, is where appetite returns: in the STEP 1 trial extension people regained about two-thirds of their lost weight within a year of stopping semaglutide, and since roughly 65 percent of users discontinue within twelve months, most people reach this phase.<sup><a href="#ref-1">1</a></sup><sup><a href="#ref-2">2</a></sup> <strong>Maintenance</strong> is the ending, and it splits in two. If you preserved muscle on the way down, you arrive with more metabolically active tissue and more reserve. If you did not, weight can return as fat while muscle stays low, the pattern that trends toward sarcopenic obesity.<sup><a href="#ref-5">5</a></sup> The muscle you build during the loss phase is the reserve you spend later.</p>
+        <p>The diagram above traces the journey in four phases. During <strong>active loss</strong> the medication suppresses appetite and weight falls fast, and this is when composition is set, because without countermeasures anywhere from about 15 percent to 40 to 60 percent of what you lose can be lean mass.<sup><a href="#ref-3">3</a></sup> The <strong>plateau</strong> is where weight settles. The <strong>off-ramp</strong> is where appetite returns: in the STEP 1 trial extension people regained about two-thirds of their lost weight within a year of stopping semaglutide, and since roughly 65 percent of users discontinue within twelve months, most people reach this phase.<sup><a href="#ref-1">1</a></sup><sup><a href="#ref-2">2</a></sup> <strong>Maintenance</strong> is the ending, and it splits in two. If you preserved muscle on the way down, you arrive with more metabolically active tissue and more reserve. If you did not, weight can return as fat while muscle stays low, the pattern that trends toward sarcopenic obesity.<sup><a href="#ref-5">5</a></sup> The muscle you build during the loss phase is the reserve you spend later.</p>
 
         <h2>Honest limits</h2>
-        <p>The two-thirds figure comes from one population (semaglutide, STEP 1) and your result may differ. For tirzepatide (Zepbound, Mounjaro), the SURMOUNT-4 trial points the same way: people switched to placebo after 36 weeks regained 14.0 percent of their body weight over the next year, and only 16.6 percent kept at least 80 percent of their loss.<sup><a href="#ref-6">6</a></sup> The taper and muscle adjustments are illustrative projections, not trial outcomes, and the curve shape assumes regain is front-loaded and then plateaus. This is a planning tool to show the shape of the risk and the levers you hold, not a prediction of your body. Decisions about staying on, tapering, or stopping a GLP-1 belong to you and your prescriber.</p>
+        <p>The two-thirds figure comes from one population (semaglutide, STEP 1) and your result may differ. For tirzepatide (Zepbound, Mounjaro), the SURMOUNT-4 trial points the same way: people switched to placebo after 36 weeks regained 14.0 percent of their body weight over the next year, and only 16.6 percent kept at least 80 percent of their loss.<sup><a href="#ref-6">6</a></sup> The muscle adjustment is an illustrative projection, not a trial outcome, and the curve shape assumes regain is front-loaded and then plateaus. This is a planning tool to show the shape of the risk and the levers you hold, not a prediction of your body. Decisions about staying on or stopping a GLP-1 belong to you and your prescriber.</p>
       </div>
 
       <div class="article-cta">
         <p class="k">Go deeper</p>
         <h3>The GLP-1 Off-Ramp</h3>
-        <p>This tool shows the risk. The $5 mini-guide is the exit plan: a twelve-week taper-and-maintenance protocol built to carry your muscle and your results through the transition most people never plan for.</p>
-        <a class="btn btn-primary btn-lg" href="/guides/off-ramp/">Get The GLP-1 Off-Ramp &mdash; $5 &rarr;</a>
+        <p>This tool shows the risk. The $5 mini-guide covers what to train and eat if you and your prescriber decide to stop: twelve weeks built to carry your muscle through the transition most people never plan for.</p>
+        <a class="btn btn-primary btn-lg" href="/guides/off-ramp/">Get The GLP-1 Off-Ramp, $5 &rarr;</a>
         <p class="cta-secondary">Want the full training, protein, and maintenance system? The complete <a href="/#pricing">$19 handbook</a> covers it end to end.</p>
       </div>
       <div class="article">
         <h2>Frequently asked</h2>
         <div class="faq-list">
           <details><summary>How much weight do people regain after stopping a GLP-1?</summary><p>In the best-documented trial, the STEP 1 extension, participants regained about two-thirds of their lost weight within a year of stopping semaglutide: mean net weight loss fell from 17.3 percent at the end of treatment to 5.6 percent twelve months later. That is the trial-level expectation for a full stop with nothing replacing the medication&#x27;s effect on appetite.</p></details>
-          <details><summary>Does tapering off slowly reduce weight regain?</summary><p>There is no trial that isolates a taper schedule, so the calculator models a gradual taper as reducing regain relative to a cold stop, based on the principle that a slower return of appetite and continued lifestyle habits blunt rebound. Treat the taper and muscle lines as directional projections; the one trial-measured figure is the two-thirds regained after a full stop.</p></details>
           <details><summary>Why does preserving muscle matter for regain?</summary><p>Muscle is metabolically active tissue, so arriving at your exit with more of it means a higher resting metabolism and more reserve. The bigger risk is composition: if you regain fat while muscle stays low, you trend toward a sarcopenic-obesity pattern. The loss phase, while you are still on the medication, is when you have the most control over how much muscle you carry into maintenance.</p></details>
-          <details><summary>What happens to muscle across the phases of a GLP-1 journey?</summary><p>There are four phases. In active loss, weight falls fast and composition is set, since without countermeasures anywhere from about 15 percent to 40 to 60 percent of what you lose can be lean mass. The plateau is where weight settles. The off-ramp, whether a cold stop or a taper, is where appetite returns and most people regain about two-thirds of their lost weight within a year of stopping. Maintenance is the ending, and it splits by how much muscle you kept: preserve it during the loss phase and you carry a reserve into maintenance; lose it and weight can return as fat while muscle stays low, the pattern that trends toward sarcopenic obesity.</p></details>
+          <details><summary>What happens to muscle across the phases of a GLP-1 journey?</summary><p>There are four phases. In active loss, weight falls fast and composition is set, since without countermeasures anywhere from about 15 percent to 40 to 60 percent of what you lose can be lean mass. The plateau is where weight settles. The off-ramp is where appetite returns: in the STEP 1 trial extension, people regained about two-thirds of their lost weight within a year of stopping semaglutide. Maintenance is the ending, and it splits by how much muscle you kept: preserve it during the loss phase and you carry a reserve into maintenance; lose it and weight can return as fat while muscle stays low, the pattern that trends toward sarcopenic obesity.</p></details>
         </div>
       </div>
 
@@ -255,13 +241,13 @@
       </nav>
       <aside class="gear" aria-labelledby="gear-h">
         <h2 id="gear-h">Gear for the maintenance phase</h2>
-        <p class="gear-disclosure">Optional tools for holding muscle after you taper. As an Amazon Associate, we earn from qualifying purchases.</p>
+        <p class="gear-disclosure">Optional tools for holding muscle after you stop. As an Amazon Associate, we earn from qualifying purchases.</p>
         <ul class="gear-list">
           <li><a href="https://www.amazon.com/s?k=resistance+bands+set" target="_blank" rel="sponsored nofollow noopener">Resistance bands</a> are the simplest way to keep training the muscle you kept, at home with no gym.</li>
           <li><a href="https://www.amazon.com/s?k=digital+kitchen+food+scale" target="_blank" rel="sponsored nofollow noopener">A digital kitchen scale</a> keeps protein on target when the medication's appetite effect fades.</li>
           <li><a href="https://www.amazon.com/s?k=protein+shaker+bottle" target="_blank" rel="sponsored nofollow noopener">A shaker bottle</a> makes a fast protein serving a default habit, not an effort.</li>
-          <li><a href="https://www.amazon.com/s?k=optimum+nutrition+gold+standard+whey" target="_blank" rel="sponsored nofollow noopener">Whey protein powder</a> matters more after you taper, not less: appetite returns, but so does the risk of filling it with something other than protein.</li>
-          <li><a href="https://www.amazon.com/s?k=creatine+monohydrate+powder" target="_blank" rel="sponsored nofollow noopener">Creatine monohydrate</a> supports the training that protects the muscle you carried through the taper.</li>
+          <li><a href="https://www.amazon.com/s?k=optimum+nutrition+gold+standard+whey" target="_blank" rel="sponsored nofollow noopener">Whey protein powder</a> matters more after you stop, not less: appetite returns, but so does the risk of filling it with something other than protein.</li>
+          <li><a href="https://www.amazon.com/s?k=creatine+monohydrate+powder" target="_blank" rel="sponsored nofollow noopener">Creatine monohydrate</a> supports the training that protects the muscle you carried through the transition.</li>
         </ul>
       </aside>
       <div class="references" id="references">
@@ -282,7 +268,7 @@
 
 <footer>
   <div class="wrap">
-    <p class="foot-disclaimer">This calculator is educational and does not constitute medical advice. Its outputs are population-based projections, not measurements or predictions of your body, and it gives no medical or dosing advice. The split-dose calculator only does arithmetic on the prescription numbers you enter, so confirm any change with your prescriber or pharmacist. Decisions about starting, continuing, tapering, or stopping a GLP-1 medication belong to you and your prescribing clinician. Consult a qualified healthcare provider before changing your medication, nutrition, or exercise program.</p>
+    <p class="foot-disclaimer">This calculator is educational and does not constitute medical advice. Its outputs are population-based projections, not measurements or predictions of your body, and it gives no medical or dosing advice. Decisions about starting, continuing, tapering, or stopping a GLP-1 medication belong to you and your prescribing clinician. Consult a qualified healthcare provider before changing your medication, nutrition, or exercise program.</p>
     <div class="foot-legal">
       <span>&copy; 2026 Lift While You Lose. All rights reserved.</span>
       <span><a href="/terms/">Terms of Service</a></span>

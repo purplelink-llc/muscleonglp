@@ -37,6 +37,20 @@
   status = 301
   force = true
 
+# The split-dose calculator was removed 2026-12-05: the brand gives no dosing
+# content. Its URL and anything under it go to the tools hub.
+[[redirects]]
+  from = "/split-dose-calculator/*"
+  to = "/tools/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/split-dose-calculator"
+  to = "/tools/"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "http://www.liftwhileyoulose.com/*"
   to = "https://liftwhileyoulose.com/:splat"
