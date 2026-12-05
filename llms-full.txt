@@ -5555,7 +5555,7 @@ The muscle estimate uses the same model as the site's other calculators. Reviews
 
 ## Honest limits
 
-Three limits apply. First, an average hides a wide spread: in STEP 1 about half of participants lost 15% or more, and some lost little. [1] Second, the trials ran 48 to 72 weeks, so the figures say nothing about year three or what happens after stopping (most people regain about two thirds of the loss within a year of stopping semaglutide). [8] Third, trial participants had close follow-up and counseling that everyday care may not match. Use this as a starting point for a conversation with your prescriber, not as a target.
+Three limits apply. First, an average hides a wide spread: in STEP 1 about half of participants lost 15% or more, and some lost little. [1] Second, the trials ran 48 to 72 weeks, so the figures say nothing about year three or what happens after stopping (in the STEP 1 extension, participants regained about two thirds of the loss within a year of stopping semaglutide). [8] Third, trial participants had close follow-up and counseling that everyday care may not match. Use this as a starting point for a conversation with your prescriber, not as a target.
 
 ## Frequently asked
 
