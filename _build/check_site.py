@@ -94,6 +94,20 @@ def main():
             if d and not 70 <= dl <= 160:
                 warnings.append(f"{f}: description {dl} characters")
 
+    # Every Buy button states its price (checkout.js shows it on the confirm
+    # click), and that price must be the product's displayPrice in products.mjs.
+    prod_src = Path("netlify/functions/lib/products.mjs").read_text(encoding="utf-8")
+    display = dict(re.findall(r'"([a-z0-9-]+)": \{\n\s*displayPrice: (\d+)', prod_src))
+    for f, s in sorted(pages.items()):
+        for tag in re.findall(r"<button[^>]*\bdata-checkout\b[^>]*>", s):
+            pm = re.search(r'data-product="([^"]+)"', tag)
+            prod = pm.group(1) if pm else "muscleonglp-guide"
+            dp = re.search(r'data-price="(\d+)"', tag)
+            if not dp:
+                errors.append(f"{f}: Buy button for {prod} has no data-price")
+            elif display.get(prod) != dp.group(1):
+                errors.append(f"{f}: Buy button for {prod} says ${dp.group(1)}, products.mjs says ${display.get(prod)}")
+
     # Every sitemap URL must be a page that exists (a dated roundup URL once
     # pointed at a file that was never written and served 404).
     sm = Path("sitemap.xml")

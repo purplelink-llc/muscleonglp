@@ -7,7 +7,7 @@
 // (#<data-status>, or the nearest .checkout-status).
 //
 // Assent is a two-step button, not a checkbox. The first click turns the
-// button into "I agree. Continue to checkout", and the
+// button into "I agree. Pay $N on Stripe", and the
 // second click is the agreement: it sends accept_terms and the function
 // records the acceptance before the buyer can reach a payment page. This
 // replaced a required checkbox above the button (2026-09-11): people clicked
@@ -67,7 +67,11 @@
         // the checkbox, so the dashboard under-read real buyer intent.)
         agreed = true;
         if (window.mogTrack) window.mogTrack("checkout_click", product);
-        setState("I agree. Continue to checkout \u2192", false);
+        // Show the price on the click that agrees, so nobody reaches Stripe
+        // unsure what they are paying. data-price is checked against
+        // products.mjs by _build/check_site.py; without it, keep the old label.
+        var price = /^\d+$/.test(btn.dataset.price || "") ? btn.dataset.price : "";
+        setState(price ? "I agree. Pay $" + price + " on Stripe \u2192" : "I agree. Continue to checkout \u2192", false);
         setStatus("One more click. That button now confirms you accept the Terms of Service and the medical disclaimer.", "note");
         btn.classList.add("btn-agree");
         return;
