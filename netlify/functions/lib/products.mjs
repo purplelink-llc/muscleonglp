@@ -197,7 +197,7 @@ const DEFAULT_ORIGIN = "https://muscleonglp.netlify.app";
 
 /**
  * Public origin for building links. Falls back to the Netlify URL until
- * SITE_ORIGIN is set to https://getmuscleonglp.com (the custom domain, once its
+ * SITE_ORIGIN is set to https://liftwhileyoulose.com (the custom domain, once its
  * TLS certificate has provisioned on this site).
  */
 export function siteOrigin() {

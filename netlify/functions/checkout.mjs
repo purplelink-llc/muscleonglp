@@ -50,11 +50,13 @@ const STRIPE_API = "https://api.stripe.com/v1";
 // Stripe Checkout URL, so Origin must be checked against a fixed allowlist
 // rather than trusted verbatim (mirrors purplelink.llc's checkout.mjs).
 //
-// getmuscleonglp.com is the real custom domain (registered in Netlify DNS). It
-// is in the allowlist so a request from it is trusted, but the fallback stays
-// on the Netlify URL until SITE_ORIGIN is switched over — so success_url is
-// never built from the custom domain before its TLS certificate is live.
+// liftwhileyoulose.com is the main custom domain since 2026-12-05; the old
+// getmuscleonglp.com stays allowed while its 301s settle and old tabs are open.
+// The fallback stays on the Netlify URL until SITE_ORIGIN is switched over, so
+// success_url is never built from a domain whose TLS certificate is not live.
 const ALLOWED_ORIGINS = new Set([
+  "https://liftwhileyoulose.com",
+  "https://www.liftwhileyoulose.com",
   "https://getmuscleonglp.com",
   "https://www.getmuscleonglp.com",
   "https://muscleonglp.netlify.app",

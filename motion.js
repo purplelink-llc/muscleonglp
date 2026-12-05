@@ -1,4 +1,4 @@
-/* Motion for getmuscleonglp.com. Deferred, no dependencies, one shared
+/* Motion for liftwhileyoulose.com. Deferred, no dependencies, one shared
    IntersectionObserver, no scroll handlers. Everything here enhances
    content that is already fully visible: with JS off, with reduced motion,
    or if this file fails, the page shows its final state.

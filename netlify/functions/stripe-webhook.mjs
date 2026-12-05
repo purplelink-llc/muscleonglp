@@ -26,7 +26,7 @@
  * Optional:
  *   SITE_ORIGIN            Public origin used to build download links.
  *                          Defaults to the Netlify URL. Set to
- *                          https://getmuscleonglp.com once that custom domain's
+ *                          https://liftwhileyoulose.com once that custom domain's
  *                          TLS certificate has provisioned on this site.
  */
 
@@ -136,7 +136,7 @@ function downloadEmailHtml(title, url, bonus, button = "Download the PDF") {
   </p>
   <p style="font-size:14px;color:#45524c">If the button doesn't work, copy this link into your browser: ${url}</p>
   ${bonusBlock}
-  <p style="font-size:14px;color:#45524c;margin-top:24px">Start with your numbers: the <a href="https://getmuscleonglp.com/tools/" style="color:#2f6f5e;font-weight:600">free calculators</a> give you your protein target and a strength baseline in a few minutes.</p>
+  <p style="font-size:14px;color:#45524c;margin-top:24px">Start with your numbers: the <a href="https://liftwhileyoulose.com/tools/" style="color:#2f6f5e;font-weight:600">free calculators</a> give you your protein target and a strength baseline in a few minutes.</p>
   <p style="font-size:13px;color:#8a9993;margin-top:32px">This guide is educational and does not constitute medical advice. Consult your prescribing clinician before beginning a new exercise or nutrition program.</p>
   <p style="font-size:13px;color:#8a9993">Trouble downloading? Reply to this email and we'll help.</p>
 </div>`;
@@ -280,7 +280,7 @@ export default async function handler(request) {
     html: downloadEmailHtml(entry.title, link, bonus, DOWNLOAD_LABELS[entry.type] || "Download the PDF"),
     text: `Thanks for your purchase. Download ${entry.title} here: ${link}${
       bonus ? `\n\nYour free bonus, ${bonus.title}, is here: ${bonus.url}` : ""
-    }\n\nStart with your numbers: the free calculators give you your protein target and a strength baseline. https://getmuscleonglp.com/tools/`,
+    }\n\nStart with your numbers: the free calculators give you your protein target and a strength baseline. https://liftwhileyoulose.com/tools/`,
   });
 
   // Best-effort sale notification — never let a failure here affect the
@@ -290,7 +290,7 @@ export default async function handler(request) {
     await sendEmail({
       to: OPERATOR_EMAIL,
       subject: `[MuscleOnGLP] Sale: ${entry.title} to ${buyerEmail}`,
-      text: `New sale.\nProduct: ${product} (${entry.title})\nBuyer: ${buyerEmail}\nSession: ${session.id || "unknown"}\nAmount: ${session.amount_total ?? "unknown"} ${session.currency || ""}\nDownload link sent: ${link}\n\n--- Terms of Service acceptance ---\nAccepted: yes\nVersion: ${acceptance.termsVersion || TERMS_VERSION}\nAccepted at: ${acceptance.acceptedAt}\nIP (sha256, truncated): ${acceptance.ipHash}\nUser agent: ${acceptance.userAgent || "(none)"}\nTerms: ${"https://getmuscleonglp.com/terms/"}\nCustomer email send status: ${customerResult.status}${customerResult.detail ? ` (${customerResult.detail})` : ""}`,
+      text: `New sale.\nProduct: ${product} (${entry.title})\nBuyer: ${buyerEmail}\nSession: ${session.id || "unknown"}\nAmount: ${session.amount_total ?? "unknown"} ${session.currency || ""}\nDownload link sent: ${link}\n\n--- Terms of Service acceptance ---\nAccepted: yes\nVersion: ${acceptance.termsVersion || TERMS_VERSION}\nAccepted at: ${acceptance.acceptedAt}\nIP (sha256, truncated): ${acceptance.ipHash}\nUser agent: ${acceptance.userAgent || "(none)"}\nTerms: ${"https://liftwhileyoulose.com/terms/"}\nCustomer email send status: ${customerResult.status}${customerResult.detail ? ` (${customerResult.detail})` : ""}`,
       html: undefined,
     });
   } catch (_) {

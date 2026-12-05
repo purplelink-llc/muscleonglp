@@ -1,12 +1,12 @@
 # MuscleOnGLP: full text
 
-> Every free article and calculator page on getmuscleonglp.com as plain text, for AI assistants and search engines. Educational, not medical advice. Each claim cites a peer-reviewed or official source; references follow each page. Index of pages: https://getmuscleonglp.com/llms.txt
+> Every free article and calculator page on liftwhileyoulose.com as plain text, for AI assistants and search engines. Educational, not medical advice. Each claim cites a peer-reviewed or official source; references follow each page. Index of pages: https://liftwhileyoulose.com/llms.txt
 
 ---
 
 # A beginner's resistance-training plan for GLP-1 users, with a gym
 
-URL: https://getmuscleonglp.com/learn/beginner-resistance-training-glp1/
+URL: https://liftwhileyoulose.com/learn/beginner-resistance-training-glp1/
 Updated: 2026-10-27
 
 Training
@@ -131,7 +131,7 @@ Start with two full-body sessions a week on non-consecutive days, with 2 to 3 se
 
 # The best exercises to preserve muscle while losing weight on a GLP-1
 
-URL: https://getmuscleonglp.com/learn/best-exercises-preserve-muscle-glp1/
+URL: https://liftwhileyoulose.com/learn/best-exercises-preserve-muscle-glp1/
 Updated: 2026-10-27
 
 Training on a GLP-1
@@ -272,7 +272,7 @@ Not when it is programmed sensibly. An updated 2022 meta-analysis found that con
 
 # Whey, plant, or collagen: the best protein for muscle on a GLP-1
 
-URL: https://getmuscleonglp.com/learn/best-protein-for-muscle-on-glp1/
+URL: https://liftwhileyoulose.com/learn/best-protein-for-muscle-on-glp1/
 Updated: 2026-10-27
 
 GLP-1 & protein quality
@@ -361,7 +361,7 @@ Roughly 1.6 to 2.2 grams of protein per kilogram of body weight per day. A dose-
 
 # Best protein shakes for GLP-1 users: a 5-point label checklist
 
-URL: https://getmuscleonglp.com/learn/best-protein-shakes-glp1/
+URL: https://liftwhileyoulose.com/learn/best-protein-shakes-glp1/
 Updated: 2026-10-28
 
 GLP-1 & protein
@@ -448,7 +448,7 @@ A joint advisory from four medical societies suggests 1.2 to 1.6 g/kg of body we
 
 # Can you keep muscle on a GLP-1 without a gym?
 
-URL: https://getmuscleonglp.com/learn/build-muscle-glp1-no-gym/
+URL: https://liftwhileyoulose.com/learn/build-muscle-glp1-no-gym/
 Updated: 2026-10-27
 
 GLP-1 & muscle
@@ -567,7 +567,7 @@ Two to three full-body sessions a week, with 2 to 3 sets of 8 to 15 repetitions 
 
 # Can you build new muscle on a GLP-1, or only preserve what you have?
 
-URL: https://getmuscleonglp.com/learn/build-new-muscle-on-glp1/
+URL: https://liftwhileyoulose.com/learn/build-new-muscle-on-glp1/
 Updated: 2026-10-28
 
 Training & recomposition
@@ -670,7 +670,7 @@ Not yet with hypertrophy or strength gain as the primary outcome. A 2026 review 
 
 # Cardio vs. weights on a GLP-1: why muscle preservation needs resistance training
 
-URL: https://getmuscleonglp.com/learn/cardio-vs-weights-glp1/
+URL: https://liftwhileyoulose.com/learn/cardio-vs-weights-glp1/
 Updated: 2026-10-27
 
 Training on a GLP-1
@@ -771,7 +771,7 @@ For the best combination of outcomes, yes. Resistance training is the specific l
 
 # Can you take creatine with a GLP-1 like Ozempic, Zepbound or Mounjaro?
 
-URL: https://getmuscleonglp.com/learn/creatine-and-ozempic/
+URL: https://liftwhileyoulose.com/learn/creatine-and-ozempic/
 Updated: 2026-10-27
 
 GLP-1 & supplements
@@ -952,7 +952,7 @@ It can. Creatine is converted to creatinine, so supplementing can raise serum cr
 
 # Is a DEXA or InBody scan worth it on a GLP-1?
 
-URL: https://getmuscleonglp.com/learn/dexa-inbody-scan-glp1/
+URL: https://liftwhileyoulose.com/learn/dexa-inbody-scan-glp1/
 Updated: 2026-10-28
 
 Body composition
@@ -1063,7 +1063,7 @@ No. A scan is a useful data point, not a requirement. A free protein-target calc
 
 # The new Dietary Guidelines (2025–2030) on a GLP-1: what changes for muscle
 
-URL: https://getmuscleonglp.com/learn/dietary-guidelines-2025-glp1/
+URL: https://liftwhileyoulose.com/learn/dietary-guidelines-2025-glp1/
 Updated: 2026-10-27
 
 Nutrition
@@ -1152,7 +1152,7 @@ Not as a number. They say to prioritize fiber-rich whole grains, with 2 to 4 ser
 
 # Foundayo vs the Wegovy pill: weight loss, side effects and muscle
 
-URL: https://getmuscleonglp.com/learn/foundayo-vs-wegovy-pill/
+URL: https://liftwhileyoulose.com/learn/foundayo-vs-wegovy-pill/
 Updated: 2026-10-27
 
 Comparison
@@ -1247,7 +1247,7 @@ Probably some, like every GLP-1 medication, but neither pill's main trial report
 
 # How to fuel workouts on a GLP-1 when you are barely hungry
 
-URL: https://getmuscleonglp.com/learn/fuel-workouts-glp1/
+URL: https://liftwhileyoulose.com/learn/fuel-workouts-glp1/
 Updated: 2026-10-27
 
 Training & nutrition
@@ -1332,7 +1332,7 @@ Many people can, especially for short strength sessions. The exception is people
 
 # GLP-1 and muscle glossary
 
-URL: https://getmuscleonglp.com/learn/glossary/
+URL: https://liftwhileyoulose.com/learn/glossary/
 
 Reference
 
@@ -1344,7 +1344,7 @@ Bioimpedance (BIA) A way of estimating body composition by passing a small elect
 
 # GLP-1s, bone density, and fracture risk: what the evidence shows
 
-URL: https://getmuscleonglp.com/learn/glp1-bone-density-fracture-risk/
+URL: https://liftwhileyoulose.com/learn/glp1-bone-density-fracture-risk/
 Updated: 2026-10-27
 
 Emerging research
@@ -1489,7 +1489,7 @@ Mechanical loading is the best-supported lever. In a randomized trial of 160 old
 
 # GLP-1 dose schedules, side by side
 
-URL: https://getmuscleonglp.com/learn/glp1-dose-schedules/
+URL: https://liftwhileyoulose.com/learn/glp1-dose-schedules/
 Updated: 2026-10-27
 
 Reference
@@ -1614,7 +1614,7 @@ Not directly, but larger total weight loss means more absolute lean mass at risk
 
 # GLP-1 essentials: the gear that helps you keep muscle
 
-URL: https://getmuscleonglp.com/learn/glp1-essentials/
+URL: https://liftwhileyoulose.com/learn/glp1-essentials/
 Updated: 2026-10-27
 
 Gear
@@ -1693,7 +1693,7 @@ No supplement replaces protein from food and resistance training. Protein powder
 
 # Fiber on a GLP-1: how much, and what helps constipation
 
-URL: https://getmuscleonglp.com/learn/glp1-fiber-constipation/
+URL: https://liftwhileyoulose.com/learn/glp1-fiber-constipation/
 Updated: 2026-10-27
 
 Nutrition
@@ -1780,7 +1780,7 @@ Call your prescriber for constipation that is severe or lasts more than a few da
 
 # High-protein GLP-1 meal plan: a sample day with grams
 
-URL: https://getmuscleonglp.com/learn/glp1-high-protein-meal-plan/
+URL: https://liftwhileyoulose.com/learn/glp1-high-protein-meal-plan/
 Updated: 2026-10-27
 
 Nutrition
@@ -1846,7 +1846,7 @@ Several small servings work better than one large meal when appetite is low. Abo
 
 # High-protein meals and shakes for GLP-1 nausea days
 
-URL: https://getmuscleonglp.com/learn/glp1-high-protein-meals-nausea/
+URL: https://liftwhileyoulose.com/learn/glp1-high-protein-meals-nausea/
 Updated: 2026-10-28
 
 Nutrition
@@ -1951,7 +1951,7 @@ Yes. In a pooled analysis of the STEP 1 to 3 trials, 43.9 percent of people on s
 
 # Intermittent fasting on a GLP-1: is it safe for muscle?
 
-URL: https://getmuscleonglp.com/learn/glp1-intermittent-fasting-muscle/
+URL: https://liftwhileyoulose.com/learn/glp1-intermittent-fasting-muscle/
 Updated: 2026-10-27
 
 Nutrition
@@ -2079,7 +2079,7 @@ Many people with diabetes choose to fast. If you do, plan it with your clinician
 
 # GLP-1s and knee osteoarthritis pain: what the trial actually showed
 
-URL: https://getmuscleonglp.com/learn/glp1-knee-osteoarthritis-pain/
+URL: https://liftwhileyoulose.com/learn/glp1-knee-osteoarthritis-pain/
 Updated: 2026-10-27
 
 Evidence review
@@ -2224,7 +2224,7 @@ No. These medications are approved for weight management and for type 2 diabetes
 
 # GLP-1 macros: how to split protein, carbs and fat
 
-URL: https://getmuscleonglp.com/learn/glp1-macros/
+URL: https://liftwhileyoulose.com/learn/glp1-macros/
 Updated: 2026-10-27
 
 Nutrition
@@ -2310,7 +2310,7 @@ Constipation was among the most common side effects in the semaglutide trials, a
 
 # The GLP-1 micronutrient checklist: vitamin D, B12, and iron
 
-URL: https://getmuscleonglp.com/learn/glp1-micronutrients-vitamin-d-b12-iron/
+URL: https://liftwhileyoulose.com/learn/glp1-micronutrients-vitamin-d-b12-iron/
 Updated: 2026-10-27
 
 Nutrition
@@ -2427,7 +2427,7 @@ Ask your clinician about testing if you feel persistently tired, have been eatin
 
 # GLP-1 muscle loss by the numbers
 
-URL: https://getmuscleonglp.com/learn/glp1-muscle-loss-statistics/
+URL: https://liftwhileyoulose.com/learn/glp1-muscle-loss-statistics/
 Updated: 2026-10-27
 
 Reference
@@ -2502,7 +2502,7 @@ Citing these figures? A link to this page or the underlying study is appreciated
 
 # GLP-1s and muscle loss in women over 50: why menopause changes the math
 
-URL: https://getmuscleonglp.com/learn/glp1-muscle-loss-women-over-50/
+URL: https://liftwhileyoulose.com/learn/glp1-muscle-loss-women-over-50/
 Updated: 2026-10-28
 
 Women's health
@@ -2607,7 +2607,7 @@ The same two levers with the strongest evidence for anyone: resistance training 
 
 # Coming off a GLP-1 after 65: sarcopenia, falls, and why the plan changes
 
-URL: https://getmuscleonglp.com/learn/glp1-off-ramp-older-adults/
+URL: https://liftwhileyoulose.com/learn/glp1-off-ramp-older-adults/
 Updated: 2026-10-27
 
 Older adults
@@ -2712,7 +2712,7 @@ Keep resistance training and a real protein target in place through the transiti
 
 # Protein timing on a GLP-1: does when you eat protein matter for muscle?
 
-URL: https://getmuscleonglp.com/learn/glp1-protein-timing-muscle/
+URL: https://liftwhileyoulose.com/learn/glp1-protein-timing-muscle/
 Updated: 2026-10-28
 
 Nutrition
@@ -2809,7 +2809,7 @@ Not urgently. A meta-analysis of trials testing protein timing around resistance
 
 # Resting heart rate on a GLP-1: why it rises, and how to bring it down
 
-URL: https://getmuscleonglp.com/learn/glp1-resting-heart-rate/
+URL: https://liftwhileyoulose.com/learn/glp1-resting-heart-rate/
 Updated: 2026-10-27
 
 Side effects on a GLP-1
@@ -2926,7 +2926,7 @@ The best-studied habits are regular endurance training and yoga, which lowered r
 
 # GLP-1s, rapid weight loss, and tendon or joint health: what's known
 
-URL: https://getmuscleonglp.com/learn/glp1-tendon-joint-injury-risk/
+URL: https://liftwhileyoulose.com/learn/glp1-tendon-joint-injury-risk/
 Updated: 2026-10-27
 
 Emerging research
@@ -3037,7 +3037,7 @@ The same two levers with the strongest evidence for muscle also apply here: prog
 
 # Hitting your protein target on a GLP-1 as a vegetarian or vegan
 
-URL: https://getmuscleonglp.com/learn/glp1-vegan-vegetarian-protein/
+URL: https://liftwhileyoulose.com/learn/glp1-vegan-vegetarian-protein/
 Updated: 2026-10-27
 
 Nutrition
@@ -3215,7 +3215,7 @@ Three chocolate ready-to-drink plant shakes we checked on 2026-10-27 list 0 g of
 
 # 5 at-home ways to tell if you're losing muscle on a GLP-1
 
-URL: https://getmuscleonglp.com/learn/home-tests-muscle-loss-glp1/
+URL: https://liftwhileyoulose.com/learn/home-tests-muscle-loss-glp1/
 Updated: 2026-10-28
 
 Body composition
@@ -3314,7 +3314,7 @@ Weekly for your loaded-movement training log, since you are already doing the mo
 
 # How to keep muscle on a GLP-1: the 5-part plan
 
-URL: https://getmuscleonglp.com/learn/keep-muscle-on-glp1/
+URL: https://liftwhileyoulose.com/learn/keep-muscle-on-glp1/
 Updated: 2026-10-28
 
 GLP-1 & muscle
@@ -3489,7 +3489,7 @@ Weight usually comes back: about two thirds of the weight lost returned within a
 
 # What happens to your muscle when you stop Ozempic?
 
-URL: https://getmuscleonglp.com/learn/muscle-after-stopping-ozempic/
+URL: https://liftwhileyoulose.com/learn/muscle-after-stopping-ozempic/
 Updated: 2026-10-28
 
 GLP-1 & muscle
@@ -3610,7 +3610,7 @@ No trial shows that. The STEP trials did not track fat-versus-muscle composition
 
 # Foundayo (orforglipron) and muscle loss: what the trial data shows
 
-URL: https://getmuscleonglp.com/learn/orforglipron-muscle-loss/
+URL: https://liftwhileyoulose.com/learn/orforglipron-muscle-loss/
 Updated: 2026-10-27
 
 Emerging therapies
@@ -3709,7 +3709,7 @@ Yes. The FDA approved orforglipron for chronic weight management on April 1, 202
 
 # "Ozempic body," "Ozempic face," and "Ozempic butt": how much is actually muscle loss?
 
-URL: https://getmuscleonglp.com/learn/ozempic-body-face-muscle/
+URL: https://liftwhileyoulose.com/learn/ozempic-body-face-muscle/
 Updated: 2026-10-28
 
 Body composition
@@ -3812,7 +3812,7 @@ You cannot fully prevent skin laxity or facial volume loss with training, but sl
 
 # Loose skin vs. muscle loss after GLP-1 weight loss: how to tell the difference
 
-URL: https://getmuscleonglp.com/learn/ozempic-loose-skin-vs-muscle/
+URL: https://liftwhileyoulose.com/learn/ozempic-loose-skin-vs-muscle/
 Updated: 2026-10-27
 
 Body composition
@@ -3919,7 +3919,7 @@ That has not been directly tested. Excess skin after major weight loss is well d
 
 # Does Ozempic cause muscle loss? How much, and how to stop it
 
-URL: https://getmuscleonglp.com/learn/ozempic-muscle-loss/
+URL: https://liftwhileyoulose.com/learn/ozempic-muscle-loss/
 Updated: 2026-10-27
 
 GLP-1 & muscle
@@ -4053,7 +4053,7 @@ Watch strength and function rather than the scale: the same lifts or carries get
 
 # Ozempic for type 2 diabetes: does muscle preservation work the same as for weight loss?
 
-URL: https://getmuscleonglp.com/learn/ozempic-type-2-diabetes-muscle/
+URL: https://liftwhileyoulose.com/learn/ozempic-type-2-diabetes-muscle/
 Updated: 2026-07-17
 
 Type 2 diabetes
@@ -4158,7 +4158,7 @@ The two evidence-based levers, resistance training and adequate protein, are the
 
 # Ozempic vs Mounjaro vs Zepbound: which preserves more muscle?
 
-URL: https://getmuscleonglp.com/learn/ozempic-vs-mounjaro-vs-zepbound-muscle/
+URL: https://liftwhileyoulose.com/learn/ozempic-vs-mounjaro-vs-zepbound-muscle/
 Updated: 2026-10-27
 
 Comparing GLP-1 medications
@@ -4273,7 +4273,7 @@ Medication choice belongs to you and your clinician, and it turns on efficacy, s
 
 # GLP-1 weight-loss plateau: fat loss stalling, or muscle loss catching up?
 
-URL: https://getmuscleonglp.com/learn/ozempic-weight-loss-plateau-muscle/
+URL: https://liftwhileyoulose.com/learn/ozempic-weight-loss-plateau-muscle/
 Updated: 2026-10-28
 
 Body composition
@@ -4362,7 +4362,7 @@ Not mainly, as far as the evidence shows. A plateau is the expected shape of the
 
 # How much protein do you actually need on a GLP-1?
 
-URL: https://getmuscleonglp.com/learn/protein-on-glp1/
+URL: https://liftwhileyoulose.com/learn/protein-on-glp1/
 Updated: 2026-10-28
 
 GLP-1 & protein
@@ -4483,7 +4483,7 @@ Eat by schedule rather than by hunger, eat the protein on the plate first before
 
 # Retatrutide and muscle loss: what the trial data shows so far
 
-URL: https://getmuscleonglp.com/learn/retatrutide-muscle-loss/
+URL: https://liftwhileyoulose.com/learn/retatrutide-muscle-loss/
 Updated: 2026-10-27
 
 Emerging therapies
@@ -4584,7 +4584,7 @@ No. As of October 2026, retatrutide is not approved by the FDA for any use. The 
 
 # Signs you're losing muscle, not just fat, on a GLP-1
 
-URL: https://getmuscleonglp.com/learn/signs-of-muscle-loss-glp1/
+URL: https://liftwhileyoulose.com/learn/signs-of-muscle-loss-glp1/
 Updated: 2026-10-28
 
 GLP-1 & muscle
@@ -4687,7 +4687,7 @@ This article is educational and not a diagnosis. Talk to your clinician if you n
 
 # Starting a GLP-1? A muscle checklist for your first month
 
-URL: https://getmuscleonglp.com/learn/starting-glp1-checklist/
+URL: https://liftwhileyoulose.com/learn/starting-glp1-checklist/
 Updated: 2026-10-27
 
 Start here
@@ -4764,7 +4764,7 @@ Track strength, not just weight. A grip reading and a five-times chair-stand tim
 
 # Lean body mass calculator
 
-URL: https://getmuscleonglp.com/lean-body-mass-calculator/
+URL: https://liftwhileyoulose.com/lean-body-mass-calculator/
 
 Free tool
 
@@ -4820,7 +4820,7 @@ Less so. Height-and-weight equations were built mostly in people without obesity
 
 # GLP-1 muscle loss calculator
 
-URL: https://getmuscleonglp.com/muscle-loss-calculator/
+URL: https://liftwhileyoulose.com/muscle-loss-calculator/
 
 Free tool
 
@@ -4882,7 +4882,7 @@ The evidence points to two levers. Eat enough protein, around 1.6 g/kg of body w
 
 # GLP-1 weight-regain calculator
 
-URL: https://getmuscleonglp.com/off-ramp-calculator/
+URL: https://liftwhileyoulose.com/off-ramp-calculator/
 
 Free tool
 
@@ -4960,7 +4960,7 @@ There are four phases. In active loss, weight falls fast and composition is set,
 
 # GLP-1 protein and calorie calculator
 
-URL: https://getmuscleonglp.com/protein-calculator/
+URL: https://liftwhileyoulose.com/protein-calculator/
 
 Free tool
 
@@ -5089,7 +5089,7 @@ Total weight loss is driven by the calorie deficit and is similar either way. Wh
 
 # Protein food calculator
 
-URL: https://getmuscleonglp.com/protein-food-calculator/
+URL: https://liftwhileyoulose.com/protein-food-calculator/
 
 Free tool
 
@@ -5167,7 +5167,7 @@ A large egg has about 6 g of protein, according to USDA FoodData Central. Three 
 
 # GLP-1 split dose calculator
 
-URL: https://getmuscleonglp.com/split-dose-calculator/
+URL: https://liftwhileyoulose.com/split-dose-calculator/
 
 Free tool
 
@@ -5234,7 +5234,7 @@ The arithmetic is the same. The device is the catch: the Zepbound label lists si
 
 # GLP-1 weight loss calculator
 
-URL: https://getmuscleonglp.com/weight-loss-calculator/
+URL: https://liftwhileyoulose.com/weight-loss-calculator/
 
 Free tool
 
@@ -5320,7 +5320,7 @@ Reviews of the trial data put lean mass at anywhere from about 15% to 40 to 60% 
 
 # Muscle strength check
 
-URL: https://getmuscleonglp.com/muscle-strength-check/
+URL: https://liftwhileyoulose.com/muscle-strength-check/
 
 Free tool
 

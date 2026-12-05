@@ -1,4 +1,4 @@
-/* Amazon Associates auto-tagger for getmuscleonglp.com.
+/* Amazon Associates auto-tagger for liftwhileyoulose.com.
  *
  * ACTIVATE: set TAG below to your approved Amazon Associates tracking id
  * (looks like "muscleonglp-20"), then deploy. Until it is set this file is a
