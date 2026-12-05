@@ -98,7 +98,7 @@ export default async function handler(request) {
       body: JSON.stringify({
         email_address: email,
         tags: ["protein-playbook", source],
-        referrer_url: "https://getmuscleonglp.com/",
+        referrer_url: "https://liftwhileyoulose.com/",
         metadata: { magnet_url: magnetUrl },
       }),
     });

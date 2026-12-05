@@ -51,7 +51,7 @@ export default async function handler(request) {
     if (!secret) return fail(500, "misconfigured", "MAGNET_SIGNING_SECRET not set.");
     if (!verifyMagnetToken(magnet, secret)) {
       return fail(403, "magnet_invalid",
-        "That download link is invalid or has expired. Enter your email again on getmuscleonglp.com for a fresh one.");
+        "That download link is invalid or has expired. Enter your email again on liftwhileyoulose.com for a fresh one.");
     }
     const entry = PRODUCTS[MAGNET_PRODUCT];
     let mbytes;

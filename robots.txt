@@ -17,4 +17,4 @@ User-agent: Applebot-Extended
 Disallow: /stats/
 Allow: /
 
-Sitemap: https://getmuscleonglp.com/sitemap.xml
+Sitemap: https://liftwhileyoulose.com/sitemap.xml

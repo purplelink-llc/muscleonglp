@@ -8,7 +8,7 @@ Usage (from the repo root, after committing page changes): python3 _build/sitema
 import re, subprocess
 from pathlib import Path
 
-SITE = "https://getmuscleonglp.com/"
+SITE = "https://liftwhileyoulose.com/"
 
 def page_file(loc):
     rel = loc[len(SITE):]

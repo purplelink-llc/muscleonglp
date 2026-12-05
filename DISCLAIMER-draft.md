@@ -1,6 +1,6 @@
 # Medical & Content Disclaimer (draft — 2026-07-11)
 
-> Draft for the getmuscleonglp.com legal/footer + guide front matter. Review
+> Draft for the liftwhileyoulose.com legal/footer + guide front matter. Review
 > with an attorney before publishing; this is not legal advice.
 
 ## Full version (legal page / guide front matter)

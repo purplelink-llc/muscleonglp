@@ -896,7 +896,7 @@ form#calc.pf { overflow: visible; }
   #chartWrap, #planWrap, #macroRow { break-inside: avoid; }
   .calc-stat { border: 1px solid #ccc; break-inside: avoid; }
   .references { font-size: 9pt; }
-  main::after { content: "Printed from getmuscleonglp.com. Population-based estimates, not medical advice."; display: block; margin-top: 16px; font-size: 9pt; }
+  main::after { content: "Printed from liftwhileyoulose.com. Population-based estimates, not medical advice."; display: block; margin-top: 16px; font-size: 9pt; }
 }
 
 /* Muscle-loss calculator: lean mass at risk as three bars on one scale. */
