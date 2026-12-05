@@ -1,8 +1,9 @@
 // GLP-1 muscle & weight-loss calculator. External file (site CSP is
 // script-src 'self'). Equations: BMR = Mifflin-St Jeor (1990); TDEE = BMR x PAL;
 // pace->deficit via ~7700 kcal/kg (Wishnofsky 1958, a linear approximation);
-// protein 1.6-2.2 g/kg (Morton 2018), with the 1.2-1.6 g/kg GLP-1 advisory range
-// shown beside it; muscle split from the shared model in /glp1-model.js (Neeland
+// protein 1.2-1.6 g/kg (the GLP-1 joint advisory and 2025-2030 Dietary Guidelines
+// range, the same target the protein-food calculator uses), with the 1.6-2.2 g/kg
+// range used in lean-mass studies (Morton 2018) shown beside it; muscle split from the shared model in /glp1-model.js (Neeland
 // 2024 range, Sardeli 2018 offset), the same numbers the muscle-loss calculator uses.
 // The chart is drawn as inline SVG (no third-party library).
 (function () {
@@ -13,7 +14,7 @@
   var LEAN_NOPLAN = M.noPlan("other");    // lean fraction of loss without countermeasures (40%)
   var PLAN = M.plan("other");             // best case with countermeasures: [~2%, 15%]
   var LEAN_PLAN_LOW = PLAN[0], LEAN_PLAN_HIGH = PLAN[1];
-  var P_LOW = 1.6, P_HIGH = 2.2, ADV_LOW = 1.2, ADV_HIGH = 1.6;   // g/kg
+  var P_LOW = 1.2, P_HIGH = 1.6, STUDY_LOW = 1.6, STUDY_HIGH = 2.2;   // g/kg
   var errBox = $("calcError"), liveBox = $("liveSummary"), liveTimer = null;
   var FIELDS = ["age", "height", "weight", "goal"];
 
@@ -71,7 +72,7 @@
     var deficit = pace * KCAL_PER_KG / 7;
     var target = tdee - deficit;
     var pLow = Math.round(kg * P_LOW), pHigh = Math.round(kg * P_HIGH);
-    var aLow = Math.round(kg * ADV_LOW), aHigh = Math.round(kg * ADV_HIGH);
+    var sLow = Math.round(kg * STUDY_LOW), sHigh = Math.round(kg * STUDY_HIGH);
 
     $("bmr").textContent = fmt(bmr) + " kcal";
     $("tdee").textContent = fmt(tdee) + " kcal";
@@ -79,14 +80,14 @@
     $("deficit").textContent = "−" + fmt(deficit) + " kcal";
     $("protein").textContent = pLow + "–" + pHigh + " g";
     // The same target per pound of body weight, the unit most US searchers use.
-    if ($("proteinLb")) { $("proteinLb").textContent = "(" + (P_LOW * LB).toFixed(2) + "–" + (P_HIGH * LB).toFixed(1) + " g/lb)"; }
+    if ($("proteinLb")) { $("proteinLb").textContent = "(" + (P_LOW * LB).toFixed(2) + "–" + (P_HIGH * LB).toFixed(2) + " g/lb)"; }
     medNote();
-    $("advRange").textContent = aLow + " to " + aHigh + " g a day (" + ADV_LOW + " to " + ADV_HIGH + " g/kg)";
+    $("studyRange").textContent = sLow + " to " + sHigh + " g a day (" + STUDY_LOW + " to " + STUDY_HIGH + " g/kg)";
     $("permeal").textContent = Math.round(pLow / meals) + "–" + Math.round(pHigh / meals) + " g";
     var permealLabel = $("permealLabel");
     if (permealLabel) { permealLabel.textContent = "Protein / meal (×" + meals + ")"; }
     drawPlan(meals, pLow, pHigh);
-    drawMacros(target, pLow);
+    drawMacros(target, pHigh);   // macro row at 1.6 g/kg, the top of the range
 
     if (goalKg > 0 && goalKg < kg) {
       var totalKg = kg - goalKg;
