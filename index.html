@@ -209,7 +209,6 @@
 </header>
 
 <main id="main" tabindex="-1">
-
 <!-- HERO -->
 <section class="hero">
   <div class="wrap hero-grid">
@@ -218,8 +217,8 @@
       <h1>Lift while you lose.</h1>
       <p class="lead">Short strength sessions, a protein number you can hit on a small appetite, and one strength test to track. Built for nausea days, with a source behind every figure.</p>
       <div class="hero-cta">
-        <a class="btn btn-primary btn-lg" href="#free">Get the free Protein Playbook &rarr;</a>
-        <a class="btn btn-ghost btn-lg" href="#pricing">See the plans and guides</a>
+        <a class="btn btn-primary btn-lg" href="#free" data-focus-tool>Get your protein number &rarr;</a>
+        <a class="hero-link" href="/guides/">See the guides &rarr;</a>
       </div>
       <div class="hero-trust">
         <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg> A minimum session for nausea days</span>
@@ -237,6 +236,44 @@
         <span class="n">54</span>
         <span class="l">cited<br>references</span>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- FREE PROTEIN TOOL + PROTEIN PLAYBOOK (the primary conversion). Numbers from /glp1-model.js, shared with /protein-calculator/. -->
+<section class="section capture" id="free">
+  <div class="wrap center home-free">
+    <span class="eyebrow">Free</span>
+    <h2>Your protein number</h2>
+    <p class="lead">Enter your weight. You get the daily range a four-society GLP-1 advisory uses, split across four meals.</p>
+    <form id="homeTool" class="home-tool" novalidate>
+      <label class="ht-label" for="htWeight">Your weight</label>
+      <div class="ht-row">
+        <input id="htWeight" class="calc-in" type="number" inputmode="decimal" min="1" max="880" step="any" autocomplete="off" aria-describedby="htError">
+        <select id="htUnit" class="calc-in" aria-label="Weight unit">
+          <option value="lb" selected>lb</option>
+          <option value="kg">kg</option>
+        </select>
+        <button type="submit" class="btn btn-primary">Show my number</button>
+      </div>
+      <p id="htError" class="field-error" role="alert" hidden></p>
+    </form>
+    <div id="htOut" class="ht-out" aria-live="polite" hidden>
+      <p class="ht-n"><span id="htRange"></span> of protein a day</p>
+      <p class="ht-meal">About <span id="htMeal"></span> at each of four meals.</p>
+      <p class="ht-study">Lean-mass studies used more, <span id="htStudy"></span> a day (1.6 to 2.2 g/kg), in people doing resistance training.</p>
+      <p class="ht-src">Range: 1.2 to 1.6 g per kg of body weight a day, from the 2025&ndash;2030 Dietary Guidelines and a four-society GLP-1 advisory. Check this with your prescriber or dietitian, especially if you have kidney disease.</p>
+      <a class="ht-more" href="/protein-calculator/">Full calculator: calories and macros &rarr;</a>
+    </div>
+    <div class="ht-playbook">
+      <h3>Get The Protein Playbook, free</h3>
+      <p>A 12-page guide to hitting your protein target on a suppressed appetite: your exact daily number, a four-meal system, a food table and three sample days, every figure cited. Yours free for your email, with a short weekly digest of new GLP-1 muscle research. Unsubscribe anytime.</p>
+      <form data-subscribe data-source="home" class="subscribe-form" novalidate>
+      <input type="email" name="email" data-email placeholder="you@example.com" aria-label="Email address" autocomplete="email" required>
+      <button type="submit" class="btn btn-primary btn-lg">Send me the Protein Playbook</button>
+      <p class="subscribe-status" role="status" aria-live="polite"></p>
+    </form>
+      <p class="guarantee">No spam. The Protein Playbook plus the weekly research digest, nothing else.</p>
     </div>
   </div>
 </section>
@@ -280,7 +317,7 @@
   <div class="wrap center">
     <h2>What is in the handbook</h2>
     <p class="lead">Thirty-three pages of specific, cited, do-this-now guidance covering medications, training, running, nutrition, and supplements, written for the reality of being on a GLP-1.</p>
-    <div class="feature-grid" style="text-align:left">
+    <div class="feature-grid feature-grid-4">
       <div class="feature">
         <div class="feature-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4v16M18 4v16M6 8h12M6 16h12"/></svg></div>
         <h3>Two ready-to-run routines</h3>
@@ -297,196 +334,11 @@
         <p>How to keep training on nausea and low-energy days, and how to time sessions around your injection.</p>
       </div>
       <div class="feature">
-        <div class="feature-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></div>
-        <h3>The maintenance plan</h3>
-        <p>Why muscle is your insurance for the day you stop, backed by the weight-regain data most guides ignore.</p>
-      </div>
-      <div class="feature">
-        <div class="feature-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.5 6.5L21 9l-5 4 1.5 7L12 16l-5.5 4L8 13 3 9l6.5-.5z"/></svg></div>
-        <h3>Micronutrient guardrails</h3>
-        <p>The vitamins and minerals GLP-1 users commonly run low on, and what the evidence says about monitoring them.</p>
-      </div>
-      <div class="feature">
         <div class="feature-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg></div>
         <h3>Every claim cited</h3>
         <p>54 references to peer-reviewed studies and registered trials, each with a live link.</p>
       </div>
     </div>
-  </div>
-</section>
-
-      <section class="section capture" id="free">
-  <div class="wrap center" style="max-width:640px">
-    <span class="eyebrow">Free</span>
-    <h2>Get The Protein Playbook, free</h2>
-    <p class="lead">A 12-page guide to hitting your protein target on a suppressed appetite: your exact daily number, a four-meal system, a food table and three sample days, every figure cited. Yours free for your email, with a short weekly digest of new GLP-1 muscle research. Unsubscribe anytime.</p>
-    <form data-subscribe data-source="home" class="subscribe-form" novalidate>
-      <input type="email" name="email" data-email placeholder="you@example.com" aria-label="Email address" autocomplete="email" required>
-      <button type="submit" class="btn btn-primary btn-lg">Send me the Protein Playbook</button>
-      <p class="subscribe-status" role="status" aria-live="polite"></p>
-    </form>
-    <p class="guarantee">No spam. The Protein Playbook plus the weekly research digest, nothing else.</p>
-  </div>
-</section>
-
-<!-- EVIDENCE -->
-<section class="section" id="evidence">
-  <div class="wrap">
-    <div class="evidence-grid">
-      <div>
-        <p class="evidence-quote">Most GLP-1 fitness advice is recycled and unsourced. This guide is built from the actual clinical literature, and shows its work on every page.</p>
-        <a class="btn btn-ghost" href="/evidence/" style="margin-top:22px">Browse the full evidence library &rarr;</a>
-      </div>
-      <div class="cite-list">
-        <div class="cite"><span class="badge">STEP 1</span><p><strong>Weight regain after stopping.</strong> Two-thirds of lost weight returned within a year of stopping semaglutide. <em>Diabetes, Obesity &amp; Metabolism</em>, 2022.</p></div>
-        <div class="cite"><span class="badge">Meta-analysis</span><p><strong>Resistance training preserves muscle.</strong> Offset ~93.5% of diet-induced lean-mass loss (+0.82&nbsp;kg). <em>Nutrients</em>, 2018.</p></div>
-        <div class="cite"><span class="badge">49 trials</span><p><strong>The protein target.</strong> ~1.6&nbsp;g/kg/day identified as the breakpoint for fat-free-mass benefit. <em>Br J Sports Medicine</em>, 2018.</p></div>
-        <div class="cite"><span class="badge">STEP 1&ndash;3</span><p><strong>Side effects are real but transient.</strong> GI events clustered during dose escalation and declined thereafter. <em>Diabetes, Obesity &amp; Metabolism</em>, 2022.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CREDIBILITY -->
-<section class="section credibility">
-  <div class="wrap center">
-    <span class="eyebrow">Who's behind it</span>
-    <h2>Built from the primary studies</h2>
-    <p class="lead">This site is published by Purplelink LLC (see <a href="/about/">About</a> for who to contact). A researcher and software engineer reads the primary studies and turns them into short plans, checks and food ideas, and every figure links to its source so you can check it yourself. We are not clinicians, and nothing here is medical advice: talk to your prescriber about your medication.</p>
-  </div>
-</section>
-
-<!-- LATEST RESEARCH -->
-<section class="section latest-research">
-  <div class="wrap">
-    <div class="center">
-      <span class="eyebrow">Updated weekly</span>
-      <h2>New research, summarized every week</h2>
-      <p class="lead">Every week we read the new peer-reviewed work on GLP-1 therapy and muscle, and summarize what matters. Here is the most recent.</p>
-    </div>
-    <div class="lr-grid" data-latest-research>
-      <p class="lr-fallback"><a href="/research/">Browse the weekly research digests &rarr;</a></p>
-    </div>
-    <div class="center" style="margin-top:26px"><a class="btn btn-ghost" href="/research/">Browse all research digests &rarr;</a></div>
-  </div>
-</section>
-
-<!-- PREVIEW -->
-<section class="section features">
-  <div class="wrap center">
-    <h2>Sample pages</h2>
-    <p class="lead">Every figure is built from cited data, not stock clip-art.</p>
-    <div class="preview-strip">
-      <img src="/assets/preview1.webp" width="1105" height="1430" alt="Guide page showing how much GLP-1 weight loss is lean mass, with a comparison chart" loading="lazy">
-      <img src="/assets/preview2.webp" width="1105" height="1430" alt="Guide page showing the weight-regain timeline after stopping semaglutide" loading="lazy">
-      <img src="/assets/preview3.webp" width="1105" height="1430" alt="Guide page showing resistance-training routines and exercise alternatives" loading="lazy">
-    </div>
-  </div>
-</section>
-
-<!-- WHY NOT CHATGPT -->
-<section class="section why-ai">
-  <div class="wrap">
-    <div class="center">
-      <h2>Why not just ask ChatGPT?</h2>
-      <p class="lead">A chatbot will answer, but it summarizes one prompt at a time and can invent a citation as easily as a fact. This guide is the finished work.</p>
-    </div>
-    <ul class="why-list">
-      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg><div><strong>It synthesizes the evidence</strong> across 54 references into one coherent protocol, instead of summarizing whichever paper you happen to ask about.</div></li>
-      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg><div><strong>Every recommendation is cited</strong> to a real, linked, peer-reviewed source you can check..</div></li>
-      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg><div><strong>It is internally consistent.</strong> The protein target, the training plan, and the maintenance phase were written to work together, not assembled from separate chats.</div></li>
-      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg><div><strong>It is written for GLP-1 reality:</strong> a suppressed appetite, nausea on dose increases, and the day you eventually come off the medication.</div></li>
-    </ul>
-  </div>
-</section>
-
-<!-- FREE ARTICLES -->
-<!-- The homepage linked to nothing under /learn/ at all: every outbound link
-     went to a $1 product page or a hub. That sent the whole site's strongest
-     internal signal to thin sales pages and none to the long cited articles
-     that are supposed to rank. On the creatine cluster it showed up plainly,
-     with the 659-word guide page outranking the 2,900-word article on the
-     query the article was written to answer. -->
-<section class="section" id="calculators">
-  <div class="wrap center">
-    <h2>Seven free calculators</h2>
-    <p class="lead">Each runs in your browser, shows its sources, and can be shared as a link or printed for an appointment. Just starting? Begin with the <a href="/learn/starting-glp1-checklist/">first-month checklist</a>.</p>
-    <div class="tool-strip">
-      <a class="tool-tile" href="/protein-calculator/"><strong>Calories, protein and macros</strong><span>Your daily targets, per-meal grams, fat, carbs and fiber</span></a>
-      <a class="tool-tile" href="/protein-food-calculator/"><strong>Protein food calculator</strong><span>Tap the foods you eat and watch the day add up</span></a>
-      <a class="tool-tile" href="/muscle-loss-calculator/"><strong>Muscle loss</strong><span>The lean share of your loss, with and without a plan</span></a>
-      <a class="tool-tile" href="/lean-body-mass-calculator/"><strong>Lean body mass</strong><span>Your lean mass now, and what a loss could take</span></a>
-      <a class="tool-tile" href="/muscle-strength-check/"><strong>Strength check</strong><span>Grip by age and sex, plus a timed chair stand</span></a>
-      <a class="tool-tile" href="/weight-loss-calculator/"><strong>Weight loss</strong><span>Trial averages for each drug, applied to your weight</span></a>
-      <a class="tool-tile" href="/off-ramp-calculator/"><strong>Weight regain</strong><span>What the trials found after stopping, and what changes it</span></a>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="free-articles">
-  <div class="wrap center">
-    <span class="eyebrow">Free &amp; fully cited</span>
-    <h2>Read the research before you buy anything.</h2>
-    <p class="lead">Every question the guides answer is covered free and in full here first. The paid PDFs exist to make it printable and portable, not to gate the evidence. Want the whole plan on one page first? Read <a href="/learn/keep-muscle-on-glp1/">how to keep muscle on a GLP-1</a>.</p>
-
-    <div class="learn-grid">
-      <article class="learn-card">
-        <p class="lc-kicker">Start here</p>
-        <h3><a href="/learn/starting-glp1-checklist/">Just starting a GLP-1? A first-month checklist</a></h3>
-        <p>Five steps in order: your protein target, a strength baseline, a training plan, a side-effect plan and a four-week check, each with the free tool that does it.</p>
-        <a class="lc-more" href="/learn/starting-glp1-checklist/">Read the checklist &rarr;</a>
-      </article>
-      <article class="learn-card">
-        <p class="lc-kicker">New guidance</p>
-        <h3><a href="/learn/dietary-guidelines-2025-glp1/">The new Dietary Guidelines set protein at 1.2 to 1.6 g/kg</a></h3>
-        <p>The 2025&ndash;2030 federal guidelines now match the protein range GLP-1 experts use. What changed, and what it means on a small appetite.</p>
-        <a class="lc-more" href="/learn/dietary-guidelines-2025-glp1/">Read the article &rarr;</a>
-      </article>
-      <article class="learn-card">
-        <p class="lc-kicker">Supplements</p>
-        <h3><a href="/learn/creatine-and-ozempic/">Can you take creatine with a GLP-1?</a></h3>
-        <p>Whether creatine is safe on Ozempic, Wegovy, Mounjaro or Zepbound, why your creatinine lab value moves without your kidneys changing, and why the scale rises in week one.</p>
-        <a class="lc-more" href="/learn/creatine-and-ozempic/">Read the article &rarr;</a>
-      </article>
-      <article class="learn-card">
-        <p class="lc-kicker">GLP-1 &amp; muscle</p>
-        <h3><a href="/learn/ozempic-muscle-loss/">Does Ozempic cause muscle loss?</a></h3>
-        <p>A large share of GLP-1 weight loss is lean mass, not fat. What the trial data shows, why it happens, and the two things proven to protect your muscle.</p>
-        <a class="lc-more" href="/learn/ozempic-muscle-loss/">Read the article &rarr;</a>
-      </article>
-      <article class="learn-card">
-        <p class="lc-kicker">Nutrition</p>
-        <h3><a href="/learn/best-protein-shakes-glp1/">Which protein shake is worth buying?</a></h3>
-        <p>A five-point label checklist: protein and leucine per serving, a complete source, a format you can finish on nausea days, and third-party testing.</p>
-        <a class="lc-more" href="/learn/best-protein-shakes-glp1/">Read the article &rarr;</a>
-      </article>
-      <article class="learn-card">
-        <p class="lc-kicker">Nutrition</p>
-        <h3><a href="/learn/glp1-high-protein-meals-nausea/">What to eat when nausea makes eating hard</a></h3>
-        <p>Nine foods that tend to go down on a bad day, each with protein per serving from USDA data, and how to spread them across a day you cannot face a meal.</p>
-        <a class="lc-more" href="/learn/glp1-high-protein-meals-nausea/">Read the article &rarr;</a>
-      </article>
-      <article class="learn-card">
-        <p class="lc-kicker">Nutrition</p>
-        <h3><a href="/learn/glp1-vegan-vegetarian-protein/">Hitting your protein target without meat</a></h3>
-        <p>Ten vegetarian and vegan foods with real per-serving numbers, why plant sources need a little more of them, and how to build a day that actually adds up.</p>
-        <a class="lc-more" href="/learn/glp1-vegan-vegetarian-protein/">Read the article &rarr;</a>
-      </article>
-      <article class="learn-card">
-        <p class="lc-kicker">Training</p>
-        <h3><a href="/learn/cardio-vs-weights-glp1/">Cardio or weights, if you only have time for one?</a></h3>
-        <p>What each does to body composition during GLP-1 weight loss, why lean mass specifically needs resistance training, and how to fit both into a week.</p>
-        <a class="lc-more" href="/learn/cardio-vs-weights-glp1/">Read the article &rarr;</a>
-      </article>
-      <article class="learn-card">
-        <p class="lc-kicker">Medications</p>
-        <h3><a href="/learn/retatrutide-muscle-loss/">What is known about retatrutide and muscle</a></h3>
-        <p>Retatrutide produces the largest weight loss of its class, and the lean-mass data behind that number is thinner than for Ozempic or Mounjaro. What exists so far.</p>
-        <a class="lc-more" href="/learn/retatrutide-muscle-loss/">Read the article &rarr;</a>
-      </article>
-    </div>
-
-    <div class="center"><a class="btn btn-ghost" href="/learn/">Browse all free articles &rarr;</a></div>
   </div>
 </section>
 
@@ -554,6 +406,7 @@
         <p class="guarantee">Secure checkout.</p>
       </div>
     </div>
+    <p class="price-more"><a href="/guides/">Compare every guide, including the $5 mini-guides &rarr;</a></p>
     <div class="article price-compare">
       <h3>Compare the three</h3>
       <div class="table-scroll" tabindex="0" role="region" aria-label="Comparison of the Handbook, Complete Pack and Everything Bundle">
@@ -572,100 +425,78 @@
   </div>
 </section>
 
-<!-- Mini-guides -->
-<section class="section" id="mini-guides">
+<!-- PREVIEW -->
+<section class="section features">
   <div class="wrap center">
-    <h2>Four mini-guides, one question each</h2>
-    <p class="lead">If you only have one problem right now, get the answer to that problem. The Protein Playbook is free for your email; the other three are $5. Each is short, fully cited, and honest about where the evidence runs out.</p>
-    <div class="guide-grid">
-      <article class="guide-card">
-        <a class="gc-thumb" href="/guides/protein-playbook/" tabindex="-1" aria-hidden="true">
-          <img src="/assets/cover-protein-playbook.webp" width="900" height="1165" loading="lazy" alt="">
-        </a>
-        <div class="gc-body">
-          <p class="gc-kicker">Nutrition</p>
-          <h3><a href="/guides/protein-playbook/">The Protein Playbook</a></h3>
-          <p class="gc-desc">Your exact daily target, a four-meal system, and three sample days, built for an appetite that is gone.</p>
-          <div class="gc-meta"><span class="gc-price">Free</span><span class="gc-pages">12 pages &middot; for your email</span></div>
-          <a class="btn btn-ghost" href="/guides/protein-playbook/#buy">Get it free</a>
-        </div>
-      </article>
-      <article class="guide-card">
-        <a class="gc-thumb" href="/guides/creatine-glp1/" tabindex="-1" aria-hidden="true">
-          <img src="/assets/cover-creatine-on-glp1.webp" width="900" height="1165" loading="lazy" alt="">
-        </a>
-        <div class="gc-body">
-          <p class="gc-kicker">Supplements</p>
-          <h3><a href="/guides/creatine-glp1/">Creatine on a GLP-1</a></h3>
-          <p class="gc-desc">The kidney myth, the scale bump nobody warns you about, and the one limitation no honest source can hide.</p>
-          <div class="gc-meta"><span class="gc-price">$5</span><span class="gc-pages">11 pages</span></div>
-          <a class="btn btn-ghost" href="/guides/creatine-glp1/">See the creatine facts</a>
-        </div>
-      </article>
-      <article class="guide-card">
-        <a class="gc-thumb" href="/guides/no-gym-plan/" tabindex="-1" aria-hidden="true">
-          <img src="/assets/cover-no-gym-plan.webp" width="900" height="1165" loading="lazy" alt="">
-        </a>
-        <div class="gc-body">
-          <p class="gc-kicker">Training</p>
-          <h3><a href="/guides/no-gym-plan/">The No-Gym Plan</a></h3>
-          <p class="gc-desc">Five movement patterns, progression ladders, two sessions, a twelve-week arc. Zero equipment.</p>
-          <div class="gc-meta"><span class="gc-price">$5</span><span class="gc-pages">11 pages</span></div>
-          <a class="btn btn-ghost" href="/guides/no-gym-plan/">See the no-gym plan</a>
-        </div>
-      </article>
-      <article class="guide-card">
-        <a class="gc-thumb" href="/guides/off-ramp/" tabindex="-1" aria-hidden="true">
-          <img src="/assets/cover-glp1-off-ramp.webp" width="900" height="1165" loading="lazy" alt="">
-        </a>
-        <div class="gc-body">
-          <p class="gc-kicker">Maintenance</p>
-          <h3><a href="/guides/off-ramp/">The GLP-1 Off-Ramp</a></h3>
-          <p class="gc-desc">Two-thirds of lost weight came back within a year. If you and your prescriber decide to stop: what to train and eat for twelve weeks.</p>
-          <div class="gc-meta"><span class="gc-price">$5</span><span class="gc-pages">10 pages</span></div>
-          <a class="btn btn-ghost" href="/guides/off-ramp/">See the off-ramp protocol</a>
-        </div>
-      </article>
-    </div>
-    <p class="guarantee" style="margin-top:32px"><a href="/guides/">Browse all mini-guides &rarr;</a></p>
-  </div>
-</section>
-
-<!-- Track / workbook tier -->
-<section class="section features" id="track">
-  <div class="wrap center">
-    <h2>Track it, or work through it</h2>
-    <p class="lead">Once you know what matters, put it into practice: a printable log for the four measures, or a guided workbook that builds the explainers and checklists around it.</p>
-    <div class="guide-grid">
-      <article class="guide-card">
-        <a class="gc-thumb" href="/guides/tracker/" tabindex="-1" aria-hidden="true">
-          <img src="/assets/cover-muscle-on-glp1-tracker.webp" width="900" height="1165" loading="lazy" alt="">
-        </a>
-        <div class="gc-body">
-          <p class="gc-kicker">Printable tracker</p>
-          <h3><a href="/guides/tracker/">The Muscle-on-GLP-1 Tracker</a></h3>
-          <p class="gc-desc">Ten undated weekly log pages for daily protein versus a target, training, a strength check, and the weight trend.</p>
-          <div class="gc-meta"><span class="gc-price">$9</span><span class="gc-pages">16 pages</span></div>
-          <a class="btn btn-ghost" href="/guides/tracker/">See the tracker pages</a>
-        </div>
-      </article>
-      <article class="guide-card">
-        <a class="gc-thumb" href="/guides/workbook/" tabindex="-1" aria-hidden="true">
-          <img src="/assets/cover-muscle-on-glp1-workbook.webp" width="900" height="1165" loading="lazy" alt="">
-        </a>
-        <div class="gc-body">
-          <p class="gc-kicker">Guided workbook</p>
-          <h3><a href="/guides/workbook/">The Muscle-on-GLP-1 Workbook</a></h3>
-          <p class="gc-desc">Seven short parts with a checklist and prompts in each, and the tracker built in. The higher-value tier, every figure cited.</p>
-          <div class="gc-meta"><span class="gc-price">$19</span><span class="gc-pages">26 pages</span></div>
-          <a class="btn btn-ghost" href="/guides/workbook/">See the workbook parts</a>
-        </div>
-      </article>
+    <h2>Sample pages</h2>
+    <p class="lead">Every figure is built from cited data, not stock clip-art.</p>
+    <div class="preview-strip">
+      <img src="/assets/preview1.webp" width="1105" height="1430" alt="Guide page showing how much GLP-1 weight loss is lean mass, with a comparison chart" loading="lazy">
+      <img src="/assets/preview2.webp" width="1105" height="1430" alt="Guide page showing the weight-regain timeline after stopping semaglutide" loading="lazy">
+      <img src="/assets/preview3.webp" width="1105" height="1430" alt="Guide page showing resistance-training routines and exercise alternatives" loading="lazy">
     </div>
   </div>
 </section>
 
-<!-- FREE PROTEIN PLAYBOOK / EMAIL CAPTURE (the primary conversion) -->
+<!-- EVIDENCE -->
+<section class="section" id="evidence">
+  <div class="wrap">
+    <div class="evidence-grid">
+      <div>
+        <p class="evidence-quote">Most GLP-1 fitness advice is recycled and unsourced. This guide is built from the actual clinical literature, and shows its work on every page.</p>
+        <a class="btn btn-ghost" href="/evidence/" style="margin-top:22px">Browse the full evidence library &rarr;</a>
+      </div>
+      <div class="cite-list">
+        <div class="cite"><span class="badge">STEP 1</span><p><strong>Weight regain after stopping.</strong> Two-thirds of lost weight returned within a year of stopping semaglutide. <em>Diabetes, Obesity &amp; Metabolism</em>, 2022.</p></div>
+        <div class="cite"><span class="badge">Meta-analysis</span><p><strong>Resistance training preserves muscle.</strong> Offset ~93.5% of diet-induced lean-mass loss (+0.82&nbsp;kg). <em>Nutrients</em>, 2018.</p></div>
+        <div class="cite"><span class="badge">49 trials</span><p><strong>The protein target.</strong> ~1.6&nbsp;g/kg/day identified as the breakpoint for fat-free-mass benefit. <em>Br J Sports Medicine</em>, 2018.</p></div>
+        <div class="cite"><span class="badge">STEP 1&ndash;3</span><p><strong>Side effects are real but transient.</strong> GI events clustered during dose escalation and declined thereafter. <em>Diabetes, Obesity &amp; Metabolism</em>, 2022.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CREDIBILITY -->
+<section class="section credibility">
+  <div class="wrap center">
+    <span class="eyebrow">Who's behind it</span>
+    <h2>Built from the primary studies</h2>
+    <p class="lead">This site is published by Purplelink LLC (see <a href="/about/">About</a> for who to contact). A researcher and software engineer reads the primary studies and turns them into short plans, checks and food ideas, and every figure links to its source so you can check it yourself. We are not clinicians, and nothing here is medical advice: talk to your prescriber about your medication.</p>
+  </div>
+</section>
+
+<!-- LATEST RESEARCH -->
+<section class="section latest-research">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Updated weekly</span>
+      <h2>New research, summarized every week</h2>
+      <p class="lead">Every week we read the new peer-reviewed work on GLP-1 therapy and muscle, and summarize what matters. Here is the most recent.</p>
+    </div>
+    <div class="lr-grid" data-latest-research>
+      <p class="lr-fallback"><a href="/research/">Browse the weekly research digests &rarr;</a></p>
+    </div>
+    <div class="center lr-actions"><a class="btn btn-ghost" href="/research/">Browse all research digests &rarr;</a> <a class="btn btn-ghost" href="/learn/">Read the free articles &rarr;</a></div>
+  </div>
+</section>
+
+<!-- FREE CALCULATORS -->
+<section class="section" id="calculators">
+  <div class="wrap center">
+    <h2>Seven free calculators</h2>
+    <p class="lead">Each runs in your browser, shows its sources, and can be shared as a link or printed for an appointment. Just starting? Begin with the <a href="/learn/starting-glp1-checklist/">first-month checklist</a>.</p>
+    <div class="tool-strip">
+      <a class="tool-tile" href="/protein-calculator/"><strong>Calories, protein and macros</strong><span>Your daily targets, per-meal grams, fat, carbs and fiber</span></a>
+      <a class="tool-tile" href="/protein-food-calculator/"><strong>Protein food calculator</strong><span>Tap the foods you eat and watch the day add up</span></a>
+      <a class="tool-tile" href="/muscle-loss-calculator/"><strong>Muscle loss</strong><span>The lean share of your loss, with and without a plan</span></a>
+      <a class="tool-tile" href="/lean-body-mass-calculator/"><strong>Lean body mass</strong><span>Your lean mass now, and what a loss could take</span></a>
+      <a class="tool-tile" href="/muscle-strength-check/"><strong>Strength check</strong><span>Grip by age and sex, plus a timed chair stand</span></a>
+      <a class="tool-tile" href="/weight-loss-calculator/"><strong>Weight loss</strong><span>Trial averages for each drug, applied to your weight</span></a>
+      <a class="tool-tile" href="/off-ramp-calculator/"><strong>Weight regain</strong><span>What the trials found after stopping, and what changes it</span></a>
+    </div>
+  </div>
+</section>
+
 <!-- FAQ -->
 <section class="section features" id="faq">
   <div class="wrap center">
@@ -686,28 +517,6 @@
   </div>
 </section>
 
-<!-- APP WAITLIST -->
-<section class="section app-teaser">
-  <div class="wrap app-teaser-inner">
-    <div class="app-teaser-copy">
-      <span class="eyebrow">Coming soon</span>
-      <h2>A companion app for the daily work.</h2>
-      <p class="lead">The guide gives you the protocol. The app runs it with you: a protein tracker built for a small appetite, a simple resistance-training log, and an off-ramp countdown for the maintenance phase. Designed for iPhone first.</p>
-      <form data-subscribe data-source="app-waitlist" class="app-teaser-form" novalidate>
-        <input type="email" name="email" data-email required placeholder="you@example.com" aria-label="Email address" autocomplete="email" class="calc-in">
-        <button type="submit" class="btn btn-primary">Join the waitlist</button>
-        <p class="subscribe-status" role="status" aria-live="polite"></p>
-      </form>
-      <p class="app-teaser-note">Join the list to help shape it and get early access. A free copy of The Protein Playbook and the weekly research digest come with it. Unsubscribe anytime.</p>
-    </div>
-    <ul class="app-teaser-feats">
-      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg><div><strong>Protein tracker</strong><span>Hit your g/kg target across small meals, without the appetite fighting you.</span></div></li>
-      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 4v16M18 4v16M6 8h12M6 16h12"/></svg><div><strong>Training log</strong><span>Log the two routines from the guide and watch your lifts hold as the weight drops.</span></div></li>
-      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg><div><strong>Off-ramp countdown</strong><span>Plan the maintenance phase, if you and your prescriber decide to stop.</span></div></li>
-    </ul>
-  </div>
-</section>
-
 <!-- FINAL CTA -->
 <section class="section finalcta">
   <div class="wrap">
@@ -716,7 +525,6 @@
     <a class="btn btn-primary btn-lg" href="#pricing">Keep my muscle for $19 &rarr;</a>
   </div>
 </section>
-
 </main>
 
 <footer>
@@ -777,5 +585,7 @@
 <script src="/checkout.js"></script>
 <script src="/subscribe.js"></script>
 <script src="/latest-research.js"></script>
+<script src="/glp1-model.js"></script>
+<script src="/home-tool.js"></script>
 </body>
 </html>
