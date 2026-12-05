@@ -307,9 +307,9 @@ Hitting your protein target is half the battle. The other half is spending a lim
 
 ## The short answer
 
-Whey, if you tolerate dairy. It is complete and the richest common source of leucine, the amino acid that switches on muscle protein synthesis. [1] Without dairy, pick soy or a pea-and-rice blend. Do not count collagen: it lacks tryptophan and is very low in leucine. [2] Aim for about 1.2 to 1.6 g/kg of protein a day. [5]
+Whey, if you tolerate dairy. It is complete and the richest common source of leucine, the amino acid that switches on muscle protein synthesis. [1] Without dairy, pick soy or a pea-and-rice blend. Do not count collagen: it lacks tryptophan and is very low in leucine. [2] Aim for about 1.2 to 1.6 g/kg of protein a day; [3] in lean-mass studies the benefit leveled off near 1.6 g/kg. [4]
 
-Once you know the number, about 1.2 to 1.6 grams of protein per kilogram of body weight per day during weight loss, [5] the next question is which protein to reach for. On a normal appetite this barely matters: eat enough total protein and the details wash out. On a GLP-1 it matters a lot, because the medication caps how much you can eat. When every serving is scarce, the quality of the protein, not just the quantity, decides how much muscle-building signal you actually get. [2]
+Once you know the number, about 1.2 to 1.6 grams of protein per kilogram of body weight per day during weight loss, [3] the next question is which protein to reach for. On a normal appetite this barely matters: eat enough total protein and the details wash out. On a GLP-1 it matters a lot, because the medication caps how much you can eat. When every serving is scarce, the quality of the protein, not just the quantity, decides how much muscle-building signal you actually get. [2]
 
 ## What "quality" means for muscle
 
@@ -339,11 +339,11 @@ Collagen is everywhere, and for muscle it is the wrong choice. It is an incomple
 
 ## Protein without training is only half the job
 
-One correction before you optimise your shake. Protein supplies the raw material for keeping muscle, but training is what tells your body the material is worth keeping. In a meta-analysis of randomized trials in older adults under caloric restriction, resistance training offset roughly 93.5 percent of the lean mass that dieting alone would have cost. [4] The best protein in the world will not preserve muscle on its own. Pair whatever source you choose with resistance training two to three times a week. If you want to add muscle rather than only keep it, our article on building new muscle on a GLP-1 covers what the recomposition research shows and what no trial has tested yet.
+One correction before you optimise your shake. Protein supplies the raw material for keeping muscle, but training is what tells your body the material is worth keeping. In a meta-analysis of randomized trials in older adults under caloric restriction, resistance training offset roughly 93.5 percent of the lean mass that dieting alone would have cost. [5] The best protein in the world will not preserve muscle on its own. Pair whatever source you choose with resistance training two to three times a week. If you want to add muscle rather than only keep it, our article on building new muscle on a GLP-1 covers what the recomposition research shows and what no trial has tested yet.
 
 ## What this does not tell you
 
-Two honest limits. The protein-quality research here comes from general nutrition and resistance-training populations, not from trials that isolated protein type specifically in GLP-1 users, so this is applied principle rather than GLP-1-specific proof. And "how much protein your body can use" per meal has an upper bound; more protein in one sitting is not proportionally better, which is why spreading intake across meals matters more than any single powder. [5] Use this to choose a source, not to chase a magic one.
+Two honest limits. The protein-quality research here comes from general nutrition and resistance-training populations, not from trials that isolated protein type specifically in GLP-1 users, so this is applied principle rather than GLP-1-specific proof. And "how much protein your body can use" per meal has an upper bound; more protein in one sitting is not proportionally better, which is why spreading intake across meals matters more than any single powder. [3] Use this to choose a source, not to chase a magic one.
 
 ## The bottom line
 
@@ -377,11 +377,11 @@ About 1.2 to 1.6 grams of protein per kilogram of body weight per day, the range
 
 - Layman DK. Impacts of protein quantity and distribution on body composition. Frontiers in Nutrition. 2024. pmc.ncbi.nlm.nih.gov/articles/PMC11099237
 
+- Mozaffarian D, Agarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12304835
+
 - Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains in muscle mass and strength. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
-
-- Mozaffarian D, Agarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12304835
 
 ---
 
@@ -650,7 +650,7 @@ Most people on a GLP-1 who train consistently and hit their protein target shoul
 
 ## What the two proven levers still are
 
-Whether your personal ceiling is preservation or modest recomposition, the levers that move you toward it have not changed. Progressive resistance training two to four times a week, hitting your major muscle groups and adding load or reps over time, is the intervention with the most consistent evidence behind it. [6] Protein is the second: 1.2 to 1.6 g/kg a day is the range a four-society GLP-1 advisory recommends, [8] and a large pooled analysis found added protein stopped improving training outcomes near 1.6 g/kg. [7] Our guide to the best exercises for preserving muscle covers exactly which movements to prioritize, and our calorie, protein and macro calculator can estimate your personal target based on your weight and goals. For the full preservation plan, see how to keep muscle on a GLP-1.
+Whether your personal ceiling is preservation or modest recomposition, the levers that move you toward it have not changed. Progressive resistance training two to four times a week, hitting your major muscle groups and adding load or reps over time, is the intervention with the most consistent evidence behind it. [6] Protein is the second: 1.2 to 1.6 g/kg a day is the range a four-society GLP-1 advisory recommends, [7] and a large pooled analysis found added protein stopped improving training outcomes near 1.6 g/kg. [8] Our guide to the best exercises for preserving muscle covers exactly which movements to prioritize, and our calorie, protein and macro calculator can estimate your personal target based on your weight and goals. For the full preservation plan, see how to keep muscle on a GLP-1.
 
 If a gym is not accessible, that is not a reason to skip training. Our bodyweight training guide covers how to load and progress without equipment, which matters for this question specifically, because the recomposition trials above depended on real training effort, not on any particular piece of equipment.
 
@@ -706,9 +706,9 @@ Every paper we track is in the weekly research roundups.
 
 - Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
-
 - Mozaffarian D, Agarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12304835
+
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 ---
 
@@ -1947,15 +1947,15 @@ Keep the target, shrink the portions. Small, cold, low-fat servings tend to go d
 
 Nausea is the most common reason people describe struggling to eat enough on a GLP-1, and it tends to arrive in waves tied to dose increases rather than as a steady background problem. In a pooled analysis of the STEP 1 through 3 trials, 43.9 percent of people taking semaglutide 2.4 mg reported nausea, compared with 16.1 percent on placebo, and 72.9 percent reported some gastrointestinal adverse event of any kind. [3] The good news buried in that data: symptoms cluster during and shortly after each dose escalation, the median nausea episode lasted about 8 days, and new cases leveled off by around week 20. [3] This is not a permanent state. It is a series of bad windows you need to eat through.
 
-Those windows matter because they line up exactly with the appetite suppression that puts protein at risk in the first place. A broader review of dietary intake in people on GLP-1 and dual GIP/GLP-1 medications found calorie intake fell by 16 to 39 percent in the studies that measured it, and flagged that reduced protein intake during that drop may not be enough to protect muscle. [5] The same review found people's food preferences shift away from high-fat and non-sweet foods during treatment, [5] which is a useful clue: the foods that are easiest to tolerate are often not the ones highest in protein, and a nausea day is exactly when you need a short list of foods that satisfy both.
+Those windows matter because they line up exactly with the appetite suppression that puts protein at risk in the first place. A broader review of dietary intake in people on GLP-1 and dual GIP/GLP-1 medications found calorie intake fell by 16 to 39 percent in the studies that measured it, and flagged that reduced protein intake during that drop may not be enough to protect muscle. [4] The same review found people's food preferences shift away from high-fat and non-sweet foods during treatment, [4] which is a useful clue: the foods that are easiest to tolerate are often not the ones highest in protein, and a nausea day is exactly when you need a short list of foods that satisfy both.
 
 ## Why protein still matters on the days you can't stomach much
 
-A large share of GLP-1 weight loss is lean mass, not fat: reviews of the trial data put it at anywhere from about 15 percent to 40 to 60 percent of total weight lost. [6] That lost muscle is part of what people notice as a flatter, less defined body, and our article on "Ozempic body," "Ozempic face" and "Ozempic butt" separates the muscle part from fat and skin. Protein is one of the two evidence-based levers that pushes that ratio back toward fat, alongside resistance training, and in a meta-analysis of resistance-training studies, extra protein kept adding to fat-free mass up to about 1.6 grams per kilogram of body weight per day. [4] For the full target and how to calculate it for your weight, see our main protein article or run your number through the calorie, protein and macro calculator. None of that changes on a nausea day. What changes is how you get there: fewer, smaller opportunities to eat, so each one needs to carry more protein per bite than usual.
+A large share of GLP-1 weight loss is lean mass, not fat: reviews of the trial data put it at anywhere from about 15 percent to 40 to 60 percent of total weight lost. [5] That lost muscle is part of what people notice as a flatter, less defined body, and our article on "Ozempic body," "Ozempic face" and "Ozempic butt" separates the muscle part from fat and skin. Protein is one of the two evidence-based levers that pushes that ratio back toward fat, alongside resistance training, and in a meta-analysis of resistance-training studies, extra protein kept adding to fat-free mass up to about 1.6 grams per kilogram of body weight per day. [6] For the full target and how to calculate it for your weight, see our main protein article or run your number through the calorie, protein and macro calculator. None of that changes on a nausea day. What changes is how you get there: fewer, smaller opportunities to eat, so each one needs to carry more protein per bite than usual.
 
 ## What tends to be tolerable, and what doesn't
 
-Nobody has run a controlled trial on which specific foods GLP-1 users tolerate best during a nausea flare, so the following is practical guidance drawn from general nausea-management principles and the food-preference shift documented above, not a cited clinical finding on its own. A few patterns show up consistently: cold or room-temperature foods are generally easier than hot ones, low-fat options are easier than greasy or fried ones (consistent with the reduced preference for high-fat foods seen in GLP-1 users), [5] bland and mildly flavored foods beat spicy or strongly seasoned ones, and small volumes eaten slowly beat a normal-sized plate. Liquids and semi-liquids, which require little chewing and pass through an already-slowed stomach more easily, are frequently the last thing standing when solid food is not an option.
+Nobody has run a controlled trial on which specific foods GLP-1 users tolerate best during a nausea flare, so the following is practical guidance drawn from general nausea-management principles and the food-preference shift documented above, not a cited clinical finding on its own. A few patterns show up consistently: cold or room-temperature foods are generally easier than hot ones, low-fat options are easier than greasy or fried ones (consistent with the reduced preference for high-fat foods seen in GLP-1 users), [4] bland and mildly flavored foods beat spicy or strongly seasoned ones, and small volumes eaten slowly beat a normal-sized plate. Liquids and semi-liquids, which require little chewing and pass through an already-slowed stomach more easily, are frequently the last thing standing when solid food is not an option.
 
 ## The list: high-protein foods that tend to go down on a bad day
 
@@ -1983,13 +1983,13 @@ None of these is a complete meal on its own, and that is the point. On a good da
 
 ## Building a nausea-day eating pattern, not just a food list
 
-Our main protein article recommends spreading intake across at least four meals at roughly 0.4 g/kg per meal to reach about 1.6 g/kg a day, the top of the advisory range. [4] On a nausea day, shrink the meal size and increase the count instead of trying to force four normal-sized sittings. Five or six small protein-forward snacks, each built from one or two items on the list above, add up to the same daily total with far less volume at any one time, which is easier on a stomach already working against a slowed rate of emptying. A shake is worth keeping on hand specifically for the worst stretch of a dose-escalation window, since it is the one option on the list that asks nothing of your ability to chew or your tolerance for texture.
+Our main protein article recommends spreading intake across at least four meals at roughly 0.4 g/kg per meal to reach about 1.6 g/kg a day, the top of the advisory range. [6] On a nausea day, shrink the meal size and increase the count instead of trying to force four normal-sized sittings. Five or six small protein-forward snacks, each built from one or two items on the list above, add up to the same daily total with far less volume at any one time, which is easier on a stomach already working against a slowed rate of emptying. A shake is worth keeping on hand specifically for the worst stretch of a dose-escalation window, since it is the one option on the list that asks nothing of your ability to chew or your tolerance for texture.
 
 If nausea is severe enough that you cannot keep fluids down, that is a question for your prescribing clinician, not a food list; persistent vomiting, dehydration, or inability to eat for more than a day or two are reasons to call, not push through.
 
 ## What the evidence does not say
 
-No published trial has tested a specific food list against nausea tolerability or muscle preservation in GLP-1 users; the food-tolerability guidance in this article is drawn from general principles of nausea management and the food-preference shift documented in a broader dietary-intake review, not from a study designed to answer that question directly. [5] The GI adverse-event percentages come from trial safety reporting in people without diabetes on semaglutide specifically; tirzepatide and other GLP-1-class drugs report broadly similar patterns but were not pooled into that same analysis, so the exact percentages should not be assumed to transfer drug for drug. The protein gram values are drawn from USDA reference entries for generic or common preparations; a specific brand, cut, or recipe in your kitchen can run higher or lower. [1]
+No published trial has tested a specific food list against nausea tolerability or muscle preservation in GLP-1 users; the food-tolerability guidance in this article is drawn from general principles of nausea management and the food-preference shift documented in a broader dietary-intake review, not from a study designed to answer that question directly. [4] The GI adverse-event percentages come from trial safety reporting in people without diabetes on semaglutide specifically; tirzepatide and other GLP-1-class drugs report broadly similar patterns but were not pooled into that same analysis, so the exact percentages should not be assumed to transfer drug for drug. The protein gram values are drawn from USDA reference entries for generic or common preparations; a specific brand, cut, or recipe in your kitchen can run higher or lower. [1]
 
 ## The bottom line
 
@@ -2033,11 +2033,11 @@ Every paper we track is in the weekly research roundups.
 
 - Wharton S, Calanna S, Davies M, et al. Gastrointestinal tolerability of once-weekly semaglutide 2.4 mg in adults with overweight or obesity, and the relationship between gastrointestinal adverse events and weight loss (STEP 1–3 pooled analysis). Diabetes, Obesity & Metabolism. 2022;24(1):94-105. pmc.ncbi.nlm.nih.gov/articles/PMC9293236
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
-
 - Christensen S, Robinson K, Thomas S, Williams DR. Dietary intake by patients taking GLP-1 and dual GIP/GLP-1 receptor agonists: a narrative review and discussion of research needs. Obesity Pillars. 2024;11:100121. pmc.ncbi.nlm.nih.gov/articles/PMC11340591
 
 - Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 ---
 
@@ -3268,7 +3268,7 @@ A suppressed appetite already makes protein the hardest macro to hit on a GLP-1.
 
 ## Key takeaways
 
-- The protein target does not change for vegetarians and vegans: the target is still 1.2 to 1.6 g/kg per day. [6]
+- The protein target does not change for vegetarians and vegans: the target is still 1.2 to 1.6 g/kg per day. [1]
 
 - Reviews report a smaller muscle-building response to plant protein than to several animal proteins, mainly due to lower leucine content and digestibility. [2]
 
@@ -3288,7 +3288,7 @@ This matters because reviews of GLP-1 trial data place lean mass at anywhere fro
 
 ## Your target does not change
 
-The number itself is unaffected by where your protein comes from. For preserving muscle during weight loss, a dose-response meta-analysis of 49 studies identified roughly 1.6 grams of protein per kilogram of body weight per day as the point beyond which added protein stopped improving resistance-training gains, with benefit extending to about 2.2 g/kg. [1] A GLP-1-specific nutrition advisory from four medical societies recommends 1.2 to 1.6 g/kg during active weight loss, the target this site uses. [6] For a 70 kg (154 lb) person, that is roughly 84 to 112 grams a day. Whichever end you target, it does not shrink because the protein is plant-based. What shrinks is your margin for hitting it, because a review of dietary intake in GLP-1 users found calorie intake fell by 16 to 39 percent in the studies that measured it, and flagged reduced protein intake as a specific risk during that drop. [7]
+The number itself is unaffected by where your protein comes from. For preserving muscle during weight loss, a dose-response meta-analysis of 49 studies identified roughly 1.6 grams of protein per kilogram of body weight per day as the point beyond which added protein stopped improving resistance-training gains, with benefit extending to about 2.2 g/kg. [6] A GLP-1-specific nutrition advisory from four medical societies recommends 1.2 to 1.6 g/kg during active weight loss, the target this site uses. [1] For a 70 kg (154 lb) person, that is roughly 84 to 112 grams a day. Whichever end you target, it does not shrink because the protein is plant-based. What shrinks is your margin for hitting it, because a review of dietary intake in GLP-1 users found calorie intake fell by 16 to 39 percent in the studies that measured it, and flagged reduced protein intake as a specific risk during that drop. [7]
 
 ## Why plant protein needs a bit more attention
 
@@ -3351,7 +3351,7 @@ Protein per 100 calories. Divide the protein grams by the calories and multiply 
 
 ## Building a day that actually hits the number
 
-The mechanics are the same ones that work for any GLP-1 user, applied to a smaller effective serving size per food. Our main protein article recommends spreading intake across at least four meals at roughly 0.4 g/kg per meal to reliably reach a daily target of 1.6 g/kg. [1] On a plant-based diet, each of those meals needs a protein anchor, not a garnish: a full cup of legumes or a serving of tofu or tempeh, not a sprinkle of nuts on a salad.
+The mechanics are the same ones that work for any GLP-1 user, applied to a smaller effective serving size per food. Our main protein article recommends spreading intake across at least four meals at roughly 0.4 g/kg per meal to reliably reach a daily target of 1.6 g/kg. [6] On a plant-based diet, each of those meals needs a protein anchor, not a garnish: a full cup of legumes or a serving of tofu or tempeh, not a sprinkle of nuts on a salad.
 
 Three habits do most of the practical work. Default to soy when you can. Tofu, tempeh, edamame, and soy milk are the only plant sources on this list that are complete on their own, so they are the most efficient use of a limited appetite. Pair legumes with grains. Lentils, chickpeas, and black beans are each missing an amino acid that rice, wheat, or oats supply, and you do not need to eat them in the same meal, only the same day, for the combination to work. Keep a complete plant protein powder on hand. A soy isolate or a pea-and-rice blend behaves like whey for the purposes of a shake: no chewing required, concentrated protein, and a legitimate option on the days nausea makes solid food unappealing. For more on choosing between plant protein types and why collagen does not count toward this target regardless of diet, see our protein-quality comparison, and for a broader list of foods that go down on bad appetite days, see high-protein meals for nausea days. Run your own number through the calorie, protein and macro calculator to see exactly how many servings from the list above you need.
 
@@ -3413,7 +3413,7 @@ Three chocolate ready-to-drink plant shakes we checked on 2026-10-27 list 0 g of
 
 ## References
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Mozaffarian D, Agarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12304835
 
 - van Vliet S, Burd NA, van Loon LJC. The skeletal muscle anabolic response to plant- versus animal-based protein consumption. The Journal of Nutrition. 2015;145(9):1981-1991. pubmed.ncbi.nlm.nih.gov/26224750
 
@@ -3423,7 +3423,7 @@ Three chocolate ready-to-drink plant shakes we checked on 2026-10-27 list 0 g of
 
 - Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
-- Mozaffarian D, Agarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12304835
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Christensen S, Robinson K, Thomas S, Williams DR. Dietary intake by patients taking GLP-1 and dual GIP/GLP-1 receptor agonists: a narrative review and discussion of research needs. Obesity Pillars. 2024;11:100121. pmc.ncbi.nlm.nih.gov/articles/PMC11340591
 
@@ -4205,15 +4205,15 @@ Two levers have strong evidence behind them, and they are the same two the appet
 
 Resistance training. In a meta-analysis of older adults losing weight through caloric restriction, adding resistance training offset about 93.5 percent of the lean-mass loss, a difference of roughly 0.82 kg of preserved lean tissue versus dieting alone. [3] You do not need to be an athlete or even own equipment; you need to load your major muscle groups a few times a week and progress over time.
 
-Protein. A dose-response meta-analysis of 49 studies found that protein supplementation improved resistance-training gains up to a breakpoint of about 1.6 grams per kilogram of body weight per day, beyond which more protein added little. [4] During active weight loss, a four-society GLP-1 nutrition advisory recommends 1.2 to 1.6 g/kg a day. [13] That is well above the standard 0.8 g/kg dietary reference intake, and hitting it on a suppressed appetite takes a deliberate plan. For both levers in order, plus pace, strength checks and coming off, see how to keep muscle on a GLP-1.
+Protein. A dose-response meta-analysis of 49 studies found that protein supplementation improved resistance-training gains up to a breakpoint of about 1.6 grams per kilogram of body weight per day, beyond which more protein added little. [4] During active weight loss, a four-society GLP-1 nutrition advisory recommends 1.2 to 1.6 g/kg a day. [11] That is well above the standard 0.8 g/kg dietary reference intake, and hitting it on a suppressed appetite takes a deliberate plan. For both levers in order, plus pace, strength checks and coming off, see how to keep muscle on a GLP-1.
 
 ## What the evidence does not say
 
-Two honest limits are worth stating, because most articles gloss over them. The STEP trials did not track fat-versus-muscle composition during the weight-regain phase, so the common claim that regained weight is "all fat" is not supported by those trials. And no long-term trial has isolated the effect of a structured resistance-training program specifically in GLP-1 users; the training evidence is strong but extrapolated from broader weight-loss populations. Dedicated trials such as LEAN-PREP are now underway. [11]
+Two honest limits are worth stating, because most articles gloss over them. The STEP trials did not track fat-versus-muscle composition during the weight-regain phase, so the common claim that regained weight is "all fat" is not supported by those trials. And no long-term trial has isolated the effect of a structured resistance-training program specifically in GLP-1 users; the training evidence is strong but extrapolated from broader weight-loss populations. Dedicated trials such as LEAN-PREP are now underway. [12]
 
 ## The bottom line
 
-Yes, part of GLP-1 weight loss is muscle, on the order of a quarter of it in the best-measured trial. That is not an argument against the medication; it is an argument for training and protein while you take it. The weight you lose should be the weight you meant to lose, and the muscle you keep is what protects your results if you ever come off. About two-thirds of lost weight returned within a year of stopping semaglutide in the STEP 1 extension, [12] which is exactly why the muscle you defend now is worth the effort.
+Yes, part of GLP-1 weight loss is muscle, on the order of a quarter of it in the best-measured trial. That is not an argument against the medication; it is an argument for training and protein while you take it. The weight you lose should be the weight you meant to lose, and the muscle you keep is what protects your results if you ever come off. About two-thirds of lost weight returned within a year of stopping semaglutide in the STEP 1 extension, [13] which is exactly why the muscle you defend now is worth the effort.
 
 ## Frequently asked
 
@@ -4313,11 +4313,11 @@ Every paper we track is in the weekly research roundups.
 
 - Hjelmesæth J, et al. Effect of semaglutide on thigh skeletal muscle volume, fat infiltration and physical function in people with obesity: secondary analysis of STEP UP. Diabetes, Obesity & Metabolism. 2026. doi.org/10.1111/dom.71323
 
+- Mozaffarian D, Agarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12304835
+
 - LEAN Mass Preservation With Resistance Exercise and Protein During Semaglutide/Tirzepatide (LEAN-PREP). ClinicalTrials.gov NCT06885736. clinicaltrials.gov/study/NCT06885736
 
 - Wilding JPH, et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: the STEP 1 trial extension. Diabetes, Obesity & Metabolism. 2022. pmc.ncbi.nlm.nih.gov/articles/PMC9542252
-
-- Mozaffarian D, Agarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12304835
 
 ---
 
@@ -4683,13 +4683,13 @@ There is a target range for protecting muscle while you lose weight, and there i
 
 ## The short answer
 
-Aim for 1.2 to 1.6 g of protein per kilogram a day. A four-society GLP-1 advisory sets that range during weight loss. [2] In pooled resistance-training trials, extra protein stopped adding muscle near 1.6 g/kg. [1] At 70 kg (154 lb), that is about 84 to 112 grams a day.
+Aim for 1.2 to 1.6 g of protein per kilogram a day. A four-society GLP-1 advisory sets that range during weight loss. [1] In pooled resistance-training trials, extra protein stopped adding muscle near 1.6 g/kg. [2] At 70 kg (154 lb), that is about 84 to 112 grams a day.
 
 ## Key takeaways
 
-- In resistance-training studies, extra protein stopped adding to fat-free mass at about 1.6 g/kg a day (the confidence interval reaches about 2.2 g/kg), so 1.6 to 2.2 g/kg is the range used in lean-mass studies. [1]
+- In resistance-training studies, extra protein stopped adding to fat-free mass at about 1.6 g/kg a day (the confidence interval reaches about 2.2 g/kg), so 1.6 to 2.2 g/kg is the range used in lean-mass studies. [2]
 
-- A GLP-1-specific advisory from four medical societies recommends 1.2 to 1.6 g/kg during active weight loss, the range this site uses. [2]
+- A GLP-1-specific advisory from four medical societies recommends 1.2 to 1.6 g/kg during active weight loss, the range this site uses. [1]
 
 - GLP-1 medications cut overall energy intake by roughly a quarter, so protein is the first thing that tends to fall. [3]
 
@@ -4705,13 +4705,13 @@ Protein is the nutrient standing between you and the loss of lean mass. Reviews 
 
 For preserving lean mass during weight loss, the evidence supports an intake well above the standard adult reference intake of 0.8 grams per kilogram of body weight per day. That baseline was set to prevent deficiency, not to defend muscle while you are in a calorie deficit.
 
-A dose-response meta-analysis of 49 studies identified roughly 1.6 g/kg per day as the point beyond which no further benefit to fat-free mass was detectable, with the confidence interval extending to about 2.2 g/kg. [1] That 1.6 to 2.2 g/kg is the range used in lean-mass studies of people doing resistance training. For a 70 kg (154 lb) person, 1.6 g/kg works out to roughly 112 grams a day.
+A dose-response meta-analysis of 49 studies identified roughly 1.6 g/kg per day as the point beyond which no further benefit to fat-free mass was detectable, with the confidence interval extending to about 2.2 g/kg. [2] That 1.6 to 2.2 g/kg is the range used in lean-mass studies of people doing resistance training. For a 70 kg (154 lb) person, 1.6 g/kg works out to roughly 112 grams a day.
 
-A GLP-1-specific nutrition advisory issued jointly by four medical societies recommends 1.2 to 1.6 g/kg during active weight reduction, and that is the target this site uses. [2] The 2025–2030 Dietary Guidelines for Americans now set the same 1.2 to 1.6 g/kg as their protein goal for everyone, so this range is no longer only specialist advice (what the new guidelines mean on a GLP-1). [7] Both figures reflect the same principle. If you are starting from a typical intake, the move from 0.8 to 1.2 g/kg matters far more than the argument over whether the ceiling is 1.6 or 2.2. Pick a number in this range, scale it to your body weight, and treat it as a floor.
+A GLP-1-specific nutrition advisory issued jointly by four medical societies recommends 1.2 to 1.6 g/kg during active weight reduction, and that is the target this site uses. [1] The 2025–2030 Dietary Guidelines for Americans now set the same 1.2 to 1.6 g/kg as their protein goal for everyone, so this range is no longer only specialist advice (what the new guidelines mean on a GLP-1). [7] Both figures reflect the same principle. If you are starting from a typical intake, the move from 0.8 to 1.2 g/kg matters far more than the argument over whether the ceiling is 1.6 or 2.2. Pick a number in this range, scale it to your body weight, and treat it as a floor.
 
-Three protein targets on one scale. [1,2] Get yours in grams with the calorie, protein and macro calculator, or see it as meals in the sample day.
+Three protein targets on one scale. [2,1] Get yours in grams with the calorie, protein and macro calculator, or see it as meals in the sample day.
 
-One honest caveat: these targets are calculated from total body weight, which is how the underlying studies expressed them. [1] If you carry a large amount of fat mass, a target scaled to total weight can be higher than you can realistically eat. If your number looks impossible, start at the low end, 1.2 g/kg, and discuss it with your clinician or a registered dietitian.
+One honest caveat: these targets are calculated from total body weight, which is how the underlying studies expressed them. [2] If you carry a large amount of fat mass, a target scaled to total weight can be higher than you can realistically eat. If your number looks impossible, start at the low end, 1.2 g/kg, and discuss it with your clinician or a registered dietitian.
 
 ## Why hitting it is hard on a GLP-1
 
@@ -4805,9 +4805,9 @@ Every paper we track is in the weekly research roundups.
 
 ## References
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
-
 - Mozaffarian D, Agarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12304835
+
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Dietary intake by patients taking GLP-1 and dual GIP/GLP-1 receptor agonists: a narrative review. 2024. pmc.ncbi.nlm.nih.gov/articles/PMC11340591
 
@@ -5242,8 +5242,6 @@ The evidence points to two levers. Eat enough protein: 1.2 to 1.6 g/kg of body w
 
 - Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
-- Mozaffarian D, Agarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12304835
-
 ---
 
 # GLP-1 weight-regain calculator
@@ -5371,7 +5369,7 @@ Total burn (TDEE). BMR is multiplied by a physical-activity factor (1.2 sedentar
 
 Weight-loss trajectory. The pace-to-deficit conversion uses the classic estimate that about 7,700 kcal equals one kilogram of body weight (3,500 kcal per pound). [3] This is a first approximation. Real loss slows over time as metabolism adapts, so a dynamic model predicts less than a straight line at the far end. [4] Treat the timeline as a planning estimate, not a promise.
 
-Protein target. The target is 1.2 to 1.6 g/kg a day, the protein goal in the 2025–2030 Dietary Guidelines for Americans [6] and the range a GLP-1 advisory from four medical societies uses. The calculator shows 1.6 to 2.2 g/kg beside it as the range used in lean-mass studies, where benefit to fat-free mass leveled off near 1.6 g/kg. [5] The macro row uses 1.6 g/kg, the top of the target. People with kidney disease should ask a clinician before raising protein. The target is split across your chosen number of meals because distribution matters more than any single dose. [7]
+Protein target. The target is 1.2 to 1.6 g/kg a day, the protein goal in the 2025–2030 Dietary Guidelines for Americans [5] and the range a GLP-1 advisory from four medical societies uses. The calculator shows 1.6 to 2.2 g/kg beside it as the range used in lean-mass studies, where benefit to fat-free mass leveled off near 1.6 g/kg. [6] The macro row uses 1.6 g/kg, the top of the target. People with kidney disease should ask a clinician before raising protein. The target is split across your chosen number of meals because distribution matters more than any single dose. [7]
 
 Macros and fiber. The macro row sets protein at 1.6 g/kg, fat at 25 percent of the calorie target (inside the 20 to 35 percent range the National Academies give for adults), and carbohydrate as what remains. [8] Fiber is 14 g per 1,000 calories, the Dietary Guidelines figure. [9] Fiber matters on a GLP-1 because constipation is one of the most common side effects. Raise it gradually and with fluids, since a sudden jump can worsen bloating.
 
@@ -5431,9 +5429,9 @@ Total weight loss is driven by the calorie deficit and is similar either way. Wh
 
 - Hall KD, Sacks G, Chandramohan D, et al. Quantification of the effect of energy imbalance on bodyweight. The Lancet. 2011;378(9793):826–837. doi.org/10.1016/S0140-6736(11)60812-X
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
-
 - U.S. Department of Agriculture and U.S. Department of Health and Human Services. Dietary Guidelines for Americans, 2025–2030. 2026. realfood.gov
+
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Schoenfeld BJ, Aragon AA. How much protein can the body use in a single meal for muscle-building? Journal of the International Society of Sports Nutrition. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5828430
 
