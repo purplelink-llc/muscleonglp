@@ -1,20 +1,20 @@
 // GLP-1 off-ramp / weight-regain-risk calculator. External file (site CSP is
 // script-src 'self'). Anchor figure is trial-measured: the STEP 1 extension
 // (Wilding 2022) found ~two-thirds of lost weight regained within 12 months of
-// stopping semaglutide (mean net loss 17.3% -> 5.6%). The plan and muscle
-// modifiers below are ILLUSTRATIVE projections from that anchor plus the
-// principle that a gradual taper, continued treatment, and preserved muscle
-// blunt regain; they are not separately trial-measured. Chart is inline SVG.
+// stopping semaglutide (mean net loss 17.3% -> 5.6%). The muscle
+// modifier below is an ILLUSTRATIVE projection from that anchor plus the
+// principle that preserved muscle blunts regain; it is not separately
+// trial-measured. Taper and maintenance-dose options were removed 2026-12-05
+// (no dosing or tapering content on this brand). Chart is inline SVG.
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   var form = $("calc"); if (!form) return;
   var COLD_BASE = 0.67;                       // STEP 1 extension: ~two-thirds in 12 mo
-  var PLAN = { cold: 0.67, taper: 0.55, stay: 0.12 };
   var MUSCLE = { yes: 0.8, no: 1.0 };         // preserved muscle blunts regain (illustrative)
   var TAU = 4;                                // months; regain is front-loaded
-  var HORIZON = 12;                           // months; the figure PLAN[] describes
+  var HORIZON = 12;                           // months; the figure COLD_BASE describes
   // Normalising by the curve's value at the horizon matters. Without it,
-  // 1 - e^(-12/4) = 0.950, so the curve delivered only 95% of PLAN[plan] at month
+  // 1 - e^(-12/4) = 0.950, so the curve delivered only 95% of the 12-month figure at month
   // 12 while the headline "+X lb" printed the full asymptote. The two numbers on
   // screen disagreed: +34 lb regained but 232 lb at 12 months, off a 200 lb start.
   // It also meant a cold stop reproduced 63.7% rather than the ~two-thirds at 12
@@ -37,7 +37,7 @@
   function compute() {
     var cur = num("weight"), lost = num("lost");
     var unit = $("weightUnit").value;
-    var plan = $("plan").value, muscle = $("muscle").value;
+    var muscle = $("muscle").value;
     var maxW = unit === "kg" ? 400 : 880;
     var bad = "", ids = [];
     if (!(cur > 0)) { bad = "Enter your current weight as a number above 0."; ids = ["weight"]; }
@@ -47,7 +47,7 @@
     if (bad) { $("out").hidden = true; showError(bad, ids); announce(bad); return; }
     clearError();
 
-    var frac = Math.max(0.05, Math.min(0.9, PLAN[plan] * MUSCLE[muscle]));
+    var frac = Math.max(0.05, Math.min(0.9, COLD_BASE * MUSCLE[muscle]));
     var totalRegain = lost * frac;            // asymptotic 12-month regain
     var coldRegain = lost * COLD_BASE;        // reference: cold stop, no plan
     var wt12 = cur + regainByMonth(totalRegain, 12);
@@ -58,10 +58,8 @@
     $("cold").textContent = "+" + fmt(coldRegain) + " " + unit;
 
     var note = $("planNote");
-    if (plan === "stay") {
-      note.textContent = "Staying on a maintenance dose keeps most of your loss while treatment continues. This assumes the medication keeps working; it is not a taper.";
-    } else if (muscle === "yes") {
-      note.textContent = "Because the plan and muscle effects are modeled, treat the green line as a direction, not a guarantee. The one figure that is trial-measured is the red line: about two-thirds regained after a cold stop.";
+    if (muscle === "yes") {
+      note.textContent = "Because the muscle effect is modeled, treat the green line as a direction, not a guarantee. The one figure that is trial-measured is the red line: about two-thirds regained after a cold stop.";
     } else {
       note.textContent = "Adding resistance training and adequate protein before you come off is the biggest lever you still control. Switch the muscle option to see the difference.";
     }
@@ -142,7 +140,6 @@
       weight: '170',
       weightUnit: 'lb',
       lost: '40',
-      plan: 'taper',
       muscle: 'no'
   };
   var touched = false;

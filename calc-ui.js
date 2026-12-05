@@ -155,7 +155,7 @@
   // weight, height and so on. The target's
   // own restore step ignores fields it does not have and select values it
   // does not offer. Links stay clean until then, for crawlers and for anyone
-  // who has not entered anything. The split-dose calculator is left out.
+  // who has not entered anything.
   var SHARED = ["sex", "age", "height", "heightUnit", "weight", "weightUnit", "goal", "med"];
   var TOOLS = ["/protein-calculator/", "/muscle-loss-calculator/", "/lean-body-mass-calculator/", "/protein-food-calculator/",
     "/weight-loss-calculator/", "/off-ramp-calculator/", "/muscle-strength-check/"];
