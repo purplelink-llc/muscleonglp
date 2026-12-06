@@ -1,4 +1,4 @@
-// Shared lean-mass model for the muscle-loss and calorie/protein calculators.
+// Shared lean-mass and protein model for the calculators and the homepage tool.
 // External file (site CSP is script-src 'self'). One place for the numbers, so the
 // two tools cannot disagree about the same "no plan" scenario again (they used 40%
 // and 30%).
@@ -19,8 +19,24 @@
   var HIGH_END = 0.40, LOW_END = 0.15, OFFSET = 0.935;
   var BASE = { sema: 0.33, other: 0.33, tirz: 0.26 };
   function base(med) { return BASE[med] || BASE.sema; }
+  // Protein (owner decision 2026-12-05): the target is 1.2 to 1.6 g/kg a day (the
+  // 2025-2030 Dietary Guidelines and the four-society GLP-1 advisory, Mozaffarian
+  // 2025); 1.6 to 2.2 g/kg is shown only as the range used in lean-mass studies
+  // (Morton 2018). The protein calculator and the homepage tool both call
+  // protein() below, so they cannot give different numbers for the same weight.
+  var PROTEIN = { LOW: 1.2, HIGH: 1.6, STUDY_LOW: 1.6, STUDY_HIGH: 2.2, LB: 0.453592, MEALS: 4 };
+  function protein(kg, meals) {
+    var m = meals || PROTEIN.MEALS;
+    var low = Math.round(kg * PROTEIN.LOW), high = Math.round(kg * PROTEIN.HIGH);
+    return {
+      low: low, high: high,
+      mealLow: Math.round(low / m), mealHigh: Math.round(high / m),
+      studyLow: Math.round(kg * PROTEIN.STUDY_LOW), studyHigh: Math.round(kg * PROTEIN.STUDY_HIGH)
+    };
+  }
   window.MOG_MODEL = {
     HIGH_END: HIGH_END, LOW_END: LOW_END, OFFSET: OFFSET,
+    PROTEIN: PROTEIN, protein: protein,
     // No countermeasures: the high end of the published range, scaled by the
     // medication's measured baseline relative to semaglutide's.
     noPlan: function (med) { return HIGH_END * (base(med) / BASE.sema); },

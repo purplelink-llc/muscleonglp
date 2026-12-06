@@ -110,12 +110,12 @@ def main():
 
     # The two protein calculators must give the same daily target (Ben 2026-12-05:
     # 1.2 to 1.6 g/kg everywhere; 1.6 to 2.2 only as the range used in lean-mass studies).
-    pc = re.search(r"P_LOW = ([\d.]+), P_HIGH = ([\d.]+)", Path("protein-calculator/calc.js").read_text(encoding="utf-8"))
+    pc = re.search(r"PROTEIN = \{ LOW: ([\d.]+), HIGH: ([\d.]+)", Path("glp1-model.js").read_text(encoding="utf-8"))
     fc = re.search(r"LOW = ([\d.]+), HIGH = ([\d.]+)", Path("protein-food-calculator/calc.js").read_text(encoding="utf-8"))
     if not (pc and fc):
-        errors.append("protein calculators: could not read the g/kg range from calc.js")
+        errors.append("protein calculators: could not read the g/kg range from glp1-model.js or protein-food-calculator/calc.js")
     elif pc.groups() != fc.groups():
-        errors.append(f"protein calculators disagree: protein-calculator {'-'.join(pc.groups())} g/kg, protein-food-calculator {'-'.join(fc.groups())} g/kg")
+        errors.append(f"protein calculators disagree: glp1-model.js (protein calculator, homepage tool) {'-'.join(pc.groups())} g/kg, protein-food-calculator {'-'.join(fc.groups())} g/kg")
 
     # Every sitemap URL must be a page that exists (a dated roundup URL once
     # pointed at a file that was never written and served 404).
