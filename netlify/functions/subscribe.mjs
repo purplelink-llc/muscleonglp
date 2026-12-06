@@ -58,11 +58,11 @@ export function coarseSource(source) {
   return "other";
 }
 
-// True when Resend's refusal is about this address (422 validation_error: the
-// "to" address is not valid), so saving it for later would not help. Everything
-// else (401/403 key problems, 429 quota, 5xx, network) falls back.
-export function addressSpecific(failure) {
-  return failure === "resend_422";
+// Resend's 422 can mean a bad "to" address or a bad payload, and the status alone
+// cannot tell which, so no refusal is blamed on the visitor: every failure keeps the
+// address in signup-fallback (EMAIL_RE already turns away obvious non-addresses).
+export function addressSpecific(_failure) {
+  return false;
 }
 
 async function saveFallback(email, source) {
