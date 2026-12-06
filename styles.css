@@ -912,6 +912,10 @@ form#calc.pf { overflow: visible; }
 .rb-key { margin: 2px 0 0; font-size: var(--fs-meta); color: var(--ink-soft); }
 @media (prefers-reduced-motion: reduce) { .rb-fill, .rb-span { transition: none; } }
 .success-h { font-size: clamp(1.9rem, 3.6vw, 2.9rem); text-wrap: balance; }
+/* Email list pages: /confirmed/ and /unsubscribe/ (list-pages.js) */
+.list-page { max-width: 640px; }
+.list-actions { margin-top: 28px; }
+.list-status { min-height: 1.5em; margin-top: 12px; color: var(--ink-soft); }
 
 /* Homepage calculator strip: tone-step tiles, the tool name first. */
 .tool-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 28px; text-align: left; }

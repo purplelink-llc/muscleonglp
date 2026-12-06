@@ -65,8 +65,10 @@
           thanks.innerHTML =
             (data && data.status === "saved"
               // Saved for later (provider down): no email goes out yet, so do not promise one.
-              ? "<p><strong>You're in.</strong> The Protein Playbook is ready below. Download it now; the emails will start once our mailing service is back.</p>"
-              : "<p><strong>You're in.</strong> The Protein Playbook is ready below, and a copy of this link is on its way to your inbox with the weekly research digest.</p>") +
+              ? "<p><strong>You're in.</strong> The Protein Playbook is ready below. Download it now; we will email you a confirmation link once our mailing service is back.</p>"
+              : data && data.status === "already_subscribed"
+              ? "<p><strong>You're already on the list.</strong> The Protein Playbook is ready below.</p>"
+              : "<p><strong>Almost there.</strong> The Protein Playbook is ready below, and a copy of the link is on its way to your inbox. To get the weekly research digest, click the confirm link in that email.</p>") +
             (link
               ? '<a class="btn btn-primary btn-lg" href="' + escapeHtml(link) + '">Download The Protein Playbook &rarr;</a>'
               : "<p>Your download link is on its way to your inbox.</p>");

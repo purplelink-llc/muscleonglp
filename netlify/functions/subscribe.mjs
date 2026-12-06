@@ -1,45 +1,47 @@
 /**
- * Netlify Function — email capture -> Buttondown (Lift While You Lose).
+ * Netlify Function: email capture for Lift While You Lose (double opt-in, on Resend).
  *
  * POST /.netlify/functions/subscribe
  *   body: { email: "you@example.com", source?: "home" | "article:slug" | ... }
+ *   200 { ok, status, download }   status: "pending" (confirmation email sent),
+ *                                  "already_subscribed", or "saved" (kept for later)
  *
- * Subscribes the address to the Buttondown list so we own the audience instead
- * of renting it from social. The incentive is the Protein Playbook — a real
- * $5 guide, not a one-pager (the one-pager got zero signups in two months).
- * It lives in the private Blobs store, so on success we mint a signed,
- * expiring link (lib/products.mjs) and return it for the browser to reveal.
- * The same link is stored as subscriber metadata `magnet_url`, so the
- * Buttondown welcome email can carry it too ({{ subscriber.metadata.magnet_url }}).
+ * The incentive is the Protein Playbook. It lives in the private Blobs store, so on
+ * success we mint a signed, expiring link (lib/products.mjs) and return it for the
+ * browser to reveal. The same link goes out at once in the confirmation email, with a
+ * second link that puts the address on the list (list-confirm.mjs). Nothing else is
+ * ever sent to an address that has not clicked it. List design: lib/list.mjs.
  *
- * Required env var (per-site):
- *   BUTTONDOWN_API_KEY   From buttondown.email -> Settings -> API. Server-side
- *                        only; never shipped to the browser.
+ * Buttondown was the provider until its account was disabled on 2026-12-05.
  *
- * Fallback (Ben 2026-12-05, while the Buttondown account is disabled): when the
- * provider fails for a reason that is not about this address (account or
- * newsletter disabled, key rejected, 5xx, network error), the address is saved to
- * the private Blobs store "signup-fallback" and the visitor still gets the
- * Playbook. Each entry is keyed by a hash of the address (repeat signups overwrite,
- * never duplicate) and holds only the address, a coarse source tag and the time.
- * There is deliberately no HTTP route that lists or reads the store. Export with
- * the authenticated Netlify CLI (`netlify blobs:list signup-fallback`, then
- * `netlify blobs:get signup-fallback <key>`), import into Buttondown or the new
- * provider, then delete each imported entry (`netlify blobs:delete ...`), as the
- * privacy page promises.
+ * Fallback (Ben 2026-12-05): while list mail is switched off (lib/list.mjs,
+ * "lwyl-list-config"), or when Resend fails for a reason that is not about this
+ * address (no key, key rejected, 429, 5xx, network error), the address is saved to
+ * the private Blobs store "signup-fallback" and the visitor still gets the Playbook.
+ * Each entry is keyed by a hash of the address (repeat signups overwrite, never
+ * duplicate) and holds only the address, a coarse source tag and the time. There is
+ * deliberately no HTTP route that lists or reads the store. Export with the
+ * authenticated Netlify CLI (`netlify blobs:list signup-fallback`, then
+ * `netlify blobs:get signup-fallback <key>`), then delete each imported entry
+ * (`netlify blobs:delete ...`), as the privacy page promises.
  *
- * Hardening mirrors checkout.mjs: POST-only, a daily per-IP rate limit via
- * Netlify Blobs, and a light email-shape check. An address that is already
- * subscribed is treated as success (idempotent), so re-submitting is harmless.
+ * Hardening mirrors checkout.mjs: POST-only, daily per-IP and per-address rate
+ * limits via Netlify Blobs, and a light email-shape check. Re-submitting is harmless:
+ * a confirmed address gets no email, a pending one gets at most one a day.
+ * Env: RESEND_API_KEY, MAGNET_SIGNING_SECRET. Never logs an address.
  */
 
 import { createHash } from "node:crypto";
 import { getStore } from "@netlify/blobs";
 import { magnetToken, magnetDownloadUrl } from "./lib/products.mjs";
+import {
+  DAY_MS, STORE, TOKEN_STORE, newToken, parseRecord, isExpiredPending, removeRecord,
+  sendMail, confirmationEmail, sendsEnabled,
+} from "./lib/list.mjs";
 
-const BUTTONDOWN_API = "https://api.buttondown.email/v1/subscribers";
 const SUBSCRIBE_DAILY_LIMIT = 40;
-// Deliberately loose: reject only obvious non-emails, let Buttondown be the
+const PER_EMAIL_DAILY = 3;
+// Deliberately loose: reject only obvious non-emails, let Resend be the
 // real validator. Anchored, no catastrophic backtracking.
 const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 const FALLBACK_STORE = "signup-fallback";
@@ -56,11 +58,11 @@ export function coarseSource(source) {
   return "other";
 }
 
-// True when the provider's refusal is about this address (blocked, invalid),
-// so saving it for later would not help. Everything else falls back.
-export function addressSpecific(status, code) {
-  return status === 400 && /blocked|denied|spam|invalid|malformed|format/i.test(code)
-    && !/disabled|not_accepting/i.test(code);
+// True when Resend's refusal is about this address (422 validation_error: the
+// "to" address is not valid), so saving it for later would not help. Everything
+// else (401/403 key problems, 429 quota, 5xx, network) falls back.
+export function addressSpecific(failure) {
+  return failure === "resend_422";
 }
 
 async function saveFallback(email, source) {
@@ -88,14 +90,14 @@ function jsonResponse(status, body) {
   });
 }
 
-async function rateLimited(clientIp) {
+async function overLimit(kind, value, limit) {
   const day = new Date().toISOString().slice(0, 10);
-  const digest = createHash("sha256").update(clientIp).digest("hex").slice(0, 16);
-  const key = `rl:subscribe:${day}:${digest}`;
+  const digest = createHash("sha256").update(value).digest("hex").slice(0, 16);
+  const key = `rl:${kind}:${day}:${digest}`;
   const store = getStore("rate-limits");
   const raw = await store.get(key);
   const current = raw ? parseInt(raw, 10) || 0 : 0;
-  if (current >= SUBSCRIBE_DAILY_LIMIT) return true;
+  if (current >= limit) return true;
   await store.set(key, String(current + 1));
   return false;
 }
@@ -110,7 +112,7 @@ export default async function handler(request) {
     request.headers.get("x-forwarded-for") ||
     "unknown";
 
-  if (await rateLimited(clientIp)) {
+  if (await overLimit("subscribe", clientIp, SUBSCRIBE_DAILY_LIMIT)) {
     return jsonResponse(429, { error: "rate_limited", detail: "Too many attempts today. Try again tomorrow." });
   }
 
@@ -132,64 +134,56 @@ export default async function handler(request) {
   }
   const magnetUrl = magnetDownloadUrl(magnetToken(email, secret));
 
-  const apiKey = Netlify.env.get("BUTTONDOWN_API_KEY");
-  if (!apiKey) {
-    const saved = await fallbackResponse(email, source, magnetUrl, "no_api_key");
-    return saved || jsonResponse(500, { error: "misconfigured", detail: "Set BUTTONDOWN_API_KEY on this site." });
+  if (await overLimit("subscribe-email", email, PER_EMAIL_DAILY)) {
+    return jsonResponse(429, { error: "rate_limited", detail: "Too many attempts today. Try again tomorrow." });
   }
 
-  let resp, data;
+  if (!(await sendsEnabled())) {
+    const saved = await fallbackResponse(email, source, magnetUrl, "sends_off");
+    return saved || jsonResponse(500, { error: "server_error", detail: "Something went wrong on our side. Please try again in a moment." });
+  }
+
+  let record;
   try {
-    resp = await fetch(BUTTONDOWN_API, {
-      method: "POST",
-      headers: {
-        Authorization: `Token ${apiKey}`,
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({
-        email_address: email,
-        tags: ["protein-playbook", source],
-        referrer_url: "https://liftwhileyoulose.com/",
-        metadata: { magnet_url: magnetUrl },
-      }),
-    });
-    data = await resp.json().catch(() => ({}));
+    const store = getStore(STORE);
+    const tokens = getStore(TOKEN_STORE);
+    const existing = parseRecord(await store.get(email));
+    const now = Date.now();
+    // Already on the list: hand over the guide again, send nothing.
+    if (existing?.status === "confirmed") {
+      return jsonResponse(200, { ok: true, status: "already_subscribed", download: magnetUrl });
+    }
+    // Asked less than a day ago: the first email is still the one to use.
+    if (existing?.status === "pending" && !isExpiredPending(existing, now) && now - Date.parse(existing.createdAt) < DAY_MS) {
+      return jsonResponse(200, { ok: true, status: "pending", download: magnetUrl });
+    }
+    record = {
+      email, status: "pending", source: coarseSource(source), createdAt: new Date(now).toISOString(),
+      confirmToken: newToken(), unsubscribeToken: newToken(), seq: {},
+    };
+    // Written before the send, so a second submission arriving meanwhile sees it.
+    await store.set(email, JSON.stringify(record));
+    await tokens.set(`c:${record.confirmToken}`, email);
+    await tokens.set(`u:${record.unsubscribeToken}`, email);
+    if (existing) {
+      if (existing.confirmToken) await tokens.delete(`c:${existing.confirmToken}`);
+      if (existing.unsubscribeToken) await tokens.delete(`u:${existing.unsubscribeToken}`);
+    }
   } catch (err) {
-    const saved = await fallbackResponse(email, source, magnetUrl, "provider_unreachable");
-    return saved || jsonResponse(502, { error: "provider_unreachable", detail: "Something went wrong on our side. Please try again in a moment." });
+    const saved = await fallbackResponse(email, source, magnetUrl, "list_storage_failed");
+    return saved || jsonResponse(500, { error: "server_error", detail: "Something went wrong on our side. Please try again in a moment." });
   }
 
-  // 200/201 = created. Buttondown returns 400 with an "already subscribed"
-  // style code when the address exists; that is a success from the visitor's
-  // point of view, so we don't surface it as an error.
-  if (resp.ok) {
-    return jsonResponse(200, { ok: true, status: "subscribed", download: magnetUrl });
+  const failure = await sendMail(confirmationEmail(email, record, magnetUrl));
+  if (!failure) {
+    return jsonResponse(200, { ok: true, status: "pending", download: magnetUrl });
   }
-  const code = (data && (data.code || data.detail || "")) + "";
-  if (resp.status === 400 && /exist|already|subscribed|duplicate/i.test(JSON.stringify(data))) {
-    // Already on the list: still hand over the guide — they asked for it.
-    return jsonResponse(200, { ok: true, status: "already_subscribed", download: magnetUrl });
+  // Nobody stays on the list who got no email.
+  try { await removeRecord(record); } catch (_) { /* the fallback below still keeps the address */ }
+  console.warn("subscribe: confirmation email failed", { failure });
+  if (addressSpecific(failure)) {
+    return jsonResponse(400, { error: "invalid_email", detail: "That email address does not look right. Please check it and try again." });
   }
-
-  // Never surface the provider's raw code to a visitor. subscribe.js renders
-  // `detail` verbatim, so passing `code` through put strings like
-  // "subscriber_blocked" in front of real people, which reads as broken and
-  // gives them nothing to act on. Map what we know, stay vague otherwise, and
-  // keep the raw code server-side for debugging.
-  console.warn("subscribe: provider rejected", { status: resp.status, code });
-
-  if (!addressSpecific(resp.status, code)) {
-    const saved = await fallbackResponse(email, source, magnetUrl, `provider_${resp.status}`);
-    if (saved) return saved;
-  }
-
-  let detail = "Something went wrong on our side. Please try again in a moment.";
-  if (/blocked|denied|spam/i.test(code)) {
-    detail = "We could not accept that address. If it is a work or forwarding address, try a personal one.";
-  } else if (/invalid|malformed|format/i.test(code)) {
-    detail = "That email address does not look right. Please check it and try again.";
-  } else if (/limit|throttl|rate/i.test(code)) {
-    detail = "Too many attempts just now. Please try again in a few minutes.";
-  }
-  return jsonResponse(502, { error: "provider_error", detail });
+  const saved = await fallbackResponse(email, source, magnetUrl, failure);
+  return saved || jsonResponse(502, { error: "provider_error", detail: "Something went wrong on our side. Please try again in a moment." });
 }
