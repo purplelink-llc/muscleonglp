@@ -51,6 +51,19 @@
   status = 301
   force = true
 
+# The GLP-1 dose schedules page was removed 2026-12-06 for the same reason.
+[[redirects]]
+  from = "/learn/glp1-dose-schedules/*"
+  to = "/learn/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/learn/glp1-dose-schedules"
+  to = "/learn/"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "http://www.liftwhileyoulose.com/*"
   to = "https://liftwhileyoulose.com/:splat"
