@@ -159,7 +159,7 @@ test("runSequence: dark run sends nothing; live run sends due stages once, with 
   assert.equal(sent.length, 1, "never sent twice");
 });
 
-test("runSequence stops at the first 429 and does not resend that stage later", async () => {
+test("runSequence stops at the first 429 and retries that person on a later run", async () => {
   const now = Date.now();
   await confirmedAt("q1@example.com", 3.5, now);
   await confirmedAt("q2@example.com", 3.5, now);
@@ -168,6 +168,38 @@ test("runSequence stops at the first 429 and does not resend that stage later", 
   const r = await runSequence({ live: true, budget: 40, now });
   assert.equal(r.stopped, true);
   assert.equal(sent.length, 1);
+  assert.equal(rec("q1@example.com").seq[3], undefined, "refused send is unmarked");
+  resendStatus = 200;
+  const again = await runSequence({ live: true, budget: 40, now: now + 3600000 });
+  assert.equal(again.sent, 2);
+});
+
+test("a timeout keeps the mark (it may have sent); the Idempotency-Key covers a retry", async () => {
+  const now = Date.now();
+  await confirmedAt("t1@example.com", 3.5, now);
+  sent = [];
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = async () => { throw new Error("timeout"); };
+  await runSequence({ live: true, budget: 40, now });
+  globalThis.fetch = realFetch;
+  assert.ok(rec("t1@example.com").seq[3]);
+});
+
+test("broadcast: a refused send retries next run; an item long past sendAfter expires unsent", async () => {
+  const now = Date.now();
+  await confirmedAt("r1@example.com", 20, now);
+  sent = [];
+  await callAdmin({ action: "queue", id: "roundup-retry", subject: "R", html: "<p>x</p>", text: "x", delayHours: 0 });
+  resendStatus = 503;
+  assert.equal((await runBroadcasts({ live: true, budget: 40, now: now + 1000 })).sent, 0);
+  resendStatus = 200;
+  assert.equal((await runBroadcasts({ live: true, budget: 40, now: now + 2000 })).sent, 1);
+  sent = [];
+  await callAdmin({ action: "queue", id: "roundup-stale", subject: "S", html: "<p>x</p>", text: "x", delayHours: 0 });
+  const r = await runBroadcasts({ live: true, budget: 40, now: now + 4 * DAY });
+  assert.equal(r.sent, 0);
+  assert.equal(sent.length, 0);
+  assert.equal(JSON.parse(stores["lwyl-broadcast-queue"].get("roundup-stale")).expired, true);
 });
 
 test("broadcasts: queued via the admin endpoint, sent after the delay to confirmed people only", async () => {

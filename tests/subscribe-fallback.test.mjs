@@ -74,12 +74,13 @@ test("Resend key rejected, network error and 5xx fall back, and leave no list re
   for (const e of ["b@example.com", "c@example.com", "f@example.com", "g@example.com"]) assert.equal(listed(e), undefined);
 });
 
-test("an address Resend rejects as invalid is not saved and errors", async () => {
+test("a Resend 422 is not blamed on the visitor: saved, Playbook returned, no list record", async () => {
   await sendsOn();
   provider(422, { name: "validation_error" });
   const r = await post("d@example.com", "home");
-  assert.equal(r.status, 400);
-  assert.equal(saved().some((x) => x.email === "d@example.com"), false);
+  assert.equal(r.status, 200);
+  assert.equal((await r.json()).status, "saved");
+  assert.equal(saved().some((x) => x.email === "d@example.com"), true);
   assert.equal(listed("d@example.com"), undefined);
 });
 
