@@ -2928,7 +2928,7 @@ Ten studies, 411 people, used the acetaminophen absorption test, which infers em
 
 These are not two readings of one quantity. Imaging times a meal leaving the stomach; the acetaminophen test times a drug arriving in the blood. [5]
 
-Acetaminophen is a stand-in rather than a direct measure. It is absorbed in the small intestine, so its timing reflects stomach emptying only when emptying is the slowest step. A review of gut motility judged that in studies of several long-acting GLP-1 drugs the acetaminophen-based methodology "in many cases was suboptimal," and that conclusions drawn from it should be viewed circumspectly. [6]
+Acetaminophen is a stand-in rather than a direct measure. It is absorbed in the small intestine, so its timing reflects stomach emptying only when emptying is the slowest step. A review of gut motility judged that in studies of several long-acting GLP-1 drugs the acetaminophen-based methodology "in many cases was suboptimal," and that conclusions drawn from it should be viewed circumspectly. [6] That review names this meta-analysis directly: its reading of the liquid-emptying data "is based upon the use of the acetaminophen absorption technique and is, most likely, erroneous." [6] That is one set of authors disagreeing with another in print rather than a settled verdict. On their view the null result is the weaker of the two numbers, not an equal answer to the imaging one.
 
 Heterogeneity between the imaging studies was high (I² 79.4%), meaning those studies gave quite different answers, most likely because they tested different drugs, doses, durations and populations. [5] It is a reason not to treat the pooled figure as a prediction for any one person. It does not, on its own, measure how much individuals differ.
 
