@@ -2940,7 +2940,7 @@ The Zepbound label says the delay "is largest after the first dose and diminishe
 
 Set against that:
 
-- In a phase 1b trial of retatrutide in adults with type 2 diabetes, acetaminophen's peak was delayed by about an hour at doses of 3 mg and above and "remained delayed at Days 30 and 79," even though the size of the emptying effect itself appeared to be shrinking over the same period. [8]
+- In a phase 1b trial of retatrutide in adults with type 2 diabetes, acetaminophen's peak was delayed by about an hour on day 2 at doses of 3 mg and above, and "remained delayed at Days 30 and 79," even though the size of the emptying effect itself appeared to be shrinking over the same period. [8]
 
 - The 2024 meta-analysis found that treatment duration did not significantly affect gastric emptying across its studies, which is a weak negative rather than evidence of no change. [6]
 
@@ -3016,7 +3016,7 @@ We found no human study measuring what a GLP-1 medication does to the absorption
 
 - Jalleh RJ, Marathe CS, Rayner CK, et al. Physiology and Pharmacology of Effects of GLP-1-based Therapies on Gastric, Biliary and Intestinal Motility. Endocrinology. 2024;166(1):bqae155. PMC11630531
 
-- Urva S, O'Farrell L, Du Y, et al. The novel GIP, GLP-1 and glucagon receptor agonist retatrutide delays gastric emptying. Diabetes Obes Metab. 2023;25(9):2784-2788. Phase 1b research letter, NCT04143802; funded and authored by Eli Lilly, the manufacturer. PubMed 37311727
+- Urva S, O'Farrell L, Du Y, et al. The novel GIP, GLP-1 and glucagon receptor agonist retatrutide delays gastric emptying. Diabetes Obes Metab. 2023;25(9):2784-2788. Phase 1b research letter, NCT04143802; all authors are employees and shareholders of Eli Lilly, the manufacturer. Open access: doi.org/10.1111/dom.15167, PubMed 37311727
 
 - US National Library of Medicine. Retatrutide study records, ClinicalTrials.gov. Retatrutide is investigational: an openFDA drug-label search on 20 December 2026 returned no approved product. clinicaltrials.gov
 
