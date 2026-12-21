@@ -2884,7 +2884,7 @@ For the drugs that have been tested, the amount absorbed usually holds, but the 
 
 - The measurements behind the advice are hormone blood levels, not pregnancies. The label is being cautious, not reporting failures. [1]
 
-- Most nausea, vomiting and diarrhea happen while the dose is going up, the label reports. [1] Combined oral contraceptive labels say that with severe vomiting or diarrhea "absorption may not be complete", and ask patients who vomit within three to four hours of a tablet to treat it as a missed pill. [2]
+- Most nausea, vomiting and diarrhea happen while the dose is going up, the label reports. [1] One combined-pill label says that with severe vomiting or diarrhea "absorption may not be complete", and counts a tablet followed by vomiting within three to four hours as a missed pill. [2] Windows differ between products, so read your own leaflet or ask a pharmacist rather than this page.
 
 - The Ozempic label carries no equivalent advice. [3] Switching between these drugs is a question for your prescriber.
 
@@ -2900,11 +2900,11 @@ This is the one interaction that comes with an instruction, so it goes first.
 
 The Zepbound label reports that in the presence of a single 5 mg dose of tirzepatide, peak concentrations of the oral contraceptive's components fell by 59, 66 and 55 percent, total exposure fell by 20, 21 and 23 percent, and "a delay in tmax of 2.5 to 4.5 hours was observed." [1]
 
-The label's response is to advise patients using oral hormonal contraceptives "to switch to a non-oral contraceptive method, or add a barrier method of contraception, for 4 weeks after initiation with ZEPBOUND and for 4 weeks after each dose escalation." Of contraceptives not taken by mouth, the label says only that they "should not be affected." [1]
+The label's response is to advise patients using oral hormonal contraceptives "to switch to a non-oral contraceptive method, or add a barrier method of contraception for 4 weeks after initiation with ZEPBOUND and for 4 weeks after each dose escalation." Of contraceptives not taken by mouth, the label says only that they "should not be affected." [1]
 
-Two things to hold onto. The first is that "switch" there is a decision to make with a prescriber, and it does not mean stopping the pill on your own in the meantime. The second is that these are measurements of hormone levels in blood. No study in the label measured ovulation or pregnancy, so the advice is a precaution rather than a report of contraceptive failure. The UK document for the same drug says the single-dose reduction "is not considered clinically relevant" for women with a normal BMI, then gives the same four-week advice anyway, on the grounds that reduced efficacy "cannot be excluded." [4]
+Two things to hold onto. The first is that "switch" there is a decision to make with a prescriber, and it does not mean stopping the pill on your own in the meantime. The second is that these are measurements of hormone levels in blood. No study in the label measured ovulation or pregnancy, so the advice is a precaution rather than a report of contraceptive failure. The UK document for the same drug says the single-dose reduction "is not considered clinically relevant," and separately that no dose adjustment is required in women with a normal BMI. It gives the same four-week advice anyway, on the grounds that reduced efficacy "cannot be excluded." [4]
 
-The tirzepatide label reports that "the majority of nausea, vomiting, and/or diarrhea events occurred during dose escalation and decreased over time." [1] That is the same window as the contraceptive advice. It matters because combined oral contraceptive labels already treat vomiting as an absorption problem in its own right: with severe vomiting or diarrhea "absorption may not be complete", and a tablet followed by vomiting within three to four hours is handled as a missed pill. [2]
+The tirzepatide label reports that "the majority of nausea, vomiting, and/or diarrhea events occurred during dose escalation and decreased over time." [1] Vomiting is a separate problem from the timing this page is about, and contraceptive labels already treat it as one: with severe vomiting or diarrhea "absorption may not be complete". [2] What counts as too soon after a tablet differs between products.
 
 If this applies to you, raise it at your next appointment, and use a barrier method in the meantime.
 
@@ -2914,7 +2914,7 @@ A 2024 systematic review in Drug Safety searched PubMed and Embase through Novem
 
 AUC there means the amount of drug the blood is exposed to over time. For most of the medicines tested, that held steady while the peak moved later and flattened.
 
-The review's own caveats matter as much as its conclusion. Among the situations it flags are drugs that need a rapid effect, and drugs with a narrow therapeutic index, where the gap between an effective dose and a harmful one is small. It also cautions against generalising its findings to people with kidney problems. [5] And the drugs tested were a limited set of probes: extended-release and enteric-coated products were not a focus.
+The review's own caveats matter as much as its conclusion. Among the situations it flags are drugs that need a rapid effect, and drugs with a narrow therapeutic index, where the gap between an effective dose and a harmful one is small. It also cautions against generalising its findings to people with kidney problems. [5] The review is less cautious than that about its own scope. It reports no clinically significant effects across all four Biopharmaceutics Classification System classes, which sort drugs by solubility and permeability, and says those results "can probably be extrapolated to other drugs from all BCS classes." [5]
 
 The labels put the same caution in their own words. Zepbound asks prescribers to monitor patients on "oral medications dependent on threshold concentrations for efficacy and those with a narrow therapeutic index (e.g., warfarin)." [1] The UK document for the same drug adds a sentence the US one does not: "The risk of delayed effect should also be considered for oral medicinal products for which a rapid onset of effect is of importance." [4] The Ozempic label reports that semaglutide "did not affect the absorption of orally administered medications to any clinically relevant degree," alongside a general caution when oral medicines are taken with it. [3]
 
@@ -2928,7 +2928,7 @@ Ten studies, 411 people, used the acetaminophen absorption test, which infers em
 
 These are not two readings of one quantity. Imaging times a meal leaving the stomach; the acetaminophen test times a drug arriving in the blood. [6]
 
-Acetaminophen is a stand-in rather than a direct measure. It is absorbed in the small intestine, so its timing reflects stomach emptying only when emptying is the slowest step. A review of gut motility judged that in studies of several long-acting GLP-1 drugs the acetaminophen-based methodology "in many cases was suboptimal," and that conclusions drawn from it should be viewed circumspectly. [7] That review names this meta-analysis directly: its reading of the liquid-emptying data "is based upon the use of the acetaminophen absorption technique and is, most likely, erroneous." [7] That is one set of authors disagreeing with another in print rather than a settled verdict. On their view the null result is the weaker of the two numbers, not an equal answer to the imaging one.
+Acetaminophen is a stand-in rather than a direct measure. It is absorbed in the small intestine, so its timing reflects stomach emptying only when emptying is the slowest step. A review of gut motility judged that in studies of several long-acting GLP-1 drugs the acetaminophen-based methodology "in many cases was suboptimal," and that conclusions drawn from it should be viewed circumspectly. [7] That review names this meta-analysis directly: its reading of the liquid-emptying data "is based upon the use of the acetaminophen absorption technique and is, most likely, erroneous." [7] That is one set of authors disagreeing with another in print rather than a settled verdict. Their criticism is aimed at the liquid-emptying conclusion, which rests on acetaminophen timing.
 
 Heterogeneity between the imaging studies was high (I² 79.4%), meaning those studies gave quite different answers, most likely because they tested different drugs, doses, durations and populations. [6] It is a reason not to treat the pooled figure as a prediction for any one person. It does not, on its own, measure how much individuals differ.
 
@@ -2964,9 +2964,9 @@ Melatonin appears here only because people ask about it. We found no study of it
 
 Gastric half-emptying time, a drug's time to peak concentration, and how long something takes to feel like it is working are three different measurements. Almost everything on this page is one of the first two. What people notice is the third, and it is the one with the least data behind it.
 
-No controlled study here tested melatonin, THC or any recreational substance. Extending these findings to them is a mechanistic guess, and it is labelled as one.
+No controlled study here tested melatonin or THC. Extending these findings to them is a mechanistic guess, and it is labelled as one.
 
-No study here measured pregnancy, hospital admission or any other outcome that matters to a patient. The contraceptive advice is the one place a regulator looked at concentration data and asked for a change in behaviour. [1]
+The interaction studies described here mostly measured blood levels rather than pregnancy or hospital admission. The contraceptive advice is the one place a regulator looked at concentration data and asked for a change in behaviour. [1]
 
 ## What to do with this
 
@@ -2986,7 +2986,7 @@ Expect the first weeks and each dose increase to be the least settled. That is w
 
 **Q:** Does a GLP-1 stop my birth control pill from working?
 
-Keep taking your pill. For tirzepatide the label asks for a backup. After a single 5 mg dose of tirzepatide, blood levels of the oral contraceptive's components peaked 2.5 to 4.5 hours later, peak levels fell 55 to 66 percent and total exposure fell 20 to 23 percent. [1] The label advises patients using oral hormonal contraceptives to switch to a non-oral method, or add a barrier method, for four weeks after starting and for four weeks after each dose increase. [1] Those measurements are of hormone levels. No study measured pregnancies, so this is a precaution rather than a demonstrated failure. The Ozempic label carries no equivalent advice. [3] Most nausea, vomiting and diarrhea happen while the dose is going up, the label reports. [1]
+Keep taking your pill. For tirzepatide the label asks for a backup. After a single 5 mg dose of tirzepatide, blood levels of the oral contraceptive's components peaked 2.5 to 4.5 hours later, peak levels fell 55 to 66 percent and total exposure fell 20 to 23 percent. [1] The label advises patients using oral hormonal contraceptives to switch to a non-oral method, or add a barrier method, for four weeks after starting and for four weeks after each dose increase. [1] Those measurements are of hormone levels. No study in the label measured pregnancy, so this is a precaution rather than a demonstrated failure. The Ozempic label carries no equivalent advice. [3] Most nausea, vomiting and diarrhea happen while the dose is going up, the label reports. [1]
 
 **Q:** Do GLP-1 medications stop oral medicines from working?
 
@@ -2998,7 +2998,7 @@ The evidence points in different directions, so be wary of a confident number. T
 
 **Q:** Do edibles or melatonin take longer to work on a GLP-1?
 
-We found no published human study measuring what a GLP-1 medication does to the absorption or onset of oral THC or of melatonin in PubMed, Europe PMC or ClinicalTrials.gov, searched in December 2026. That is a search result, not proof that none exists. Oral THC absorption is known to vary with food: the dronabinol label reports a four-hour delay in peak time and a 2.9-fold rise in total exposure after a high-fat meal, which is mostly about fat aiding absorption rather than about stomach emptying. [10] One clinician commentary has raised the concern that a slower gut could delay the onset of an edible and lead someone to take a second dose before the first arrives. [13]
+We found no human study measuring what a GLP-1 medication does to the absorption or onset of oral THC or of melatonin in PubMed, Europe PMC or ClinicalTrials.gov, searched in December 2026. That is a search result, not proof that none exists. Oral THC absorption is known to vary with food: the dronabinol label reports a four-hour delay in peak time and a 2.9-fold rise in total exposure after a high-fat meal, which is mostly about fat aiding absorption rather than about stomach emptying. [10] One clinician commentary has raised the concern that a slower gut could delay the onset of an edible and lead someone to take a second dose before the first arrives. [13]
 
 ## References
 
