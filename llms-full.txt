@@ -132,7 +132,7 @@ Start with two full-body sessions a week on non-consecutive days, with 2 to 3 se
 # The best exercises to preserve muscle while losing weight on a GLP-1
 
 URL: https://liftwhileyoulose.com/learn/best-exercises-preserve-muscle-glp1/
-Updated: 2026-11-23
+Updated: 2026-12-07
 
 Training on a GLP-1
 
@@ -239,6 +239,16 @@ Not when it is programmed sensibly. An updated 2022 meta-analysis found that con
 ## What newer research adds
 
 Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Combining Exercise and Obesity Pharmacotherapy: Implications for Body Composition and Functional Outcomes.
+
+Current obesity reports · December 2026
+
+This narrative review critically examines how obesity management medications (OMMs), particularly entero-pancreatic hormone-based agents, affect body composition and functional outcomes. It notes that lean-mass reductions during OMM treatment do not necessarily reflect changes in skeletal muscle size, strength, or physical function, and that the long-term consequences of treatment discontinuation and weight regain for body composition remain unclear. Evidence from non-pharmacological weight-loss studies supports structured exercise—especially resistance training—for attenuating lean-mass loss, and limited direct RCT evidence suggests exercise provides complementary benefits during OMM treatment, though optimal exercise prescription has not been established.
+
+Why it matters: Directly addresses the clinical interpretation of lean-mass changes during GLP-1-based therapy and synthesizes the available evidence for exercise as a countermeasure, while flagging the gap in direct RCT evidence.
+
+Read the paper →
 
 ### Effects of Anti-Diabetic Drugs on Satellite Cell Function: A Mini Review.
 
@@ -2427,7 +2437,7 @@ Ask your clinician about testing if you feel persistently tired, have been eatin
 # GLP-1 muscle loss by the numbers
 
 URL: https://liftwhileyoulose.com/learn/glp1-muscle-loss-statistics/
-Updated: 2026-11-16
+Updated: 2026-12-14
 
 Reference
 
@@ -2460,6 +2470,36 @@ Want the number scaled to your own weight? The free calculator applies the prote
 ## What newer research adds
 
 Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Comparison of body composition changes between phentermine/topiramate extended-release and liraglutide 3.0 mg therapy during 6-month treatment.
+
+Obesity research & clinical practice · December 2026
+
+This retrospective matched cohort study compared 6-month body-composition changes in adults with obesity treated with phentermine/topiramate ER (n=220) versus liraglutide 3.0 mg (n=110) in South Korea, using bioelectrical impedance analysis. Liraglutide produced slightly less total weight loss (6.5% vs 7.9%) but a smaller proportion of that loss came from soft lean mass and skeletal muscle mass (17.9% and 11.4%, respectively) compared with phentermine/topiramate (30.1% and 19.0%). The authors explicitly caution that these observational findings do not establish intrinsic muscle preservation or functional benefit.
+
+Why it matters: The head-to-head comparison of lean-mass loss proportions between two weight-loss agents provides directly relevant, if observational, body-composition data for people considering or using GLP-1 therapy.
+
+Read the paper →
+
+### Weight and Body-Composition Outcomes in a Nurse-Led Weight-Management Service: A Real-World Retrospective Evaluation.
+
+Diabetes, obesity & metabolism · December 2026
+
+A retrospective service evaluation of 136 adults (96% tirzepatide) at a nurse-led UK clinic found mean total body weight loss of 12.9% at 6 months, with 93% losing at least 5%. Among 123 patients with paired body-composition data, fat accounted for 74% of weight lost, while skeletal muscle mass fell 1.9 kg (6% of baseline) against a 13.3% fall in total body weight. Most patients were receiving the lowest tirzepatide dose (≤5 mg) at last review.
+
+Why it matters: Provides real-world body-composition data showing that skeletal muscle loss is less than proportional to total weight loss on predominantly tirzepatide therapy, but is still measurable at roughly 1.9 kg.
+
+Read the paper →
+
+### Body composition in adults with obesity treated with flexible-dose semaglutide up to 2.4 mg: a multicenter real-world study.
+
+Endocrine practice : official journal of the American College of Endocrinology and the American Association of Clinical Endocrinologists · December 2026
+
+A real-world multicenter study of 60 adults with obesity treated with flexible-dose semaglutide up to 2.4 mg found clinically meaningful reductions in body weight and BMI. In a paired analysis of 30 participants at 6 months, fat mass percentage fell from 48.0% to 43.0% and lean mass percentage rose from 52.9% to 56.6% (both statistically significant). Treatment discontinuation occurred in 8.3% of patients overall, with no discontinuations among those reaching the maximum 2.4 mg dose.
+
+Why it matters: Provides real-world body-composition data showing a favorable shift in fat-to-lean ratio with flexible-dose semaglutide, supporting evaluation of obesity pharmacotherapy by body-composition profile rather than weight loss alone.
+
+Read the paper →
 
 ### Weight, Fat Mass, and Lean Mass Changes After Bariatric Surgery and GLP-1-Based Therapy: A Systematic Review and Meta-Analysis.
 
@@ -2528,7 +2568,7 @@ Citing these figures? A link to this page or the underlying study is appreciated
 # GLP-1s and muscle loss in women over 50: why menopause changes the math
 
 URL: https://liftwhileyoulose.com/learn/glp1-muscle-loss-women-over-50/
-Updated: 2026-11-16
+Updated: 2026-12-14
 
 Women's health
 
@@ -2608,6 +2648,16 @@ The same two levers with the strongest evidence for anyone: resistance training 
 
 Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
 
+### Menopausal Hormone Therapy During Incretin-Based Pharmacotherapy in Women With Obesity or Type 2 Diabetes: Metabolic Evidence, Safety, and Clinical Management.
+
+International journal of endocrinology · December 2026
+
+This focused narrative review examined concurrent menopausal hormone therapy (MHT) and incretin-based pharmacotherapy in women with obesity or type 2 diabetes. Two retrospective cohorts associated MHT use with greater weight loss during semaglutide or tirzepatide treatment, but the authors note substantial methodological limitations precluding causal conclusions. Effects on physical function, skeletal health, and long-term combination safety remain uncertain, and the review explicitly identifies bone density, bone turnover, strength, and physical performance as outcomes that should complement metabolic endpoints in future research.
+
+Why it matters: The explicit identification of strength and physical performance as under-studied outcomes in women combining MHT with incretin therapy points to a meaningful evidence gap for this subpopulation.
+
+Read the paper →
+
 ### Nutrition Care Strategies at the Intersection of Menopause and Obesity Pharmacotherapy.
 
 The Journal of nutrition · November 2026
@@ -2659,7 +2709,7 @@ Every paper we track is in the weekly research roundups.
 # Coming off a GLP-1 after 65: sarcopenia, falls, and why the plan changes
 
 URL: https://liftwhileyoulose.com/learn/glp1-off-ramp-older-adults/
-Updated: 2026-11-16
+Updated: 2026-12-14
 
 Older adults
 
@@ -2739,6 +2789,26 @@ Keep resistance training and a real protein target in place through the transiti
 
 Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
 
+### GLP-1 and dual GLP-1/GIP receptor agonists in older adults: a systematic review of metabolic, cardiovascular, and bone outcomes.
+
+Archives of gerontology and geriatrics · December 2026
+
+This systematic review of 30 RCTs (or subgroup analyses) examined GLP-1 and dual GLP-1/GIP receptor agonist outcomes specifically in older adults. Glycemic and weight-loss efficacy was similar to or slightly below that in younger adults. In a small post-hoc DXA subgroup (n=20), tirzepatide reduced fat mass without disproportionate lean-mass loss. Fracture data were heterogeneous, and semaglutide showed a numerical excess of hip and pelvic fractures at age ≥75. The authors caution that frail, malnourished, or very old (≥80) individuals were systematically excluded from the included trials.
+
+Why it matters: Direct evidence on lean-mass and fracture outcomes of GLP-1 agents in older adults is scarce and the available DXA subgroup is very small, highlighting a critical evidence gap for an age group at highest sarcopenia risk.
+
+Read the paper →
+
+### Sarcopenia Assessment in Patients Post Metabolic Surgery With Suboptimal Weight Loss and Outcomes of Subsequent Liraglutide 3.0 mg.
+
+Journal of cachexia, sarcopenia and muscle · January 2026
+
+A secondary analysis of the BARI-OPTIMISE trial examined 43 post-bariatric surgery patients with suboptimal weight loss randomized to liraglutide 3.0 mg or placebo for 24 weeks. Using weight- and BMI-adjusted sarcopenia criteria, up to 100% of patients were at sarcopenia risk at baseline. Both groups showed significant reductions in appendicular lean mass, but the reduction was larger in the liraglutide group (−7.31% vs. −2.06%). Fat mass decreased significantly only in the liraglutide group. Handgrip strength was maintained in liraglutide participants, and only the liraglutide group showed significant improvement in sit-to-stand test time; both groups improved on the 6-minute walk test.
+
+Why it matters: Demonstrates that in a post-bariatric surgery population already at high sarcopenia risk, liraglutide produces greater lean-mass loss than placebo but preserves handgrip strength and improves physical function, highlighting the importance of functional rather than mass-only endpoints.
+
+Read the paper →
+
 ### Aging exacerbates muscle loss induced by semaglutide treatment in female mice Preprint
 
 Preprint · November 2026
@@ -2769,16 +2839,6 @@ Why it matters: The paper directly addresses lean mass loss risk from GLP-1 ther
 
 Read the paper →
 
-### The use of glucagon-like peptide-1 agonists as a treatment for obesity in older people: risks and benefits.
-
-Current opinion in clinical nutrition and metabolic care · October 2026
-
-This narrative review summarizes evidence on GLP-1 RA use in adults aged 65 and older. It reports that GLP-1 RAs produce clinically meaningful weight loss in older adults comparable to younger populations, along with cardiovascular benefits. Key concerns flagged include gastrointestinal intolerance, sarcopenia-related muscle loss, ophthalmologic complications, and hypoglycemia risk when combined with insulin or sulfonylureas. Polypharmacy and age-related physiological changes may also increase drug interaction risk.
-
-Why it matters: The review explicitly identifies sarcopenia-related muscle loss as a primary safety concern when prescribing GLP-1 RAs to older adults, a population where functional consequences of lean mass loss are most severe.
-
-Read the paper →
-
 Every paper we track is in the weekly research roundups.
 
 ## References
@@ -2804,6 +2864,167 @@ Every paper we track is in the weekly research roundups.
 - Trends in 1-year persistence and adherence among initiators of weight-loss-indicated GLP-1 receptor agonists. 2024. pmc.ncbi.nlm.nih.gov/articles/PMC12948759
 
 - Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+
+---
+
+# Do GLP-1s change how your other pills work?
+
+URL: https://liftwhileyoulose.com/learn/glp1-oral-medication-timing/
+Updated: 2026-12-20
+
+Medicines & absorption
+
+For the drugs that have been tested, the amount absorbed usually holds, but the peak can arrive later and lower. On tirzepatide, the label asks people taking an oral contraceptive to add a backup method for four weeks after starting and after each dose increase.
+
+## If you take the pill, read this first
+
+- Do not stop your pill. The tirzepatide label's instruction is to keep contraceptive cover in place and add a barrier method, or switch to a non-oral method, for four weeks after starting Zepbound and for four weeks after each dose increase. [1]
+
+- Because doses usually step up at four-week intervals, that window can run for several months. [1]
+
+- The measurements behind the advice are hormone blood levels, not pregnancies. The label is being cautious, not reporting failures. [1]
+
+- Most nausea, vomiting and diarrhea happen while the dose is going up, the label reports. If you vomit soon after a dose, ask your pharmacist what to do. [1]
+
+- The Ozempic label carries no equivalent advice. [2] Switching between these drugs is a question for your prescriber.
+
+GLP-1 medications slow the rate at which the stomach passes its contents to the small intestine, where most absorption happens. [1] Slower emptying adds to the feeling of fullness, although most of the appetite effect comes from these drugs acting in the brain.
+
+It also means a tablet you swallow may be absorbed more slowly. This page sets out what has actually been measured, in numbers, and marks clearly where the measurements stop.
+
+Two definitions, because the sources use them. Cmax is the highest concentration a drug reaches in the blood. Tmax is how long it takes to get there. Neither is the same as how long something takes to feel like it is working, which is the measure most of this research does not report.
+
+## What the tirzepatide label says about the pill
+
+This is the one interaction that comes with an instruction, so it goes first.
+
+The Zepbound label reports that in the presence of a single 5 mg dose of tirzepatide, peak concentrations of the oral contraceptive's components fell by 59, 66 and 55 percent, total exposure fell by 20, 21 and 23 percent, and "a delay in tmax of 2.5 to 4.5 hours was observed." [1]
+
+The label's response is to advise patients using oral hormonal contraceptives "to switch to a non-oral contraceptive method, or add a barrier method of contraception, for 4 weeks after initiation with ZEPBOUND and for 4 weeks after each dose escalation." Of contraceptives not taken by mouth, the label says only that they "should not be affected." [1]
+
+Two things to hold onto. The first is that "switch" there is a decision to make with a prescriber, and it does not mean stopping the pill on your own in the meantime. The second is that these are measurements of hormone levels in blood. No study in the label measured ovulation or pregnancy, so the advice is a precaution rather than a report of contraceptive failure. The UK document for the same drug says the single-dose reduction "is not considered clinically relevant" for women with a normal BMI, then gives the same four-week advice anyway, on the grounds that reduced efficacy "cannot be excluded." [3]
+
+Worth adding: the label reports that "the majority of nausea, vomiting, and/or diarrhea events occurred during dose escalation and decreased over time." [1] That is the same window as the contraceptive advice.
+
+If this applies to you, raise it at your next appointment, and use a barrier method in the meantime.
+
+## For most other medicines, the amount absorbed holds
+
+A 2024 systematic review in Drug Safety searched PubMed and Embase through November 2023 and included 22 reports and six prescribing sheets. It found peak concentrations unchanged or reduced and peaks delayed for drugs such as warfarin, contraceptive pills and acetaminophen, but that GLP-1 treatment "did not exert clinically significant changes in the AUC or differences in clinically relevant endpoints." Its conclusion: "Dose adjustments are probably not required for simultaneous use of GLP1RAs with oral medications." [4]
+
+AUC there means the amount of drug the blood is exposed to over time. For most of the medicines tested, that held steady while the peak moved later and flattened.
+
+The review's own caveats matter as much as its conclusion. Among the situations it flags are drugs that need a rapid effect, and drugs with a narrow therapeutic index, where the gap between an effective dose and a harmful one is small. It also cautions against generalising its findings to people with kidney problems. [4] And the drugs tested were a limited set of probes: extended-release and enteric-coated products were not a focus.
+
+The labels put the same caution in their own words. Zepbound asks prescribers to monitor patients on "oral medications dependent on threshold concentrations for efficacy and those with a narrow therapeutic index (e.g., warfarin)." [1] The UK document for the same drug adds a sentence the US one does not: "The risk of delayed effect should also be considered for oral medicinal products for which a rapid onset of effect is of importance." [3] The Ozempic label reports that semaglutide "did not affect the absorption of orally administered medications to any clinically relevant degree," alongside a general caution when oral medicines are taken with it. [2]
+
+## How big is the effect? It depends what you measure
+
+A 2024 meta-analysis in the American Journal of Gastroenterology pooled 15 studies and got two different answers from two methods. [5]
+
+Five studies, 247 people, used scintigraphy: imaging of a radiolabeled meal leaving the stomach. Weighted together, those studies gave a pooled difference in half-emptying time of 36 minutes (95% CI 17 to 55). [5]
+
+Ten studies, 411 people, used the acetaminophen absorption test, which infers emptying from how quickly swallowed acetaminophen appears in the blood. Pooled, those studies found no significant delay, on time to peak or on exposure at four and five hours. [5]
+
+These are not two readings of one quantity. Imaging times a meal leaving the stomach; the acetaminophen test times a drug arriving in the blood. [5]
+
+Acetaminophen is a stand-in rather than a direct measure. It is absorbed in the small intestine, so its timing reflects stomach emptying only when emptying is the slowest step. A review of gut motility judged that in studies of several long-acting GLP-1 drugs the acetaminophen-based methodology "in many cases was suboptimal," and that conclusions drawn from it should be viewed circumspectly. [6]
+
+Heterogeneity between the imaging studies was high (I² 79.4%), meaning those studies gave quite different answers, most likely because they tested different drugs, doses, durations and populations. [5] It is a reason not to treat the pooled figure as a prediction for any one person. It does not, on its own, measure how much individuals differ.
+
+## Does the effect fade?
+
+You will often read that this is a first-dose problem that settles. The sources are less uniform than that.
+
+The Zepbound label says the delay "is largest after the first dose and diminishes over time," and reports that by week six, alongside 15 mg tirzepatide, there was no meaningful impact on acetaminophen's peak concentration or its timing. [1]
+
+Set against that:
+
+- In a phase 1b trial of retatrutide in adults with type 2 diabetes, acetaminophen's peak was delayed by about an hour at doses of 3 mg and above and "remained delayed at Days 30 and 79," even though the size of the emptying effect itself appeared to be shrinking over the same period. [7]
+
+- The 2024 meta-analysis found that treatment duration did not significantly affect gastric emptying across its studies, which is a weak negative rather than evidence of no change. [5]
+
+- A 2024 motility review reports an imaging study in which a marked delay persisted after 16 weeks of liraglutide, smaller than the delay at five weeks. Its own conclusion is hedged: slowing "may diminish with sustained administration," and prospective studies "are required to clarify this important issue." [6]
+
+These are different drugs with different pharmacology. Tirzepatide acts at two receptors and retatrutide at three, so pooling them under one heading hides real differences. The pattern across them is that the effect often weakens without reliably disappearing.
+
+On the retatrutide study, per our editorial policy: it is small, it was funded and authored by the manufacturer, and of 72 people enrolled 43 completed it, with COVID-19 the most common reason for leaving. [7] Retatrutide is not an approved medicine. [8]
+
+## Sleep aids and edibles: what has not been studied
+
+We searched PubMed, Europe PMC and ClinicalTrials.gov in December 2026 for a human study of a GLP-1 medication taken with oral THC or with melatonin, and found none. That is a search result rather than proof that none exists, and it did not cover Embase, conference abstracts or unpublished work. Studies do exist on whether GLP-1 drugs might help with cannabis use disorder, which is a different question.
+
+What can be said with a source is narrower. Oral THC absorption varies a great deal with food. The dronabinol label reports "a 4-hour delay in mean Tmax and 2.9-fold increase in total exposure" after a high-fat meal; the oral solution's label reports about a five-hour delay in median peak time and instructs patients to take the first dose on an empty stomach. [9] [10] That food effect is largely about fat helping a poorly soluble drug be absorbed, not about emptying rate, so it is not a model for what a GLP-1 would do. Baseline oral THC onset is slow and variable to begin with, around 30 to 90 minutes, peaking at two to three hours. [11] These are prescription capsules and solutions; how cannabis edibles behave is less well characterised.
+
+Clinicians have already raised the practical concern. A commentary from the Association of Cannabinoid Specialists in July 2026 noted that GLP-1 drugs and cannabinoids both slow the gut, that co-use might prolong the time to onset of oral cannabis, and that this carries a risk of unintentional redosing. It cites no study of the interaction, and we found none either. [12]
+
+Melatonin appears here only because people ask about it. We found no study of it with a GLP-1 either, and no measurement to report.
+
+## What the evidence does not say
+
+Gastric half-emptying time, a drug's time to peak concentration, and how long something takes to feel like it is working are three different measurements. Almost everything on this page is one of the first two. What people notice is the third, and it is the one with the least data behind it.
+
+No controlled study here tested melatonin, THC or any recreational substance. Extending these findings to them is a mechanistic guess, and it is labelled as one.
+
+No study here measured pregnancy, hospital admission or any other outcome that matters to a patient. The contraceptive advice is the one place a regulator looked at concentration data and asked for a change in behaviour. [1]
+
+## What to do with this
+
+Nothing here is medical advice, and none of it is a reason to stop a medicine.
+
+Take your full list to a pharmacist. Prescriptions, over-the-counter medicines and supplements together, and tell them if your GLP-1 is compounded. Bring the list to your prescriber again at each dose increase.
+
+If a prescribed medicine seems slow, ask before repeating it. Whether and when a second dose is safe depends on the drug, and the answer is on its label or with your pharmacist, not on this page. For anything you take for an acute symptom, a seizure, or as a rescue medicine, that call matters more, not less.
+
+Flag the medicines that need watching. If you take warfarin, tell your anticoagulation clinic when you start and at each dose increase so your INR is checked. [1] The label asks the same for other medicines with a narrow therapeutic index and for those that depend on a threshold concentration to work. [1] It is worth raising insulin or sulfonylureas too, where hypoglycemia is the better-known risk.
+
+Tell the team before a procedure. The meta-analysis cited here was written for periprocedural management: say you take a GLP-1 before an endoscopy, surgery or anything requiring sedation. [5]
+
+Expect the first weeks and each dose increase to be the least settled. That is when the label reports the largest delay and when gut side effects are most common. [1]
+
+## Frequently asked
+
+**Q:** Does a GLP-1 stop my birth control pill from working?
+
+Keep taking your pill. For tirzepatide the label asks for a backup. After a single 5 mg dose of tirzepatide, blood levels of the oral contraceptive's components peaked 2.5 to 4.5 hours later, peak levels fell 55 to 66 percent and total exposure fell 20 to 23 percent. [1] The label advises patients using oral hormonal contraceptives to switch to a non-oral method, or add a barrier method, for four weeks after starting and for four weeks after each dose increase. [1] Those measurements are of hormone levels. No study measured pregnancies, so this is a precaution rather than a demonstrated failure. The Ozempic label carries no equivalent advice. [2] Most nausea, vomiting and diarrhea happen while the dose is going up, the label reports. [1]
+
+**Q:** Do GLP-1 medications stop oral medicines from working?
+
+Usually not, for the drugs that have been tested. A 2024 systematic review of 22 reports and six prescribing sheets found no clinically significant change in total exposure or in clinical endpoints, and concluded that dose adjustments are probably not required. [4] What changes is timing: peak levels often arrive later and lower. The authors flagged situations where that matters more, including drugs that need a rapid effect and drugs with a narrow therapeutic index. [4] The oral contraceptive advice on the tirzepatide label is the exception that carries an instruction. [1]
+
+**Q:** How long does the delay last after starting a GLP-1?
+
+The evidence points in different directions, so be wary of a confident number. The Zepbound label says the delay is largest after the first dose and diminishes over time. [1] In a trial of retatrutide, a drug still in development, the delayed peak was still present at days 30 and 79. [7] A pooled meta-analysis found no significant effect of treatment duration, [5] and a review reports one imaging study in which a marked delay persisted after 16 weeks of liraglutide, though it was smaller than at five weeks. [6] The pattern across those sources is that the effect often weakens without reliably disappearing.
+
+**Q:** Do edibles or melatonin take longer to work on a GLP-1?
+
+We found no published human study of a GLP-1 medication taken with oral THC or with melatonin in PubMed, Europe PMC or ClinicalTrials.gov, searched in December 2026. That is a search result, not proof that none exists. Oral THC absorption is known to vary with food: the dronabinol label reports a four-hour delay in peak time and a 2.9-fold rise in total exposure after a high-fat meal, which is mostly about fat aiding absorption rather than about stomach emptying. [9] One clinician commentary has raised the concern that a slower gut could delay the onset of an edible and lead someone to take a second dose before the first arrives. [12]
+
+## References
+
+- Eli Lilly and Company. Zepbound (tirzepatide) prescribing information, sections 6.1 Adverse Reactions, 7.2 Drug Interactions, 8.3 Females and Males of Reproductive Potential, and 12.3 Pharmacokinetics. accessdata.fda.gov
+
+- Novo Nordisk. Ozempic (semaglutide) prescribing information, section 7.2 Oral Medications. novo-pi.com/ozempic.pdf
+
+- Eli Lilly Nederland B.V. Mounjaro (tirzepatide) summary of product characteristics, section 4.5. UK electronic medicines compendium, updated 8 September 2026. medicines.org.uk
+
+- Calvarysky B, Dotan I, Shepshelovich D, Leader A, Cohen TD. Drug-Drug Interactions Between Glucagon-Like Peptide 1 Receptor Agonists and Oral Medications: A Systematic Review. Drug Saf. 2024;47(5):439-451. PMC11018670
+
+- Hiramoto B, McCarty TR, Lodhia NA, et al. Quantified Metrics of Gastric Emptying Delay by Glucagon-Like Peptide-1 Agonists: A Systematic Review and Meta-Analysis With Insights for Periprocedural Management. Am J Gastroenterol. 2024;119(6):1126-1140. PubMed 38634551
+
+- Jalleh RJ, Marathe CS, Rayner CK, et al. Physiology and Pharmacology of Effects of GLP-1-based Therapies on Gastric, Biliary and Intestinal Motility. Endocrinology. 2024;166(1):bqae155. PMC11630531
+
+- Urva S, O'Farrell L, Du Y, et al. The novel GIP, GLP-1 and glucagon receptor agonist retatrutide delays gastric emptying. Diabetes Obes Metab. 2023;25(9):2784-2788. Phase 1b research letter, NCT04143802; funded and authored by Eli Lilly, the manufacturer. PubMed 37311727
+
+- US National Library of Medicine. Retatrutide study records, ClinicalTrials.gov. Retatrutide is investigational: an openFDA drug-label search on 20 December 2026 returned no approved product. clinicaltrials.gov
+
+- Marinol (dronabinol) capsules prescribing information, Clinical Pharmacology. DailyMed. dailymed.nlm.nih.gov
+
+- Syndros (dronabinol) oral solution prescribing information, Clinical Pharmacology and Dosage and Administration. DailyMed. dailymed.nlm.nih.gov
+
+- Grotenhermen F. Pharmacokinetics and pharmacodynamics of cannabinoids. Clin Pharmacokinet. 2003;42(4):327-360. PubMed 12648025
+
+- Tishler J. Interaction between Cannabis and GLP-1 Inhibitors. Association of Cannabinoid Specialists, 21 July 2026. A clinician commentary, not a study; it cites no study of this interaction. cannaspecialists.org
 
 ---
 
@@ -4017,7 +4238,7 @@ That has not been directly tested. Excess skin after major weight loss is well d
 # Does Ozempic cause muscle loss? How much, and how to stop it
 
 URL: https://liftwhileyoulose.com/learn/ozempic-muscle-loss/
-Updated: 2026-11-23
+Updated: 2026-12-07
 
 GLP-1 & muscle
 
@@ -4124,6 +4345,26 @@ Watch strength and function rather than the scale: the same lifts or carries get
 
 Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
 
+### Sarcopenic obesity and incretin-based therapies: Interpreting lean-mass loss during pharmacological weight loss.
+
+European journal of internal medicine · December 2026
+
+This narrative review examines sarcopenic obesity in the context of incretin-based therapies, noting that these agents predominantly reduce fat mass but that a variable fraction of weight lost is fat-free mass. The authors caution that lean-mass loss should not be automatically equated with clinically meaningful sarcopenia, but warrants particular attention in older or frail individuals. They note that the smallest fraction of weight lost as lean mass occurs when exercise accompanies lifestyle intervention, and that phase 2 trial data suggest myostatin-pathway inhibition can attenuate lean-mass loss, though without demonstrated functional benefit yet.
+
+Why it matters: Directly addresses the clinical interpretation of lean-mass loss during GLP-1 therapy and highlights resistance exercise and protein intake as the best-supported countermeasures, while calling for SO-specific trials with functional endpoints.
+
+Read the paper →
+
+### Semaglutide-Induced Weight Loss Does Not Impair Muscle Function and Improves Endurance Running Capacity in Obese Mice.
+
+Journal of cachexia, sarcopenia and muscle · January 2026
+
+In this mouse study, obese male mice receiving semaglutide lost more body mass than energy-matched caloric restriction controls (20.9% vs. 14.8%), despite similar energy intake. Both semaglutide and caloric restriction groups showed lower soleus muscle mass than obese controls, but muscle force normalized to mass and cross-sectional area did not differ between groups. Semaglutide mice showed higher relative VO2 peak, greater running distance, and higher maximal running speed than caloric restriction controls, with advantages largely attributable to lower body mass. This is an animal study and findings may not translate directly to humans.
+
+Why it matters: Suggests that in obese mice, semaglutide does not impair intrinsic muscle contractile function relative to energy-matched caloric restriction, and improves aerobic endurance capacity, though the animal model limits direct human translation.
+
+Read the paper →
+
 ### Liraglutide Therapy and Weight Control in Adolescents with Severe Obesity: A Real-World Experience.
 
 Turkish archives of pediatrics · November 2026
@@ -4151,16 +4392,6 @@ GeroScience · November 2026
 This cell study used primary human myotubes isolated from older adults with obesity to test whether semaglutide or GIP peptide directly causes muscle atrophy. Neither drug altered atrophy-related gene expression, the muscle cell secretome, myotube thickness, or differentiation. Semaglutide modestly reduced glycolytic ATP production and lactate secretion, but mitochondrial parameters were unaffected; GIP actually increased myotube thickness after 8 days. The authors conclude that the lean-mass loss seen clinically with these drugs is likely an indirect consequence of caloric restriction and reduced mechanical loading rather than a direct pharmacological effect on muscle.
 
 Why it matters: This is the first primary human myotube study to directly test whether semaglutide or GIP cause muscle atrophy, and its finding that the mechanism appears indirect has important implications for whether behavioral countermeasures like resistance training and adequate protein intake could offset lean-mass loss.
-
-Read the paper →
-
-### Skeletal Muscle in Vulnerable Populations Receiving Cardiorenal-Metabolic Therapies: SGLT2 Inhibitors, Incretin-Based Therapies, and the Challenge of Precision Medicine.
-
-Advances in therapy · October 2026
-
-This narrative review critically evaluates the effects of SGLT2 inhibitors and incretin-based therapies on skeletal muscle, drawing on randomized trials, observational studies, and mechanistic investigations. It concludes that both drug classes preferentially reduce adipose tissue, with accompanying lean tissue reductions generally proportional to the magnitude of weight loss. Importantly, the review states that current evidence does not consistently demonstrate clinically meaningful impairment in muscle strength or physical performance, though it cautions that vulnerable populations — older adults, those with frailty, sarcopenia, or chronic kidney disease — remain underrepresented in trials. Practical strategies highlighted include resistance exercise, adequate protein intake, and individualized monitoring.
-
-Why it matters: The review provides a comprehensive synthesis of the current evidence base on lean tissue changes with GLP-1 and SGLT2 therapies, directly addressing whether observed lean mass reductions translate to functional impairment and identifying who is most at risk.
 
 Read the paper →
 
@@ -4320,7 +4551,7 @@ Every paper we track is in the weekly research roundups.
 # Ozempic vs Mounjaro vs Zepbound: which preserves more muscle?
 
 URL: https://liftwhileyoulose.com/learn/ozempic-vs-mounjaro-vs-zepbound-muscle/
-Updated: 2026-11-30
+Updated: 2026-12-07
 
 Comparing GLP-1 medications
 
@@ -4402,6 +4633,16 @@ Medication choice belongs to you and your clinician, and it turns on efficacy, s
 
 Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
 
+### Body composition and achieved doses of antiobesity pharmacoterapy after 24 weeks of treatment: a multicenter retrospective study in internal medicine clinics.
+
+Current medical research and opinion · December 2026
+
+A multicenter retrospective study of 289 adults with obesity treated with semaglutide or tirzepatide for 24 weeks found reductions in body weight, BMI, fat mass, and visceral adiposity, with a slight and non-significant decrease in muscle mass regardless of dose achieved. Most patients did not reach maximal doses; those on submaximal doses had worse baseline profiles including lower skeletal muscle mass. Tirzepatide produced relevant body-composition improvements even at submaximal doses, while semaglutide showed greater adiposity reductions at maximal doses.
+
+Why it matters: Demonstrates that in a real-world, clinically complex population, 24 weeks of GLP-1/GIP therapy produces meaningful fat loss with only a slight, non-significant muscle mass decrease, and that benefits can occur even below maximal doses.
+
+Read the paper →
+
 ### Deep Learning CT Body Composition Reveals Preferential Visceral Adipose Loss After Metabolic and Bariatric Surgery Versus Incretin-Based Therapy.
 
 Obesity surgery · November 2026
@@ -4461,7 +4702,7 @@ Every paper we track is in the weekly research roundups.
 # GLP-1 weight-loss plateau: fat loss stalling, or muscle loss catching up?
 
 URL: https://liftwhileyoulose.com/learn/ozempic-weight-loss-plateau-muscle/
-Updated: 2026-10-28
+Updated: 2026-12-14
 
 Body composition
 
@@ -4533,6 +4774,22 @@ Two things converge. First, the body's defended weight, sometimes called a set p
 
 Not mainly, as far as the evidence shows. A plateau is the expected shape of the curve: in STEP 5, semaglutide weight loss leveled off around week 60 and held at about 15.2 percent through two years. Lost muscle may contribute, since muscle supplies about 20 percent of resting calorie burn, and a 2025 commentary argues that muscle burning less energy during activity may help drive GLP-1 plateaus. No GLP-1 trial has tracked body composition and energy expenditure together through a plateau, so check your strength trend rather than guessing.
 
+## What newer research adds
+
+Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Effect of GLP-1-based therapies on resting metabolic rate and its relationship with body composition changes: a systematic review and meta-analysis.
+
+International journal of obesity (2005) · December 2026
+
+This systematic review and meta-analysis (15 studies, 9 in the meta-analysis) found that GLP-1-based therapies are associated with a modest but statistically significant reduction in resting metabolic rate of roughly 80–83 kcal/day compared with control. Changes in body weight, fat mass, and fat-free mass each explained 43–64% of the RMR decline in meta-regression, though no single factor remained significant after removing the most influential trial. The authors conclude the RMR drop largely tracks concurrent body-composition loss rather than a drug-specific effect, and note that whether preserving lean mass attenuates this decline requires dedicated trials. Certainty of evidence was rated very low.
+
+Why it matters: A reduction in resting metabolic rate tied to fat-free mass loss during GLP-1 therapy is a concrete mechanism by which muscle loss could impair long-term weight maintenance.
+
+Read the paper →
+
+Every paper we track is in the weekly research roundups.
+
 ## References
 
 - Garvey WT, et al. Two-year effects of semaglutide in adults with overweight or obesity: the STEP 5 trial. Nature Medicine. 2022;28(10):2083-2091. pmc.ncbi.nlm.nih.gov/articles/PMC9556320
@@ -4550,7 +4807,7 @@ Not mainly, as far as the evidence shows. A plateau is the expected shape of the
 # How much protein do you actually need on a GLP-1?
 
 URL: https://liftwhileyoulose.com/learn/protein-on-glp1/
-Updated: 2026-11-23
+Updated: 2026-12-14
 
 GLP-1 & protein
 
@@ -4645,6 +4902,26 @@ Eat by schedule rather than by hunger, eat the protein on the plate first before
 ## What newer research adds
 
 Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### The continuing debate about protein requirements for skeletal muscle health in older adults.
+
+Current opinion in clinical nutrition and metabolic care · December 2026
+
+This review in Current Opinion in Clinical Nutrition and Metabolic Care examines evidence on protein quantity, source, and timing for skeletal muscle health in older adults. It concludes that older adults—especially those with sarcopenia—likely need more protein than the current RDA of 0.8 g/kg/day, with a suggested range of approximately 1.2–1.6 g/kg/day, prioritizing high-quality sources. Total daily intake is identified as the primary determinant of protein balance. The authors explicitly flag users of incretin-based therapies as a population where protein requirements are least well-studied but likely most important.
+
+Why it matters: The explicit identification of incretin-therapy users as an under-studied.
+
+Read the paper →
+
+### Dietary protein intake relative to adult and older-adult reference intakes in type 2 diabetes, by use of glucagon-like peptide-1 receptor agonists: A nationally representative cross-sectional study.
+
+Obesity pillars · November 2026
+
+A nationally representative cross-sectional study using NHANES data found that among adults aged ≥65 years with pharmacologically treated type 2 diabetes, mean reported protein intake (0.87 g/kg/day) was below the older-adult reference range of 1.0–1.2 g/kg/day. Among GLP-1 RA users, mean reported protein intake was 0.74 g/kg/day compared with 0.89 g/kg/day in non-users, though the adjusted energy difference was imprecise and the authors caution that findings do not establish treatment effects or nutritional inadequacy. The sample of GLP-1 RA users was small (n=38).
+
+Why it matters: Raises the concern that GLP-1 RA users—particularly older adults—may be reporting protein intakes below age-appropriate reference values, which is directly relevant to lean-mass preservation during weight loss.
+
+Read the paper →
 
 ### Nutrition in the Era of Incretin-Based Therapies: Clinical Strategies for Optimizing Care.
 
@@ -4808,7 +5085,7 @@ No. As of October 2026, retatrutide is not approved by the FDA for any use. The 
 # Signs you're losing muscle, not just fat, on a GLP-1
 
 URL: https://liftwhileyoulose.com/learn/signs-of-muscle-loss-glp1/
-Updated: 2026-11-09
+Updated: 2026-12-14
 
 GLP-1 & muscle
 
@@ -4889,6 +5166,16 @@ This article is educational and not a diagnosis. Talk to your clinician if you n
 ## What newer research adds
 
 Studies published since this guide was written, summarized from their abstracts. Not medical advice; one study rarely settles a question.
+
+### Beyond Lean Mass: The Underappreciated Role of Skeletal Muscle in Physiological Resilience and Healthspan.
+
+The Journal of nutrition · December 2026
+
+This Perspective article in The Journal of Nutrition distinguishes four properties of skeletal muscle—quantity, contractile function, metabolic phenotype, and adaptive capacity—and argues they can become decoupled under conditions including incretin-induced weight loss. It contends that DXA-derived lean mass may not fully capture functionally or metabolically relevant changes in muscle, and that protein intake, energy balance, and mechanical loading each influence these properties differently. The authors call for direct measurement of specific muscle properties, prespecified clinical outcomes, and challenge-recovery study designs to establish causal links between muscle and healthspan.
+
+Why it matters: The explicit framing of incretin-induced weight loss as a condition that can decouple muscle quantity from function and metabolic phenotype reframes what 'preserving muscle' actually means for GLP-1 users.
+
+Read the paper →
 
 ### Weaker or Just Lighter? Monitoring Strength and Function, Not Just Lean Mass, During GLP-1 Weight Loss.
 
