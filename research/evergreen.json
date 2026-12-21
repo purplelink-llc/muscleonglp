@@ -13,6 +13,36 @@
   ],
   "glp1-off-ramp-older-adults": [
     {
+      "date": "2026-12-21",
+      "title": "Clinical utility of the SARC-F questionnaire for assessing sarcopenic obesity in community-dwelling older adults with diabetes and obesity.",
+      "venue": "Journal article",
+      "is_preprint": false,
+      "pub_date": "2026-12-17",
+      "url": "https://doi.org/10.1371/journal.pone.0357493",
+      "summary": "This observational study evaluated the SARC-F questionnaire for screening sarcopenic obesity (SO) in 100 community-dwelling older adults (mean age 70.4 years) with type 2 diabetes and obesity, of whom 72% met criteria for SO. SARC-F showed acceptable internal reliability and was associated with functional measures such as the 30-second Sit-to-Stand Test and Timed Up and Go, but demonstrated poor discriminative validity for identifying SO (AUC 0.59\u20130.62) and should not be used as a standalone screening tool in this population. Body composition was assessed by bioelectrical impedance analysis and muscle strength by handgrip and knee extensor testing.",
+      "why": "The finding that nearly three-quarters of older adults with diabetes and obesity met criteria for sarcopenic obesity\u2014and that a widely used screening tool missed many of them\u2014underscores how common and underdetected muscle loss is in the population most likely to use GLP-1 medications."
+    },
+    {
+      "date": "2026-12-14",
+      "title": "GLP-1 and dual GLP-1/GIP receptor agonists in older adults: a systematic review of metabolic, cardiovascular, and bone outcomes.",
+      "venue": "Archives of gerontology and geriatrics",
+      "is_preprint": false,
+      "pub_date": "2026-12-08",
+      "url": "https://doi.org/10.1016/j.archger.2026.106504",
+      "summary": "This systematic review of 30 RCTs (or subgroup analyses) examined GLP-1 and dual GLP-1/GIP receptor agonist outcomes specifically in older adults. Glycemic and weight-loss efficacy was similar to or slightly below that in younger adults. In a small post-hoc DXA subgroup (n=20), tirzepatide reduced fat mass without disproportionate lean-mass loss. Fracture data were heterogeneous, and semaglutide showed a numerical excess of hip and pelvic fractures at age \u226575. The authors caution that frail, malnourished, or very old (\u226580) individuals were systematically excluded from the included trials.",
+      "why": "Direct evidence on lean-mass and fracture outcomes of GLP-1 agents in older adults is scarce and the available DXA subgroup is very small, highlighting a critical evidence gap for an age group at highest sarcopenia risk."
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Sarcopenia Assessment in Patients Post Metabolic Surgery With Suboptimal Weight Loss and Outcomes of Subsequent Liraglutide 3.0 mg.",
+      "venue": "Journal of cachexia, sarcopenia and muscle",
+      "is_preprint": false,
+      "pub_date": "2026-01-01",
+      "url": "https://doi.org/10.1002/jcsm.70428",
+      "summary": "A secondary analysis of the BARI-OPTIMISE trial examined 43 post-bariatric surgery patients with suboptimal weight loss randomized to liraglutide 3.0 mg or placebo for 24 weeks. Using weight- and BMI-adjusted sarcopenia criteria, up to 100% of patients were at sarcopenia risk at baseline. Both groups showed significant reductions in appendicular lean mass, but the reduction was larger in the liraglutide group (\u22127.31% vs. \u22122.06%). Fat mass decreased significantly only in the liraglutide group. Handgrip strength was maintained in liraglutide participants, and only the liraglutide group showed significant improvement in sit-to-stand test time; both groups improved on the 6-minute walk test.",
+      "why": "Demonstrates that in a post-bariatric surgery population already at high sarcopenia risk, liraglutide produces greater lean-mass loss than placebo but preserves handgrip strength and improves physical function, highlighting the importance of functional rather than mass-only endpoints."
+    },
+    {
       "date": "2026-11-16",
       "title": "Aging exacerbates muscle loss induced by semaglutide treatment in female mice",
       "venue": "Preprint",
@@ -31,29 +61,29 @@
       "url": "https://doi.org/10.21203/rs.3.rs-11601462/v1",
       "summary": "This preprint meta-analysis of 162 placebo-controlled trials (over 83,000 participants on GLP-1 RAs or tirzepatide) found that serious falls, any serious fracture, and hip/femur fracture were not increased overall, and meta-regression found no association between trial mean age and fall or fracture risk. However, within the large SELECT trial, fracture risk rose with age: at 75 years or older, hip and pelvis fractures occurred in 17 of 703 treated participants versus 4 of 663 on placebo. Lean mass fell by a mean of 2.76 kg more than placebo across 9 DXA trials, and by 4.12 kg in semaglutide or tirzepatide trials specifically. Six-minute walk distance improved by a mean of 15.2 m. Notably, no placebo-controlled trial reported grip strength, gait speed, or the Short Physical Performance Battery. This is a preprint.",
       "why": "This is the largest systematic synthesis to date of falls, fractures, and lean-mass loss with GLP-1 RAs and tirzepatide, and the age-stratified fracture signal in SELECT at 75+ years is a clinically important finding that has not previously been quantified at this scale."
-    },
-    {
-      "date": "2026-11-02",
-      "title": "Obesity Medications in Older Adults: A Geriatrics 5Ms Framework for Safe and Patient-Centered Prescribing.",
-      "venue": "Journal of the American Geriatrics Society",
-      "is_preprint": false,
-      "pub_date": "2026-10-29",
-      "url": "https://doi.org/10.1111/jgs.70769",
-      "summary": "This clinically oriented review applies the Geriatrics 5Ms Framework to guide GLP-1/GIP and related obesity medication prescribing in older adults. It highlights that a substantial proportion of medication-associated weight loss may result in loss of lean mass, raising particular concerns for older adults already at risk of sarcopenia and frailty. The authors identify resistance training, adequate protein intake, and ongoing functional monitoring as essential co-interventions, and call for age-stratified clinical trials that routinely include body composition and physical function outcomes.",
-      "why": "The paper directly addresses lean mass loss risk from GLP-1 therapies in the population most vulnerable to sarcopenia and frames resistance training, protein, and monitoring as non-negotiable components of safe prescribing."
-    },
-    {
-      "date": "2026-11-02",
-      "title": "The use of glucagon-like peptide-1 agonists as a treatment for obesity in older people: risks and benefits.",
-      "venue": "Current opinion in clinical nutrition and metabolic care",
-      "is_preprint": false,
-      "pub_date": "2026-10-27",
-      "url": "https://doi.org/10.1097/MCO.0000000000001262",
-      "summary": "This narrative review summarizes evidence on GLP-1 RA use in adults aged 65 and older. It reports that GLP-1 RAs produce clinically meaningful weight loss in older adults comparable to younger populations, along with cardiovascular benefits. Key concerns flagged include gastrointestinal intolerance, sarcopenia-related muscle loss, ophthalmologic complications, and hypoglycemia risk when combined with insulin or sulfonylureas. Polypharmacy and age-related physiological changes may also increase drug interaction risk.",
-      "why": "The review explicitly identifies sarcopenia-related muscle loss as a primary safety concern when prescribing GLP-1 RAs to older adults, a population where functional consequences of lean mass loss are most severe."
     }
   ],
   "ozempic-muscle-loss": [
+    {
+      "date": "2026-12-07",
+      "title": "Sarcopenic obesity and incretin-based therapies: Interpreting lean-mass loss during pharmacological weight loss.",
+      "venue": "European journal of internal medicine",
+      "is_preprint": false,
+      "pub_date": "2026-12-05",
+      "url": "https://doi.org/10.1016/j.ejim.2026.107314",
+      "summary": "This narrative review examines sarcopenic obesity in the context of incretin-based therapies, noting that these agents predominantly reduce fat mass but that a variable fraction of weight lost is fat-free mass. The authors caution that lean-mass loss should not be automatically equated with clinically meaningful sarcopenia, but warrants particular attention in older or frail individuals. They note that the smallest fraction of weight lost as lean mass occurs when exercise accompanies lifestyle intervention, and that phase 2 trial data suggest myostatin-pathway inhibition can attenuate lean-mass loss, though without demonstrated functional benefit yet.",
+      "why": "Directly addresses the clinical interpretation of lean-mass loss during GLP-1 therapy and highlights resistance exercise and protein intake as the best-supported countermeasures, while calling for SO-specific trials with functional endpoints."
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Semaglutide-Induced Weight Loss Does Not Impair Muscle Function and Improves Endurance Running Capacity in Obese Mice.",
+      "venue": "Journal of cachexia, sarcopenia and muscle",
+      "is_preprint": false,
+      "pub_date": "2026-01-01",
+      "url": "https://doi.org/10.1002/jcsm.70427",
+      "summary": "In this mouse study, obese male mice receiving semaglutide lost more body mass than energy-matched caloric restriction controls (20.9% vs. 14.8%), despite similar energy intake. Both semaglutide and caloric restriction groups showed lower soleus muscle mass than obese controls, but muscle force normalized to mass and cross-sectional area did not differ between groups. Semaglutide mice showed higher relative VO2 peak, greater running distance, and higher maximal running speed than caloric restriction controls, with advantages largely attributable to lower body mass. This is an animal study and findings may not translate directly to humans.",
+      "why": "Suggests that in obese mice, semaglutide does not impair intrinsic muscle contractile function relative to energy-matched caloric restriction, and improves aerobic endurance capacity, though the animal model limits direct human translation."
+    },
     {
       "date": "2026-11-23",
       "title": "Liraglutide Therapy and Weight Control in Adolescents with Severe Obesity: A Real-World Experience.",
@@ -83,19 +113,39 @@
       "url": "https://doi.org/10.1007/s11357-026-02625-w",
       "summary": "This cell study used primary human myotubes isolated from older adults with obesity to test whether semaglutide or GIP peptide directly causes muscle atrophy. Neither drug altered atrophy-related gene expression, the muscle cell secretome, myotube thickness, or differentiation. Semaglutide modestly reduced glycolytic ATP production and lactate secretion, but mitochondrial parameters were unaffected; GIP actually increased myotube thickness after 8 days. The authors conclude that the lean-mass loss seen clinically with these drugs is likely an indirect consequence of caloric restriction and reduced mechanical loading rather than a direct pharmacological effect on muscle.",
       "why": "This is the first primary human myotube study to directly test whether semaglutide or GIP cause muscle atrophy, and its finding that the mechanism appears indirect has important implications for whether behavioral countermeasures like resistance training and adequate protein intake could offset lean-mass loss."
-    },
-    {
-      "date": "2026-11-02",
-      "title": "Skeletal Muscle in Vulnerable Populations Receiving Cardiorenal-Metabolic Therapies: SGLT2 Inhibitors, Incretin-Based Therapies, and the Challenge of Precision Medicine.",
-      "venue": "Advances in therapy",
-      "is_preprint": false,
-      "pub_date": "2026-10-26",
-      "url": "https://doi.org/10.1007/s12325-026-03829-4",
-      "summary": "This narrative review critically evaluates the effects of SGLT2 inhibitors and incretin-based therapies on skeletal muscle, drawing on randomized trials, observational studies, and mechanistic investigations. It concludes that both drug classes preferentially reduce adipose tissue, with accompanying lean tissue reductions generally proportional to the magnitude of weight loss. Importantly, the review states that current evidence does not consistently demonstrate clinically meaningful impairment in muscle strength or physical performance, though it cautions that vulnerable populations \u2014 older adults, those with frailty, sarcopenia, or chronic kidney disease \u2014 remain underrepresented in trials. Practical strategies highlighted include resistance exercise, adequate protein intake, and individualized monitoring.",
-      "why": "The review provides a comprehensive synthesis of the current evidence base on lean tissue changes with GLP-1 and SGLT2 therapies, directly addressing whether observed lean mass reductions translate to functional impairment and identifying who is most at risk."
     }
   ],
   "glp1-muscle-loss-statistics": [
+    {
+      "date": "2026-12-14",
+      "title": "Comparison of body composition changes between phentermine/topiramate extended-release and liraglutide 3.0 mg therapy during 6-month treatment.",
+      "venue": "Obesity research & clinical practice",
+      "is_preprint": false,
+      "pub_date": "2026-12-07",
+      "url": "https://doi.org/10.1016/j.orcp.2026.11.005",
+      "summary": "This retrospective matched cohort study compared 6-month body-composition changes in adults with obesity treated with phentermine/topiramate ER (n=220) versus liraglutide 3.0 mg (n=110) in South Korea, using bioelectrical impedance analysis. Liraglutide produced slightly less total weight loss (6.5% vs 7.9%) but a smaller proportion of that loss came from soft lean mass and skeletal muscle mass (17.9% and 11.4%, respectively) compared with phentermine/topiramate (30.1% and 19.0%). The authors explicitly caution that these observational findings do not establish intrinsic muscle preservation or functional benefit.",
+      "why": "The head-to-head comparison of lean-mass loss proportions between two weight-loss agents provides directly relevant, if observational, body-composition data for people considering or using GLP-1 therapy."
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Weight and Body-Composition Outcomes in a Nurse-Led Weight-Management Service: A Real-World Retrospective Evaluation.",
+      "venue": "Diabetes, obesity & metabolism",
+      "is_preprint": false,
+      "pub_date": "2026-12-06",
+      "url": "https://doi.org/10.1111/dom.71645",
+      "summary": "A retrospective service evaluation of 136 adults (96% tirzepatide) at a nurse-led UK clinic found mean total body weight loss of 12.9% at 6 months, with 93% losing at least 5%. Among 123 patients with paired body-composition data, fat accounted for 74% of weight lost, while skeletal muscle mass fell 1.9 kg (6% of baseline) against a 13.3% fall in total body weight. Most patients were receiving the lowest tirzepatide dose (\u22645 mg) at last review.",
+      "why": "Provides real-world body-composition data showing that skeletal muscle loss is less than proportional to total weight loss on predominantly tirzepatide therapy, but is still measurable at roughly 1.9 kg."
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Body composition in adults with obesity treated with flexible-dose semaglutide up to 2.4 mg: a multicenter real-world study.",
+      "venue": "Endocrine practice : official journal of the American College of Endocrinology and the American Association of Clinical Endocrinologists",
+      "is_preprint": false,
+      "pub_date": "2026-12-03",
+      "url": "https://doi.org/10.1016/j.eprac.2026.10.017",
+      "summary": "A real-world multicenter study of 60 adults with obesity treated with flexible-dose semaglutide up to 2.4 mg found clinically meaningful reductions in body weight and BMI. In a paired analysis of 30 participants at 6 months, fat mass percentage fell from 48.0% to 43.0% and lean mass percentage rose from 52.9% to 56.6% (both statistically significant). Treatment discontinuation occurred in 8.3% of patients overall, with no discontinuations among those reaching the maximum 2.4 mg dose.",
+      "why": "Provides real-world body-composition data showing a favorable shift in fat-to-lean ratio with flexible-dose semaglutide, supporting evaluation of obesity pharmacotherapy by body-composition profile rather than weight loss alone."
+    },
     {
       "date": "2026-11-16",
       "title": "Weight, Fat Mass, and Lean Mass Changes After Bariatric Surgery and GLP-1-Based Therapy: A Systematic Review and Meta-Analysis.",
@@ -118,6 +168,16 @@
     }
   ],
   "ozempic-vs-mounjaro-vs-zepbound-muscle": [
+    {
+      "date": "2026-12-07",
+      "title": "Body composition and achieved doses of antiobesity pharmacoterapy after 24 weeks of treatment: a multicenter retrospective study in internal medicine clinics.",
+      "venue": "Current medical research and opinion",
+      "is_preprint": false,
+      "pub_date": "2026-12-02",
+      "url": "https://doi.org/10.1080/03007995.2026.2770101",
+      "summary": "A multicenter retrospective study of 289 adults with obesity treated with semaglutide or tirzepatide for 24 weeks found reductions in body weight, BMI, fat mass, and visceral adiposity, with a slight and non-significant decrease in muscle mass regardless of dose achieved. Most patients did not reach maximal doses; those on submaximal doses had worse baseline profiles including lower skeletal muscle mass. Tirzepatide produced relevant body-composition improvements even at submaximal doses, while semaglutide showed greater adiposity reductions at maximal doses.",
+      "why": "Demonstrates that in a real-world, clinically complex population, 24 weeks of GLP-1/GIP therapy produces meaningful fat loss with only a slight, non-significant muscle mass decrease, and that benefits can occur even below maximal doses."
+    },
     {
       "date": "2026-11-30",
       "title": "Deep Learning CT Body Composition Reveals Preferential Visceral Adipose Loss After Metabolic and Bariatric Surgery Versus Incretin-Based Therapy.",
@@ -153,6 +213,16 @@
   ],
   "glp1-muscle-loss-women-over-50": [
     {
+      "date": "2026-12-14",
+      "title": "Menopausal Hormone Therapy During Incretin-Based Pharmacotherapy in Women With Obesity or Type 2 Diabetes: Metabolic Evidence, Safety, and Clinical Management.",
+      "venue": "International journal of endocrinology",
+      "is_preprint": false,
+      "pub_date": "2026-12-09",
+      "url": "https://doi.org/10.1155/ije/5321054",
+      "summary": "This focused narrative review examined concurrent menopausal hormone therapy (MHT) and incretin-based pharmacotherapy in women with obesity or type 2 diabetes. Two retrospective cohorts associated MHT use with greater weight loss during semaglutide or tirzepatide treatment, but the authors note substantial methodological limitations precluding causal conclusions. Effects on physical function, skeletal health, and long-term combination safety remain uncertain, and the review explicitly identifies bone density, bone turnover, strength, and physical performance as outcomes that should complement metabolic endpoints in future research.",
+      "why": "The explicit identification of strength and physical performance as under-studied outcomes in women combining MHT with incretin therapy points to a meaningful evidence gap for this subpopulation."
+    },
+    {
       "date": "2026-11-16",
       "title": "Nutrition Care Strategies at the Intersection of Menopause and Obesity Pharmacotherapy.",
       "venue": "The Journal of nutrition",
@@ -175,6 +245,16 @@
   ],
   "signs-of-muscle-loss-glp1": [
     {
+      "date": "2026-12-14",
+      "title": "Beyond Lean Mass: The Underappreciated Role of Skeletal Muscle in Physiological Resilience and Healthspan.",
+      "venue": "The Journal of nutrition",
+      "is_preprint": false,
+      "pub_date": "2026-12-07",
+      "url": "https://doi.org/10.1016/j.tjnut.2026.101978",
+      "summary": "This Perspective article in The Journal of Nutrition distinguishes four properties of skeletal muscle\u2014quantity, contractile function, metabolic phenotype, and adaptive capacity\u2014and argues they can become decoupled under conditions including incretin-induced weight loss. It contends that DXA-derived lean mass may not fully capture functionally or metabolically relevant changes in muscle, and that protein intake, energy balance, and mechanical loading each influence these properties differently. The authors call for direct measurement of specific muscle properties, prespecified clinical outcomes, and challenge-recovery study designs to establish causal links between muscle and healthspan.",
+      "why": "The explicit framing of incretin-induced weight loss as a condition that can decouple muscle quantity from function and metabolic phenotype reframes what 'preserving muscle' actually means for GLP-1 users."
+    },
+    {
       "date": "2026-11-09",
       "title": "Weaker or Just Lighter? Monitoring Strength and Function, Not Just Lean Mass, During GLP-1 Weight Loss.",
       "venue": "Diabetes, obesity & metabolism",
@@ -186,6 +266,26 @@
     }
   ],
   "best-exercises-preserve-muscle-glp1": [
+    {
+      "date": "2026-12-21",
+      "title": "Incretin Signaling and Exercise Physiology: Bridging Past Discoveries and Future Directions.",
+      "venue": "Physiological genomics",
+      "is_preprint": false,
+      "pub_date": "2026-12-18",
+      "url": "https://doi.org/10.1152/physiolgenomics.90085.2026",
+      "summary": "This commentary highlights a rat study (Fisher 344 rats, MoTrPAC dataset) examining how incretin receptor signaling changes across 17 tissues after 1\u20138 weeks of endurance exercise. The findings show dynamic, tissue- and sex-specific remodeling of incretin-related pathways with training. The authors call for mechanistic and translational studies in humans to understand how exercise may shape responses to incretin-based drugs. Note: this is an animal study and the findings have not been confirmed in humans.",
+      "why": "It raises the possibility that exercise timing and type could meaningfully interact with GLP-1 receptor agonist pharmacology, a question directly relevant to people combining these medications with physical activity."
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Combining Exercise and Obesity Pharmacotherapy: Implications for Body Composition and Functional Outcomes.",
+      "venue": "Current obesity reports",
+      "is_preprint": false,
+      "pub_date": "2026-12-05",
+      "url": "https://doi.org/10.1007/s13679-026-00779-4",
+      "summary": "This narrative review critically examines how obesity management medications (OMMs), particularly entero-pancreatic hormone-based agents, affect body composition and functional outcomes. It notes that lean-mass reductions during OMM treatment do not necessarily reflect changes in skeletal muscle size, strength, or physical function, and that the long-term consequences of treatment discontinuation and weight regain for body composition remain unclear. Evidence from non-pharmacological weight-loss studies supports structured exercise\u2014especially resistance training\u2014for attenuating lean-mass loss, and limited direct RCT evidence suggests exercise provides complementary benefits during OMM treatment, though optimal exercise prescription has not been established.",
+      "why": "Directly addresses the clinical interpretation of lean-mass changes during GLP-1-based therapy and synthesizes the available evidence for exercise as a countermeasure, while flagging the gap in direct RCT evidence."
+    },
     {
       "date": "2026-11-23",
       "title": "Effects of Anti-Diabetic Drugs on Satellite Cell Function: A Mini Review.",
@@ -208,6 +308,26 @@
     }
   ],
   "protein-on-glp1": [
+    {
+      "date": "2026-12-14",
+      "title": "The continuing debate about protein requirements for skeletal muscle health in older adults.",
+      "venue": "Current opinion in clinical nutrition and metabolic care",
+      "is_preprint": false,
+      "pub_date": "2026-12-10",
+      "url": "https://doi.org/10.1097/MCO.0000000000001287",
+      "summary": "This review in Current Opinion in Clinical Nutrition and Metabolic Care examines evidence on protein quantity, source, and timing for skeletal muscle health in older adults. It concludes that older adults\u2014especially those with sarcopenia\u2014likely need more protein than the current RDA of 0.8 g/kg/day, with a suggested range of approximately 1.2\u20131.6 g/kg/day, prioritizing high-quality sources. Total daily intake is identified as the primary determinant of protein balance. The authors explicitly flag users of incretin-based therapies as a population where protein requirements are least well-studied but likely most important.",
+      "why": "The explicit identification of incretin-therapy users as an under-studied."
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Dietary protein intake relative to adult and older-adult reference intakes in type 2 diabetes, by use of glucagon-like peptide-1 receptor agonists: A nationally representative cross-sectional study.",
+      "venue": "Obesity pillars",
+      "is_preprint": false,
+      "pub_date": "2026-11-12",
+      "url": "https://doi.org/10.1016/j.obpill.2026.100354",
+      "summary": "A nationally representative cross-sectional study using NHANES data found that among adults aged \u226565 years with pharmacologically treated type 2 diabetes, mean reported protein intake (0.87 g/kg/day) was below the older-adult reference range of 1.0\u20131.2 g/kg/day. Among GLP-1 RA users, mean reported protein intake was 0.74 g/kg/day compared with 0.89 g/kg/day in non-users, though the adjusted energy difference was imprecise and the authors caution that findings do not establish treatment effects or nutritional inadequacy. The sample of GLP-1 RA users was small (n=38).",
+      "why": "Raises the concern that GLP-1 RA users\u2014particularly older adults\u2014may be reporting protein intakes below age-appropriate reference values, which is directly relevant to lean-mass preservation during weight loss."
+    },
     {
       "date": "2026-11-23",
       "title": "Nutrition in the Era of Incretin-Based Therapies: Clinical Strategies for Optimizing Care.",
@@ -297,6 +417,18 @@
       "url": "https://doi.org/10.1111/dom.71574",
       "summary": "This systematic review and multilevel meta-analysis of 23 studies examined the effects of adding exercise to GLP-1-based pharmacotherapy, and vice versa, in people with type 2 diabetes. Adding exercise to drug therapy reduced HbA1c, fasting glucose, total cholesterol, and triglycerides; adding drug therapy to exercise-incorporating care reduced HbA1c, fasting glucose, body weight, and waist circumference. The authors note that body composition and tolerability require monitoring, and that optimal dosing and synergy between exercise and drug therapy remain unproven. Exercise adherence was seldom quantified across included studies.",
       "why": "This meta-analysis directly addresses the combination of exercise and GLP-1-based therapy, with body composition and cardiometabolic outcomes relevant to people trying to preserve lean mass during pharmacological weight loss."
+    }
+  ],
+  "ozempic-weight-loss-plateau-muscle": [
+    {
+      "date": "2026-12-14",
+      "title": "Effect of GLP-1-based therapies on resting metabolic rate and its relationship with body composition changes: a systematic review and meta-analysis.",
+      "venue": "International journal of obesity (2005)",
+      "is_preprint": false,
+      "pub_date": "2026-12-13",
+      "url": "https://doi.org/10.1038/s41366-026-02306-w",
+      "summary": "This systematic review and meta-analysis (15 studies, 9 in the meta-analysis) found that GLP-1-based therapies are associated with a modest but statistically significant reduction in resting metabolic rate of roughly 80\u201383 kcal/day compared with control. Changes in body weight, fat mass, and fat-free mass each explained 43\u201364% of the RMR decline in meta-regression, though no single factor remained significant after removing the most influential trial. The authors conclude the RMR drop largely tracks concurrent body-composition loss rather than a drug-specific effect, and note that whether preserving lean mass attenuates this decline requires dedicated trials. Certainty of evidence was rated very low.",
+      "why": "A reduction in resting metabolic rate tied to fat-free mass loss during GLP-1 therapy is a concrete mechanism by which muscle loss could impair long-term weight maintenance."
     }
   ]
 }

@@ -14,7 +14,7 @@
   var LEAN_NOPLAN = M.noPlan("other");    // lean fraction of loss without countermeasures (40%)
   var PLAN = M.plan("other");             // best case with countermeasures: [~2%, 15%]
   var LEAN_PLAN_LOW = PLAN[0], LEAN_PLAN_HIGH = PLAN[1];
-  var P_LOW = 1.2, P_HIGH = 1.6, STUDY_LOW = 1.6, STUDY_HIGH = 2.2;   // g/kg
+  var PR = M.PROTEIN;   // g/kg range and its rounding live in /glp1-model.js (shared with the homepage tool)
   var errBox = $("calcError"), liveBox = $("liveSummary"), liveTimer = null;
   var FIELDS = ["age", "height", "weight", "goal"];
 
@@ -71,8 +71,8 @@
     var tdee = bmr * pal;
     var deficit = pace * KCAL_PER_KG / 7;
     var target = tdee - deficit;
-    var pLow = Math.round(kg * P_LOW), pHigh = Math.round(kg * P_HIGH);
-    var sLow = Math.round(kg * STUDY_LOW), sHigh = Math.round(kg * STUDY_HIGH);
+    var P = M.protein(kg, meals);
+    var pLow = P.low, pHigh = P.high, sLow = P.studyLow, sHigh = P.studyHigh;
 
     $("bmr").textContent = fmt(bmr) + " kcal";
     $("tdee").textContent = fmt(tdee) + " kcal";
@@ -80,10 +80,10 @@
     $("deficit").textContent = "−" + fmt(deficit) + " kcal";
     $("protein").textContent = pLow + "–" + pHigh + " g";
     // The same target per pound of body weight, the unit most US searchers use.
-    if ($("proteinLb")) { $("proteinLb").textContent = "(" + (P_LOW * LB).toFixed(2) + "–" + (P_HIGH * LB).toFixed(2) + " g/lb)"; }
+    if ($("proteinLb")) { $("proteinLb").textContent = "(" + (PR.LOW * LB).toFixed(2) + "–" + (PR.HIGH * LB).toFixed(2) + " g/lb)"; }
     medNote();
-    $("studyRange").textContent = sLow + " to " + sHigh + " g a day (" + STUDY_LOW + " to " + STUDY_HIGH + " g/kg)";
-    $("permeal").textContent = Math.round(pLow / meals) + "–" + Math.round(pHigh / meals) + " g";
+    $("studyRange").textContent = sLow + " to " + sHigh + " g a day (" + PR.STUDY_LOW + " to " + PR.STUDY_HIGH + " g/kg)";
+    $("permeal").textContent = P.mealLow + "–" + P.mealHigh + " g";
     var permealLabel = $("permealLabel");
     if (permealLabel) { permealLabel.textContent = "Protein / meal (×" + meals + ")"; }
     drawPlan(meals, pLow, pHigh);
