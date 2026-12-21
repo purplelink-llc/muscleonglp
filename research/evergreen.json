@@ -13,6 +13,16 @@
   ],
   "glp1-off-ramp-older-adults": [
     {
+      "date": "2026-12-21",
+      "title": "Clinical utility of the SARC-F questionnaire for assessing sarcopenic obesity in community-dwelling older adults with diabetes and obesity.",
+      "venue": "Journal article",
+      "is_preprint": false,
+      "pub_date": "2026-12-17",
+      "url": "https://doi.org/10.1371/journal.pone.0357493",
+      "summary": "This observational study evaluated the SARC-F questionnaire for screening sarcopenic obesity (SO) in 100 community-dwelling older adults (mean age 70.4 years) with type 2 diabetes and obesity, of whom 72% met criteria for SO. SARC-F showed acceptable internal reliability and was associated with functional measures such as the 30-second Sit-to-Stand Test and Timed Up and Go, but demonstrated poor discriminative validity for identifying SO (AUC 0.59\u20130.62) and should not be used as a standalone screening tool in this population. Body composition was assessed by bioelectrical impedance analysis and muscle strength by handgrip and knee extensor testing.",
+      "why": "The finding that nearly three-quarters of older adults with diabetes and obesity met criteria for sarcopenic obesity\u2014and that a widely used screening tool missed many of them\u2014underscores how common and underdetected muscle loss is in the population most likely to use GLP-1 medications."
+    },
+    {
       "date": "2026-12-14",
       "title": "GLP-1 and dual GLP-1/GIP receptor agonists in older adults: a systematic review of metabolic, cardiovascular, and bone outcomes.",
       "venue": "Archives of gerontology and geriatrics",
@@ -51,16 +61,6 @@
       "url": "https://doi.org/10.21203/rs.3.rs-11601462/v1",
       "summary": "This preprint meta-analysis of 162 placebo-controlled trials (over 83,000 participants on GLP-1 RAs or tirzepatide) found that serious falls, any serious fracture, and hip/femur fracture were not increased overall, and meta-regression found no association between trial mean age and fall or fracture risk. However, within the large SELECT trial, fracture risk rose with age: at 75 years or older, hip and pelvis fractures occurred in 17 of 703 treated participants versus 4 of 663 on placebo. Lean mass fell by a mean of 2.76 kg more than placebo across 9 DXA trials, and by 4.12 kg in semaglutide or tirzepatide trials specifically. Six-minute walk distance improved by a mean of 15.2 m. Notably, no placebo-controlled trial reported grip strength, gait speed, or the Short Physical Performance Battery. This is a preprint.",
       "why": "This is the largest systematic synthesis to date of falls, fractures, and lean-mass loss with GLP-1 RAs and tirzepatide, and the age-stratified fracture signal in SELECT at 75+ years is a clinically important finding that has not previously been quantified at this scale."
-    },
-    {
-      "date": "2026-11-02",
-      "title": "Obesity Medications in Older Adults: A Geriatrics 5Ms Framework for Safe and Patient-Centered Prescribing.",
-      "venue": "Journal of the American Geriatrics Society",
-      "is_preprint": false,
-      "pub_date": "2026-10-29",
-      "url": "https://doi.org/10.1111/jgs.70769",
-      "summary": "This clinically oriented review applies the Geriatrics 5Ms Framework to guide GLP-1/GIP and related obesity medication prescribing in older adults. It highlights that a substantial proportion of medication-associated weight loss may result in loss of lean mass, raising particular concerns for older adults already at risk of sarcopenia and frailty. The authors identify resistance training, adequate protein intake, and ongoing functional monitoring as essential co-interventions, and call for age-stratified clinical trials that routinely include body composition and physical function outcomes.",
-      "why": "The paper directly addresses lean mass loss risk from GLP-1 therapies in the population most vulnerable to sarcopenia and frames resistance training, protein, and monitoring as non-negotiable components of safe prescribing."
     }
   ],
   "ozempic-muscle-loss": [
@@ -266,6 +266,16 @@
     }
   ],
   "best-exercises-preserve-muscle-glp1": [
+    {
+      "date": "2026-12-21",
+      "title": "Incretin Signaling and Exercise Physiology: Bridging Past Discoveries and Future Directions.",
+      "venue": "Physiological genomics",
+      "is_preprint": false,
+      "pub_date": "2026-12-18",
+      "url": "https://doi.org/10.1152/physiolgenomics.90085.2026",
+      "summary": "This commentary highlights a rat study (Fisher 344 rats, MoTrPAC dataset) examining how incretin receptor signaling changes across 17 tissues after 1\u20138 weeks of endurance exercise. The findings show dynamic, tissue- and sex-specific remodeling of incretin-related pathways with training. The authors call for mechanistic and translational studies in humans to understand how exercise may shape responses to incretin-based drugs. Note: this is an animal study and the findings have not been confirmed in humans.",
+      "why": "It raises the possibility that exercise timing and type could meaningfully interact with GLP-1 receptor agonist pharmacology, a question directly relevant to people combining these medications with physical activity."
+    },
     {
       "date": "2026-12-07",
       "title": "Combining Exercise and Obesity Pharmacotherapy: Implications for Body Composition and Functional Outcomes.",
