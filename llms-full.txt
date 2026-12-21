@@ -2884,9 +2884,9 @@ For the drugs that have been tested, the amount absorbed usually holds, but the 
 
 - The measurements behind the advice are hormone blood levels, not pregnancies. The label is being cautious, not reporting failures. [1]
 
-- Most nausea, vomiting and diarrhea happen while the dose is going up, the label reports. If you vomit soon after a dose, ask your pharmacist what to do. [1]
+- Most nausea, vomiting and diarrhea happen while the dose is going up, the label reports. [1] Combined oral contraceptive labels say that with severe vomiting or diarrhea "absorption may not be complete", and ask patients who vomit within three to four hours of a tablet to treat it as a missed pill. [2]
 
-- The Ozempic label carries no equivalent advice. [2] Switching between these drugs is a question for your prescriber.
+- The Ozempic label carries no equivalent advice. [3] Switching between these drugs is a question for your prescriber.
 
 GLP-1 medications slow the rate at which the stomach passes its contents to the small intestine, where most absorption happens. [1] Slower emptying adds to the feeling of fullness, although most of the appetite effect comes from these drugs acting in the brain.
 
@@ -2902,35 +2902,35 @@ The Zepbound label reports that in the presence of a single 5 mg dose of tirzepa
 
 The label's response is to advise patients using oral hormonal contraceptives "to switch to a non-oral contraceptive method, or add a barrier method of contraception, for 4 weeks after initiation with ZEPBOUND and for 4 weeks after each dose escalation." Of contraceptives not taken by mouth, the label says only that they "should not be affected." [1]
 
-Two things to hold onto. The first is that "switch" there is a decision to make with a prescriber, and it does not mean stopping the pill on your own in the meantime. The second is that these are measurements of hormone levels in blood. No study in the label measured ovulation or pregnancy, so the advice is a precaution rather than a report of contraceptive failure. The UK document for the same drug says the single-dose reduction "is not considered clinically relevant" for women with a normal BMI, then gives the same four-week advice anyway, on the grounds that reduced efficacy "cannot be excluded." [3]
+Two things to hold onto. The first is that "switch" there is a decision to make with a prescriber, and it does not mean stopping the pill on your own in the meantime. The second is that these are measurements of hormone levels in blood. No study in the label measured ovulation or pregnancy, so the advice is a precaution rather than a report of contraceptive failure. The UK document for the same drug says the single-dose reduction "is not considered clinically relevant" for women with a normal BMI, then gives the same four-week advice anyway, on the grounds that reduced efficacy "cannot be excluded." [4]
 
-Worth adding: the label reports that "the majority of nausea, vomiting, and/or diarrhea events occurred during dose escalation and decreased over time." [1] That is the same window as the contraceptive advice.
+The tirzepatide label reports that "the majority of nausea, vomiting, and/or diarrhea events occurred during dose escalation and decreased over time." [1] That is the same window as the contraceptive advice. It matters because combined oral contraceptive labels already treat vomiting as an absorption problem in its own right: with severe vomiting or diarrhea "absorption may not be complete", and a tablet followed by vomiting within three to four hours is handled as a missed pill. [2]
 
 If this applies to you, raise it at your next appointment, and use a barrier method in the meantime.
 
 ## For most other medicines, the amount absorbed holds
 
-A 2024 systematic review in Drug Safety searched PubMed and Embase through November 2023 and included 22 reports and six prescribing sheets. It found peak concentrations unchanged or reduced and peaks delayed for drugs such as warfarin, contraceptive pills and acetaminophen, but that GLP-1 treatment "did not exert clinically significant changes in the AUC or differences in clinically relevant endpoints." Its conclusion: "Dose adjustments are probably not required for simultaneous use of GLP1RAs with oral medications." [4]
+A 2024 systematic review in Drug Safety searched PubMed and Embase through November 2023 and included 22 reports and six prescribing sheets. It found peak concentrations unchanged or reduced and peaks delayed for drugs such as warfarin, contraceptive pills and acetaminophen, but that GLP-1 treatment "did not exert clinically significant changes in the AUC or differences in clinically relevant endpoints." Its conclusion: "Dose adjustments are probably not required for simultaneous use of GLP1RAs with oral medications." [5]
 
 AUC there means the amount of drug the blood is exposed to over time. For most of the medicines tested, that held steady while the peak moved later and flattened.
 
-The review's own caveats matter as much as its conclusion. Among the situations it flags are drugs that need a rapid effect, and drugs with a narrow therapeutic index, where the gap between an effective dose and a harmful one is small. It also cautions against generalising its findings to people with kidney problems. [4] And the drugs tested were a limited set of probes: extended-release and enteric-coated products were not a focus.
+The review's own caveats matter as much as its conclusion. Among the situations it flags are drugs that need a rapid effect, and drugs with a narrow therapeutic index, where the gap between an effective dose and a harmful one is small. It also cautions against generalising its findings to people with kidney problems. [5] And the drugs tested were a limited set of probes: extended-release and enteric-coated products were not a focus.
 
-The labels put the same caution in their own words. Zepbound asks prescribers to monitor patients on "oral medications dependent on threshold concentrations for efficacy and those with a narrow therapeutic index (e.g., warfarin)." [1] The UK document for the same drug adds a sentence the US one does not: "The risk of delayed effect should also be considered for oral medicinal products for which a rapid onset of effect is of importance." [3] The Ozempic label reports that semaglutide "did not affect the absorption of orally administered medications to any clinically relevant degree," alongside a general caution when oral medicines are taken with it. [2]
+The labels put the same caution in their own words. Zepbound asks prescribers to monitor patients on "oral medications dependent on threshold concentrations for efficacy and those with a narrow therapeutic index (e.g., warfarin)." [1] The UK document for the same drug adds a sentence the US one does not: "The risk of delayed effect should also be considered for oral medicinal products for which a rapid onset of effect is of importance." [4] The Ozempic label reports that semaglutide "did not affect the absorption of orally administered medications to any clinically relevant degree," alongside a general caution when oral medicines are taken with it. [3]
 
 ## How big is the effect? It depends what you measure
 
-A 2024 meta-analysis in the American Journal of Gastroenterology pooled 15 studies and got two different answers from two methods. [5]
+A 2024 meta-analysis in the American Journal of Gastroenterology pooled 15 studies and got two different answers from two methods. [6]
 
-Five studies, 247 people, used scintigraphy: imaging of a radiolabeled meal leaving the stomach. Weighted together, those studies gave a pooled difference in half-emptying time of 36 minutes (95% CI 17 to 55). [5]
+Five studies, 247 people, used scintigraphy: imaging of a radiolabeled meal leaving the stomach. Weighted together, those studies gave a pooled difference in half-emptying time of 36 minutes (95% CI 17 to 55). [6]
 
-Ten studies, 411 people, used the acetaminophen absorption test, which infers emptying from how quickly swallowed acetaminophen appears in the blood. Pooled, those studies found no significant delay, on time to peak or on exposure at four and five hours. [5]
+Ten studies, 411 people, used the acetaminophen absorption test, which infers emptying from how quickly swallowed acetaminophen appears in the blood. Pooled, those studies found no significant delay, on time to peak or on exposure at four and five hours. [6]
 
-These are not two readings of one quantity. Imaging times a meal leaving the stomach; the acetaminophen test times a drug arriving in the blood. [5]
+These are not two readings of one quantity. Imaging times a meal leaving the stomach; the acetaminophen test times a drug arriving in the blood. [6]
 
-Acetaminophen is a stand-in rather than a direct measure. It is absorbed in the small intestine, so its timing reflects stomach emptying only when emptying is the slowest step. A review of gut motility judged that in studies of several long-acting GLP-1 drugs the acetaminophen-based methodology "in many cases was suboptimal," and that conclusions drawn from it should be viewed circumspectly. [6] That review names this meta-analysis directly: its reading of the liquid-emptying data "is based upon the use of the acetaminophen absorption technique and is, most likely, erroneous." [6] That is one set of authors disagreeing with another in print rather than a settled verdict. On their view the null result is the weaker of the two numbers, not an equal answer to the imaging one.
+Acetaminophen is a stand-in rather than a direct measure. It is absorbed in the small intestine, so its timing reflects stomach emptying only when emptying is the slowest step. A review of gut motility judged that in studies of several long-acting GLP-1 drugs the acetaminophen-based methodology "in many cases was suboptimal," and that conclusions drawn from it should be viewed circumspectly. [7] That review names this meta-analysis directly: its reading of the liquid-emptying data "is based upon the use of the acetaminophen absorption technique and is, most likely, erroneous." [7] That is one set of authors disagreeing with another in print rather than a settled verdict. On their view the null result is the weaker of the two numbers, not an equal answer to the imaging one.
 
-Heterogeneity between the imaging studies was high (I² 79.4%), meaning those studies gave quite different answers, most likely because they tested different drugs, doses, durations and populations. [5] It is a reason not to treat the pooled figure as a prediction for any one person. It does not, on its own, measure how much individuals differ.
+Heterogeneity between the imaging studies was high (I² 79.4%), meaning those studies gave quite different answers, most likely because they tested different drugs, doses, durations and populations. [6] It is a reason not to treat the pooled figure as a prediction for any one person. It does not, on its own, measure how much individuals differ.
 
 ## Does the effect fade?
 
@@ -2940,23 +2940,23 @@ The Zepbound label says the delay "is largest after the first dose and diminishe
 
 Set against that:
 
-- In a phase 1b trial of retatrutide in adults with type 2 diabetes, acetaminophen's peak was delayed by about an hour at doses of 3 mg and above and "remained delayed at Days 30 and 79," even though the size of the emptying effect itself appeared to be shrinking over the same period. [7]
+- In a phase 1b trial of retatrutide in adults with type 2 diabetes, acetaminophen's peak was delayed by about an hour at doses of 3 mg and above and "remained delayed at Days 30 and 79," even though the size of the emptying effect itself appeared to be shrinking over the same period. [8]
 
-- The 2024 meta-analysis found that treatment duration did not significantly affect gastric emptying across its studies, which is a weak negative rather than evidence of no change. [5]
+- The 2024 meta-analysis found that treatment duration did not significantly affect gastric emptying across its studies, which is a weak negative rather than evidence of no change. [6]
 
-- A 2024 motility review reports an imaging study in which a marked delay persisted after 16 weeks of liraglutide, smaller than the delay at five weeks. Its own conclusion is hedged: slowing "may diminish with sustained administration," and prospective studies "are required to clarify this important issue." [6]
+- A 2024 motility review reports an imaging study in which a marked delay persisted after 16 weeks of liraglutide, smaller than the delay at five weeks. Its own conclusion is hedged: slowing "may diminish with sustained administration," and prospective studies "are required to clarify this important issue." [7]
 
 These are different drugs with different pharmacology. Tirzepatide acts at two receptors and retatrutide at three, so pooling them under one heading hides real differences. The pattern across them is that the effect often weakens without reliably disappearing.
 
-On the retatrutide study, per our editorial policy: it is small, it was funded and authored by the manufacturer, and of 72 people enrolled 43 completed it, with COVID-19 the most common reason for leaving. [7] Retatrutide is not an approved medicine. [8]
+On the retatrutide study, per our editorial policy: it is small, it was funded and authored by the manufacturer, and of 72 people enrolled 43 completed it, with COVID-19 the most common reason for leaving. [8] Retatrutide is not an approved medicine. [9]
 
 ## Sleep aids and edibles: what has not been studied
 
 We searched PubMed, Europe PMC and ClinicalTrials.gov in December 2026 for a human study of a GLP-1 medication taken with oral THC or with melatonin, and found none. That is a search result rather than proof that none exists, and it did not cover Embase, conference abstracts or unpublished work. Studies do exist on whether GLP-1 drugs might help with cannabis use disorder, which is a different question.
 
-What can be said with a source is narrower. Oral THC absorption varies a great deal with food. The dronabinol label reports "a 4-hour delay in mean Tmax and 2.9-fold increase in total exposure" after a high-fat meal; the oral solution's label reports about a five-hour delay in median peak time and instructs patients to take the first dose on an empty stomach. [9] [10] That food effect is largely about fat helping a poorly soluble drug be absorbed, not about emptying rate, so it is not a model for what a GLP-1 would do. Baseline oral THC onset is slow and variable to begin with, around 30 to 90 minutes, peaking at two to three hours. [11] These are prescription capsules and solutions; how cannabis edibles behave is less well characterised.
+What can be said with a source is narrower. Oral THC absorption varies a great deal with food. The dronabinol label reports "a 4-hour delay in mean Tmax and 2.9-fold increase in total exposure" after a high-fat meal; the oral solution's label reports about a five-hour delay in median peak time and instructs patients to take the first dose on an empty stomach. [10] [11] That food effect is largely about fat helping a poorly soluble drug be absorbed, not about emptying rate, so it is not a model for what a GLP-1 would do. Baseline oral THC onset is slow and variable to begin with, around 30 to 90 minutes, peaking at two to three hours. [12] These are prescription capsules and solutions; how cannabis edibles behave is less well characterised.
 
-Clinicians have already raised the practical concern. A commentary from the Association of Cannabinoid Specialists in July 2026 noted that GLP-1 drugs and cannabinoids both slow the gut, that co-use might prolong the time to onset of oral cannabis, and that this carries a risk of unintentional redosing. It cites no study of the interaction, and we found none either. [12]
+Clinicians have already raised the practical concern. A commentary from the Association of Cannabinoid Specialists in July 2026 noted that GLP-1 drugs and cannabinoids both slow the gut, that co-use might prolong the time to onset of oral cannabis, and that this carries a risk of unintentional redosing. It cites no study of the interaction, and we found none either. [13]
 
 Melatonin appears here only because people ask about it. We found no study of it with a GLP-1 either, and no measurement to report.
 
@@ -2978,7 +2978,7 @@ If a prescribed medicine seems slow, ask before repeating it. Whether and when a
 
 Flag the medicines that need watching. If you take warfarin, tell your anticoagulation clinic when you start and at each dose increase so your INR is checked. [1] The label asks the same for other medicines with a narrow therapeutic index and for those that depend on a threshold concentration to work. [1] It is worth raising insulin or sulfonylureas too, where hypoglycemia is the better-known risk.
 
-Tell the team before a procedure. The meta-analysis cited here was written for periprocedural management: say you take a GLP-1 before an endoscopy, surgery or anything requiring sedation. [5]
+Tell the team before a procedure. The meta-analysis cited here was written for periprocedural management: say you take a GLP-1 before an endoscopy, surgery or anything requiring sedation. [6]
 
 Expect the first weeks and each dose increase to be the least settled. That is when the label reports the largest delay and when gut side effects are most common. [1]
 
@@ -2986,23 +2986,25 @@ Expect the first weeks and each dose increase to be the least settled. That is w
 
 **Q:** Does a GLP-1 stop my birth control pill from working?
 
-Keep taking your pill. For tirzepatide the label asks for a backup. After a single 5 mg dose of tirzepatide, blood levels of the oral contraceptive's components peaked 2.5 to 4.5 hours later, peak levels fell 55 to 66 percent and total exposure fell 20 to 23 percent. [1] The label advises patients using oral hormonal contraceptives to switch to a non-oral method, or add a barrier method, for four weeks after starting and for four weeks after each dose increase. [1] Those measurements are of hormone levels. No study measured pregnancies, so this is a precaution rather than a demonstrated failure. The Ozempic label carries no equivalent advice. [2] Most nausea, vomiting and diarrhea happen while the dose is going up, the label reports. [1]
+Keep taking your pill. For tirzepatide the label asks for a backup. After a single 5 mg dose of tirzepatide, blood levels of the oral contraceptive's components peaked 2.5 to 4.5 hours later, peak levels fell 55 to 66 percent and total exposure fell 20 to 23 percent. [1] The label advises patients using oral hormonal contraceptives to switch to a non-oral method, or add a barrier method, for four weeks after starting and for four weeks after each dose increase. [1] Those measurements are of hormone levels. No study measured pregnancies, so this is a precaution rather than a demonstrated failure. The Ozempic label carries no equivalent advice. [3] Most nausea, vomiting and diarrhea happen while the dose is going up, the label reports. [1]
 
 **Q:** Do GLP-1 medications stop oral medicines from working?
 
-Usually not, for the drugs that have been tested. A 2024 systematic review of 22 reports and six prescribing sheets found no clinically significant change in total exposure or in clinical endpoints, and concluded that dose adjustments are probably not required. [4] What changes is timing: peak levels often arrive later and lower. The authors flagged situations where that matters more, including drugs that need a rapid effect and drugs with a narrow therapeutic index. [4] The oral contraceptive advice on the tirzepatide label is the exception that carries an instruction. [1]
+Usually not, for the drugs that have been tested. A 2024 systematic review of 22 reports and six prescribing sheets found no clinically significant change in total exposure or in clinical endpoints, and concluded that dose adjustments are probably not required. [5] What changes is timing: peak levels often arrive later and lower. The authors flagged situations where that matters more, including drugs that need a rapid effect and drugs with a narrow therapeutic index. [5] The oral contraceptive advice on the tirzepatide label is the exception that carries an instruction. [1]
 
 **Q:** How long does the delay last after starting a GLP-1?
 
-The evidence points in different directions, so be wary of a confident number. The Zepbound label says the delay is largest after the first dose and diminishes over time. [1] In a trial of retatrutide, a drug still in development, the delayed peak was still present at days 30 and 79. [7] A pooled meta-analysis found no significant effect of treatment duration, [5] and a review reports one imaging study in which a marked delay persisted after 16 weeks of liraglutide, though it was smaller than at five weeks. [6] The pattern across those sources is that the effect often weakens without reliably disappearing.
+The evidence points in different directions, so be wary of a confident number. The Zepbound label says the delay is largest after the first dose and diminishes over time. [1] In a trial of retatrutide, a drug still in development, the delayed peak was still present at days 30 and 79. [8] A pooled meta-analysis found no significant effect of treatment duration, [6] and a review reports one imaging study in which a marked delay persisted after 16 weeks of liraglutide, though it was smaller than at five weeks. [7] The pattern across those sources is that the effect often weakens without reliably disappearing.
 
 **Q:** Do edibles or melatonin take longer to work on a GLP-1?
 
-We found no published human study of a GLP-1 medication taken with oral THC or with melatonin in PubMed, Europe PMC or ClinicalTrials.gov, searched in December 2026. That is a search result, not proof that none exists. Oral THC absorption is known to vary with food: the dronabinol label reports a four-hour delay in peak time and a 2.9-fold rise in total exposure after a high-fat meal, which is mostly about fat aiding absorption rather than about stomach emptying. [9] One clinician commentary has raised the concern that a slower gut could delay the onset of an edible and lead someone to take a second dose before the first arrives. [12]
+We found no published human study measuring what a GLP-1 medication does to the absorption or onset of oral THC or of melatonin in PubMed, Europe PMC or ClinicalTrials.gov, searched in December 2026. That is a search result, not proof that none exists. Oral THC absorption is known to vary with food: the dronabinol label reports a four-hour delay in peak time and a 2.9-fold rise in total exposure after a high-fat meal, which is mostly about fat aiding absorption rather than about stomach emptying. [10] One clinician commentary has raised the concern that a slower gut could delay the onset of an edible and lead someone to take a second dose before the first arrives. [13]
 
 ## References
 
 - Eli Lilly and Company. Zepbound (tirzepatide) prescribing information, sections 6.1 Adverse Reactions, 7.2 Drug Interactions, 8.3 Females and Males of Reproductive Potential, and 12.3 Pharmacokinetics. accessdata.fda.gov
+
+- Norgestimate and ethinyl estradiol tablets prescribing information, section 2.3 Dosage Recommendations if Vomiting or Diarrhea Occurs. DailyMed, label effective 3 November 2026. dailymed.nlm.nih.gov
 
 - Novo Nordisk. Ozempic (semaglutide) prescribing information, section 7.2 Oral Medications. novo-pi.com/ozempic.pdf
 
