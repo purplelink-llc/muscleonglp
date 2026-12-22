@@ -24,7 +24,8 @@ test("a refused spam check answers 403 with a sentence and sends no email; a goo
   assert.equal(body.error, "human_check");
   assert.match(body.detail, /Reload the page/);
   assert.deepEqual(sent, []);
-  assert.ok(!writes.some((k) => String(k).includes("example.com")));
+  assert.equal(writes.length, 1);  // only the per-visitor count, nothing about the address
+  assert.match(writes[0], /^rl:subscribe:\d{4}-\d\d-\d\d:[0-9a-f]{16}$/);
   assert.deepEqual(asked[0], ["tok", { action: "subscribe", ip: "203.0.113.9" }]);
   ok = true;
   assert.equal((await post()).status, 200);
