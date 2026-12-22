@@ -1,3 +1,80 @@
+// Spam check for the sign-up form (Cloudflare Turnstile). window.plHuman(form, action) resolves to a token for the
+// function to verify, or to "" when the check is off, blocked or failed; the server decides what that means
+// (netlify/functions/lib/turnstile.mjs). Nothing is loaded from Cloudflare until someone presses the button. Most people
+// see nothing; a box appears under the form only when Cloudflare wants a click. SITE_KEY is public. Empty means off.
+(function () {
+  var SITE_KEY = "";
+  var SRC = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+  var WAIT_MS = 15000;
+  var loading = null;
+
+  function load() {
+    if (window.turnstile) return Promise.resolve();
+    if (!loading) {
+      loading = new Promise(function (resolve, reject) {
+        var s = document.createElement("script");
+        s.src = SRC;
+        s.async = true;
+        s.onload = resolve;
+        s.onerror = function () { loading = null; s.remove(); reject(new Error("blocked")); };
+        document.head.appendChild(s);
+      });
+    }
+    return loading;
+  }
+
+  window.plHuman = function (form, action) {
+    if (!SITE_KEY) return Promise.resolve("");
+    return new Promise(function (resolve) {
+      var box = document.createElement("div");
+      var note = document.createElement("p");
+      var slot = document.createElement("div");
+      box.setAttribute("role", "group");
+      box.setAttribute("aria-label", "Spam check");
+      note.setAttribute("role", "status");
+      box.append(note, slot);
+      var id = null;
+      var over = false;
+      // A fresh widget for each send, removed afterwards: a token works once and lasts five minutes.
+      function finish(token) {
+        if (over) return;
+        over = true;
+        clearTimeout(timer);
+        setTimeout(function () {
+          try { if (id !== null) window.turnstile.remove(id); } catch (_) { /* already gone */ }
+          box.remove();
+        }, 0);
+        resolve(token || "");
+      }
+      function fail() { finish(""); return true; }
+      var timer = setTimeout(fail, WAIT_MS);
+      load().then(function () {
+        if (over) return;
+        form.insertAdjacentElement("afterend", box);
+        id = window.turnstile.render(slot, {
+          sitekey: SITE_KEY,
+          action: action,
+          appearance: "interaction-only",
+          theme: "auto",
+          size: form.clientWidth && form.clientWidth < 300 ? "compact" : "flexible",
+          retry: "never",
+          "response-field": false,
+          callback: finish,
+          "error-callback": fail,
+          "timeout-callback": fail,
+          "unsupported-callback": fail,
+          // Someone is being asked to click: stop the clock, say so, and bring the box into view once it has a height.
+          "before-interactive-callback": function () {
+            clearTimeout(timer);
+            note.textContent = "One quick check before this sends:";
+            setTimeout(function () { box.scrollIntoView({ block: "center" }); }, 300);
+          },
+        });
+      }).catch(fail);
+    });
+  };
+})();
+
 // Email-capture wiring for [data-subscribe] forms. Mirrors checkout.js:
 // inline status (never window.alert), works for any number of forms on a page.
 //
@@ -47,11 +124,14 @@
       if (btn) { btn.textContent = "Sending…"; btn.setAttribute("aria-disabled", "true"); }
       setStatus("", false);
 
-      fetch("/.netlify/functions/subscribe", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email: email, source: source }),
-      })
+      window.plHuman(form, "subscribe")
+        .then(function (token) {
+          return fetch("/.netlify/functions/subscribe", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ email: email, source: source, human: token }),
+          });
+        })
         .then(function (resp) {
           if (!resp.ok) return resp.json().then(function (p) { throw p; });
           return resp.json();
