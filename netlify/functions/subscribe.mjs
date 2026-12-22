@@ -38,6 +38,7 @@ import {
   DAY_MS, STORE, TOKEN_STORE, newToken, parseRecord, isExpiredPending, removeRecord,
   sendMail, confirmationEmail, sendsEnabled,
 } from "./lib/list.mjs";
+import { humanOk } from "./lib/turnstile.mjs";
 
 const SUBSCRIBE_DAILY_LIMIT = 40;
 const PER_EMAIL_DAILY = 3;
@@ -126,6 +127,10 @@ export default async function handler(request) {
   const source = String(body?.source || "site").slice(0, 60);
   if (!EMAIL_RE.test(email) || email.length > 254) {
     return jsonResponse(400, { error: "invalid_email", detail: "Please enter a valid email address." });
+  }
+
+  if (!(await humanOk(body?.human, { action: "subscribe", ip: clientIp }))) {
+    return jsonResponse(403, { error: "human_check", detail: "The spam check did not go through. Reload the page and try again." });
   }
 
   const secret = Netlify.env.get("MAGNET_SIGNING_SECRET");
