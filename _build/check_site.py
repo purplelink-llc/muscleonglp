@@ -11,6 +11,7 @@ Warnings (exit 0):
   - <title> over 65 characters or meta description outside 70-160, on indexable pages
   - references not numbered in the order they are first cited
 """
+import subprocess
 import glob, html, json, os, re, sys
 from pathlib import Path
 
