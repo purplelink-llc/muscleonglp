@@ -5,9 +5,9 @@
   var L = {
     proteinCalc:    { href: "/protein-calculator/",    label: "Set your numbers with the protein calculator" },
     offRampCalc:    { href: "/off-ramp-calculator/",   label: "Estimate your regain risk with the off-ramp calculator" },
-    proteinPlay:    { href: "/guides/protein-playbook/", label: "The Protein Playbook mini-guide" },
-    offRampGuide:   { href: "/guides/off-ramp/",        label: "The GLP-1 Off-Ramp mini-guide" },
-    noGym:          { href: "/guides/no-gym-plan/",     label: "The No-Gym Plan mini-guide" },
+    proteinPlay:    { href: "/guides/protein-playbook/", label: "The Protein Playbook (free guide)" },
+    offRampGuide:   { href: "/guides/off-ramp/",        label: "The GLP-1 Off-Ramp (free guide)" },
+    noGym:          { href: "/guides/no-gym-plan/",     label: "The No-Gym Plan (free guide)" },
     weightLossCalc: { href: "/weight-loss-calculator/", label: "See the average loss in each drug's trial, applied to your weight" },
     mealPlan:       { href: "/learn/glp1-high-protein-meal-plan/", label: "A high-protein sample day, with grams" },
     learnProtein:   { href: "/learn/protein-on-glp1/",  label: "How much protein you need on a GLP-1" },

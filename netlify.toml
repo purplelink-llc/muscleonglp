@@ -105,6 +105,43 @@
   status = 404
   force = true
 
+# Guides withdrawn on 2026-12-28 (one paid pack, the rest free). Buyers' download links are functions, not these pages.
+[[redirects]]
+  from = "/guides/everything-bundle/*"
+  to = "/guides/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/workbook/*"
+  to = "/guides/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/research-review-2026-08/*"
+  to = "/research/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/research-review-2026-09/*"
+  to = "/research/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/research-review-2026-10/*"
+  to = "/research/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/research-review-2026-11/*"
+  to = "/research/"
+  status = 301
+  force = true
+
 # Old public PDF paths, in case anything still links them.
 [[redirects]]
   from = "/assets/*.pdf"

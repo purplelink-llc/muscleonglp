@@ -43,6 +43,12 @@
     send({ t: type || "event", p: location.pathname, r: refHost(), u: utmSource(), m: meta || "" });
   };
 
+  // Free guide downloads: <a data-free="creatine-glp1">.
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[data-free]");
+    if (a) window.mogTrack("free_download", a.getAttribute("data-free"));
+  });
+
   // Pageview on load.
   window.mogTrack("pageview");
 })();
