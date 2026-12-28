@@ -71,6 +71,7 @@ export default async function handler(request) {
     subscribeBySource: {},
     calcByTool: {},
     shareByTool: {},
+    sessions: {},
     byDay: {},          // day -> { pageviews, uniques, subscribes, checkoutClicks, checkoutConfirms, calcRuns }
   };
   const uniquesPerDay = {}; // day -> Set(vid)
@@ -135,6 +136,11 @@ export default async function handler(request) {
         summary.totals.calcRuns++;
         summary.byDay[day].calcRuns++;
         bump(summary.calcByTool, rec.meta || pathToTool(rec.path));
+      } else if (rec.type === "session_start" || rec.type === "session_finish" || rec.type === "session_rest" || rec.type === "count_saved") {
+        // /start/ (start/start.js). meta says full or short, and for a finish whether
+        // it was a first session or a return within 14 days. No reps, no health data.
+        summary.totals.sessionEvents = (summary.totals.sessionEvents || 0) + 1;
+        bump(summary.sessions, rec.type + ":" + (rec.meta || ""));
       } else if (rec.type === "calc_share") {
         // "Copy link to these results" (calc-ui.js): a result worth sending to someone.
         summary.totals.calcShares++;
@@ -169,6 +175,7 @@ export default async function handler(request) {
     subscribeBySource: topN(summary.subscribeBySource),
     calcByTool: topN(summary.calcByTool),
     shareByTool: topN(summary.shareByTool),
+    sessions: topN(summary.sessions, 50),
     byDay: Object.fromEntries(Object.entries(summary.byDay).sort()),
   });
 }

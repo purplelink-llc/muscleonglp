@@ -29,7 +29,8 @@
     var P = M.protein(kg);
     $("htRange").textContent = P.low + "–" + P.high + " g";
     $("htMeal").textContent = P.mealLow + "–" + P.mealHigh + " g";
-    $("htStudy").textContent = P.studyLow + " to " + P.studyHigh + " g";
+    // Above 120 g the g/kg range passes the advisory's fixed 80 to 120 g option.
+    $("htHigh").hidden = P.high <= 120;
     out.hidden = false;
     // Once per visit, on the first valid weight; "home-protein" keeps these runs
     // apart from the protein calculator's own calc_use count.
