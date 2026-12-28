@@ -109,6 +109,8 @@ test("stats: visits come from entries, old visitor codes still count, weekly tot
   assert.equal(Object.values(d.byDay).reduce((n, x) => n + x.calcRuns, 0), 1);
   assert.equal(d.weekly[C.weekOf(new Date())]["calc.start.protein"], 1);
   assert.equal((await stats(new Request("https://x/?token=no"))).status, 401);
+  assert.equal((await stats(new Request("https://x/?token=no&weekly=1"))).status, 401);
+  assert.deepEqual(await (await stats(new Request("https://x/?token=t&weekly=1"))).json(), { weekly: d.weekly });
 });
 
 test("prune deletes what the privacy page says and nothing else", async () => {
@@ -129,12 +131,20 @@ test("prune deletes what the privacy page says and nothing else", async () => {
 test("a survey answer is stored with the day only, and its limit key is keyed and kept apart", async () => {
   reset();
   const r = await survey(new Request("https://x/.netlify/functions/survey", { method: "POST", headers: { "user-agent": UA, "x-nf-client-connection-ip": IP },
-    body: JSON.stringify({ med: "semaglutide", duration: "lt3", training: "never", tracks: "no", clinician: "no", stopping: "unsure" }) }));
+    body: JSON.stringify({ med: "semaglutide", duration: "lt3", training: "never", tracks: "no", clinician: "no", stopping: "unsure", ok: "1" }) }));
   assert.equal(r.status, 200);
   const rec = JSON.parse([...stores.survey.values()][0]);
   assert.ok(!("vid" in rec) && !("ts" in rec) && rec.day);
   const { createHash } = await import("node:crypto");
   assert.ok(![...stores["rate-limits"].keys()][0].includes(createHash("sha256").update(IP).digest("hex").slice(0, 16)));
+});
+
+test("a survey without the tick box is refused and stores nothing", async () => {
+  reset();
+  const r = await survey(new Request("https://x/.netlify/functions/survey", { method: "POST", headers: { "user-agent": UA },
+    body: JSON.stringify({ med: "semaglutide", duration: "lt3", training: "never", tracks: "no", clinician: "no", stopping: "unsure" }) }));
+  assert.equal(r.status, 400);
+  assert.ok(!stores.survey?.size);
 });
 
 test("the readable report hides small numbers, and a second one when only one would be hidden", () => {

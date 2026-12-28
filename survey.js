@@ -50,6 +50,14 @@
       return;
     }
 
+    var ok = form.querySelector('input[name="ok"]');
+    if (!ok || !ok.checked) {
+      setStatus("Please tick the box to agree before submitting.", true);
+      if (ok) ok.focus();
+      return;
+    }
+    payload.ok = "1";
+
     if (btn) { btn.textContent = "Sending…"; btn.setAttribute("aria-disabled", "true"); }
     setStatus("", false);
 

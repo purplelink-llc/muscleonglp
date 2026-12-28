@@ -52,7 +52,7 @@ export default async function handler(request, context) {
     } else if (RECORDED.has(type)) {
       const path = sitePath(b.p);
       if (!path) return done();
-      const meta = /^[a-z0-9:_-]{1,80}$/i.test(b.m || "") ? b.m : "";
+      const meta = type !== "pageview" && /^[a-z0-9:_-]{1,80}$/i.test(b.m || "") ? b.m : "";
       const rec = { type, path, refHost: refHost(b.r), utm: campaign(b.u), meta, region: region(context?.geo?.country?.code), entry: b.e === 1 ? 1 : 0 };
       if (PLAIN_PAGES.has(path)) rec.refHost = rec.utm = rec.region = "";
       await getStore("analytics").setJSON(`ev/${now.toISOString().slice(0, 10)}/${randomUUID()}`, rec);

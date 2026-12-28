@@ -22,7 +22,7 @@ export default async function handler() {
   for (const name of ["analytics", STORE, "rate-limits"]) {
     try {
       const store = getStore(name), { blobs } = await store.list();
-      const old = blobs.map((b) => b.key).filter((k) => expired(name, k)).slice(0, 400);   // the rest go tomorrow
+      const old = blobs.map((b) => b.key).filter((k) => expired(name, k)).slice(0, 2000);   // the rest go tomorrow
       for (let i = 0; i < old.length; i += 20) await Promise.all(old.slice(i, i + 20).map((k) => store.delete(k)));
       if (old.length) console.log(`prune: ${old.length} from ${name}`);
     } catch (e) { console.error(`prune: ${name} failed`, e?.message); }

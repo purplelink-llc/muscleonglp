@@ -59,6 +59,14 @@ export default async function handler(request) {
     return json(401, { error: "unauthorized" });
   }
 
+  // ?weekly=1: every weekly total we still hold and nothing else, for the return-rate model.
+  if (url.searchParams.get("weekly")) {
+    const store = getStore(STORE), weekly = {};
+    const { blobs } = await store.list({ prefix: "w/" });
+    await Promise.all(blobs.map(async (x) => { weekly[x.key.slice(2)] = clean(await store.get(x.key, { type: "json" })); }));
+    return json(200, { weekly });
+  }
+
   let days = parseInt(url.searchParams.get("days") || "14", 10);
   if (!Number.isFinite(days) || days < 1) days = 14;
   if (days > 90) days = 90;
