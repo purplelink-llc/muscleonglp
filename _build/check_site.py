@@ -54,7 +54,7 @@ def main():
         visible = {norm(re.sub("<[^>]+>", "", q)): plain(a) for q, a in
                    re.findall(r"<details[^>]*>\s*<summary>(.*?)</summary>\s*<p>(.*?)</p>\s*</details>", s, re.S)}
         # The Content-Security-Policy in netlify.toml blocks inline scripts, so one would silently do nothing.
-        if re.search(r"<script(?![^>]*\bsrc=)(?![^>]*json)[^>]*>|\son(?:click|load|submit|change|input|error)=", s):
+        if re.search(r"<script(?![^>]*\bsrc=)(?![^>]*json)[^>]*>|\son(?:click|load|submit|change|input|error)=", s, re.I):
             errors.append(f"{f}: inline script (the CSP blocks it; move it to a file)")
         for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
             try:
