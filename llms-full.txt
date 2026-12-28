@@ -1273,7 +1273,7 @@ There are now two GLP-1 pills for weight management. Here is what each trial fou
 
 - The Wegovy pill is taken on an empty stomach with a 30-minute wait before eating; Foundayo has no food or water restrictions. [4,5]
 
-- About 27 percent of the weight lost on orforglipron was lean mass, in scans of 171 people reported by its maker. We found no scans for the Wegovy pill.
+- About 27 percent of the weight lost on orforglipron was lean mass across all doses combined, in a 171-person scan substudy reported by its maker. We found no scans for the Wegovy pill.
 
 Both pills act on the GLP-1 receptor, the same target as the injections. The Wegovy pill is semaglutide, the molecule in Ozempic and Wegovy injections, taken by mouth once a day; the FDA approved it for weight management in December 2025. [4] Foundayo is orforglipron, a small molecule rather than a peptide, also once a day; the FDA approved it in April 2026. [6,7]
 
@@ -1297,7 +1297,7 @@ This is the practical difference most people notice. The Wegovy pill has to be t
 
 ## What is known about muscle
 
-For orforglipron, the maker reports DXA scans. In a subgroup of 171 people in ATTAIN-1 who had DXA scans, lean mass fell 3.2 to 6.6 percent across the doses over 72 weeks and rose 0.3 percent on placebo. About 27 percent of the weight lost was lean mass. [8] We found no body-composition data for the Wegovy pill. The closest guide for the Wegovy pill is injectable semaglutide, the same molecule: in the STEP 1 DXA substudy of 140 people, fat mass fell 19.3 percent and lean mass 9.7 percent over 68 weeks. [9] Our Foundayo and muscle article covers what is known.
+For orforglipron, the maker reports DXA scans. In a subgroup of 171 people in ATTAIN-1 who had DXA scans, lean mass fell 3.2 to 6.6 percent across the doses over 72 weeks and rose 0.3 percent on placebo. Across all doses combined, about 27 percent of the weight lost was lean mass. [8] We found no body-composition data for the Wegovy pill. The closest guide for the Wegovy pill is injectable semaglutide, the same molecule: in the STEP 1 DXA substudy of 140 people, fat mass fell 19.3 percent and lean mass 9.7 percent over 68 weeks. [9] Our Foundayo and muscle article covers what is known.
 
 On either pill, the two levers with the strongest evidence are the same. In a meta-analysis of older adults losing weight through caloric restriction, resistance training offset about 93.5 percent of the lean-mass loss that dieting alone produced. [10] A 2025 joint advisory on nutrition during GLP-1 treatment cites about 1.2 to 1.6 g of protein per kg of body weight a day, [11] the same range the 2025–2030 Dietary Guidelines set for everyone. [12]
 
@@ -1321,7 +1321,7 @@ The Wegovy pill does: it is taken on an empty stomach, with a 30-minute wait bef
 
 **Q:** Do the GLP-1 pills cause muscle loss?
 
-Probably some, like every GLP-1 medication. In a subgroup of 171 people in ATTAIN-1 who had DXA scans, lean mass fell 3.2 to 6.6 percent across the doses over 72 weeks and rose 0.3 percent on placebo. About 27 percent of the weight lost was lean mass. These numbers come from the maker, Lilly. We found no scans for the Wegovy pill. For injectable semaglutide, the same molecule as the Wegovy pill, a DXA substudy found fat mass fell 19.3% and lean mass 9.7% over 68 weeks. Resistance training and enough protein protect muscle on either pill.
+Probably some, like every GLP-1 medication. In a subgroup of 171 people in ATTAIN-1 who had DXA scans, lean mass fell 3.2 to 6.6 percent across the doses over 72 weeks and rose 0.3 percent on placebo. Across all doses combined, about 27 percent of the weight lost was lean mass. These numbers come from the maker, Lilly. We found no scans for the Wegovy pill. For injectable semaglutide, the same molecule as the Wegovy pill, a DXA substudy found fat mass fell 19.3% and lean mass 9.7% over 68 weeks. Resistance training and enough protein protect muscle on either pill.
 
 ## References
 
@@ -3985,7 +3985,7 @@ Orforglipron is the GLP-1 pill the FDA approved in April 2026. Its main trial re
 
 - In the ATTAIN-1 trial, the 36 mg dose produced 11.2 percent average weight loss over 72 weeks, against 2.1 percent on placebo, counting everyone assigned a dose. [4]
 
-- In a subgroup of 171 people in ATTAIN-1 who had DXA scans, lean mass fell 3.2 to 6.6 percent across the doses over 72 weeks and rose 0.3 percent on placebo. About 27 percent of the weight lost was lean mass. These numbers come from the maker, Lilly. [5]
+- In a subgroup of 171 people in ATTAIN-1 who had DXA scans, lean mass fell 3.2 to 6.6 percent across the doses over 72 weeks and rose 0.3 percent on placebo. Across all doses combined, about 27 percent of the weight lost was lean mass. These numbers come from the maker, Lilly. [5]
 
 - In trials of injectable GLP-1s, lean mass has made up roughly 15 to 40 percent or more of the weight lost. [6] The orforglipron figure falls inside that range.
 
@@ -4005,7 +4005,7 @@ Side effects were mostly gastrointestinal and mild to moderate. Adverse events l
 
 ## What the body-composition data shows
 
-In a subgroup of 171 people in ATTAIN-1 who had DXA scans, lean mass fell 3.2 to 6.6 percent across the doses over 72 weeks and rose 0.3 percent on placebo. About 27 percent of the weight lost was lean mass. Total fat mass fell 9.4 to 20.0 percent. The scans used DXA, a low-dose X-ray that separates fat, lean tissue and bone. [5] These numbers come from the maker, Lilly. The group was small, and people with type 2 diabetes were not in the trial. An earlier version of this page said no such data existed. That was wrong, and we corrected it on 28 December 2026.
+In a subgroup of 171 people in ATTAIN-1 who had DXA scans, lean mass fell 3.2 to 6.6 percent across the doses over 72 weeks and rose 0.3 percent on placebo. Across all doses combined, about 27 percent of the weight lost was lean mass. Total fat mass fell 9.4 to 20.0 percent. The scans used DXA, a low-dose X-ray that separates fat, lean tissue and bone. [5] These numbers come from the maker, Lilly. The group was small, and people with type 2 diabetes were not in the trial. An earlier version of this page said no such data existed. That was wrong, and we corrected it on 28 December 2026.
 
 The injectable GLP-1s give similar figures. A review of the trial data put lean mass at anywhere from about 15 percent to 40 percent or more of the weight lost, depending on the drug, the population and how it was measured. [6] In the tirzepatide SURMOUNT-1 DXA substudy, about a quarter of the weight lost was lean mass. [11]
 
@@ -4033,7 +4033,7 @@ Orforglipron brings GLP-1 weight loss to a pill, with an average loss in its mai
 
 **Q:** Does orforglipron cause muscle loss?
 
-Probably some, as with every GLP-1 medication. In a subgroup of 171 people in ATTAIN-1 who had DXA scans, lean mass fell 3.2 to 6.6 percent across the doses over 72 weeks and rose 0.3 percent on placebo. About 27 percent of the weight lost was lean mass. These numbers come from the maker, Lilly. Lean mass includes water and organs as well as muscle. In trials of injectable GLP-1s, lean mass has made up anywhere from about 15 percent to 40 percent or more of the weight lost.
+Probably some, as with every GLP-1 medication. In a subgroup of 171 people in ATTAIN-1 who had DXA scans, lean mass fell 3.2 to 6.6 percent across the doses over 72 weeks and rose 0.3 percent on placebo. Across all doses combined, about 27 percent of the weight lost was lean mass. These numbers come from the maker, Lilly. Lean mass includes water and organs as well as muscle. In trials of injectable GLP-1s, lean mass has made up anywhere from about 15 percent to 40 percent or more of the weight lost.
 
 **Q:** How much weight do people lose on orforglipron?
 
