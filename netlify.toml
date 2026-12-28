@@ -64,6 +64,31 @@
   status = 301
   force = true
 
+# Lean-mass projections removed 2026-12-28: no trial supports a personal forecast.
+[[redirects]]
+  from = "/muscle-loss-calculator/*"
+  to = "/learn/tirzepatide-lifting-trial/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/muscle-loss-calculator"
+  to = "/learn/tirzepatide-lifting-trial/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/lean-body-mass-calculator/*"
+  to = "/learn/dexa-inbody-scan-glp1/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/lean-body-mass-calculator"
+  to = "/learn/dexa-inbody-scan-glp1/"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "http://www.liftwhileyoulose.com/*"
   to = "https://liftwhileyoulose.com/:splat"

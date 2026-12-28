@@ -90,9 +90,12 @@
         <li>Shortness of breath that does not settle when you rest</li>
         <li>Fainting, or a cold sweat with lightheadedness</li>
       </ul>
+      <h3>Stop and get medical care right away</h3>
+      <ul class="plainlist">
+        <li>Severe stomach pain that does not go away, with or without vomiting. It can be a sign of pancreatitis.</li>
+      </ul>
       <h3>Stop and call your prescriber today</h3>
       <ul class="plainlist">
-        <li>Severe stomach pain that does not go away</li>
         <li>Vomiting or diarrhea and you cannot keep fluids down</li>
         <li>Dizziness that keeps coming back</li>
       </ul>
@@ -104,7 +107,7 @@
   <div class="wrap no-print" style="padding-top:40px">
       <noscript><p class="fine">The session record needs JavaScript. The moves below work without it: do one set of 8 of each in your first two sessions, then two sets.</p></noscript>
       <div id="needs-js" hidden>
-        <label class="check"><input type="checkbox" id="ok"><span>I have read this. Nobody has told me to avoid strength exercise, and I have none of the warning signs on this page today.</span></label>
+        <label class="check"><input type="checkbox" id="ok"><span>I have read this. If anything in the first list applies to me, a clinician has told me I can do these moves. I have none of the warning signs on this page today.</span></label>
         <p class="fine" id="gate-note">Tick the box to open the sessions. You can read every move below first.</p>
         <div class="s-choice">
           <button class="btn btn-primary" id="go-full" type="button" disabled>Full session</button>
@@ -226,7 +229,8 @@
 <section class="band band-g" id="count">
   <div class="wrap">
     <h2>Your repeat count</h2>
-    <p class="say">Two counts, every four weeks. Compare them only with your own earlier counts.</p>
+    <p class="say">Two counts, every four weeks, before a session rather than after one. Compare them only with your own earlier counts.</p>
+    <p class="say"><strong>Skip the chair count if you have fallen in the past year, feel unsteady, or have nobody with you.</strong></p>
     <div class="two" style="align-items:start;margin-top:28px">
       <div>
         <h3>Chair stands in 30 seconds</h3>
@@ -238,16 +242,16 @@
         </ol>
       </div>
       <div>
-        <h3>Wall push-ups</h3>
+        <h3>Wall push-ups in 30 seconds</h3>
         <ol class="plainlist">
           <li>Measure the distance from your toes to the wall and write it down.</li>
-          <li>Do slow push-ups and count them.</li>
-          <li>Stop when you slow down a lot or your body stops being straight.</li>
+          <li>Do push-ups at a steady pace for 30 seconds. Count only the ones where your chest gets close to the wall.</li>
+          <li>Stop early if your body stops being straight, and write down the count you reached.</li>
         </ol>
       </div>
     </div>
-    <p class="fine">Skip the chair count if you have fallen in the past year, feel unsteady, or have nobody with you. It is based on a <a href="https://www.cdc.gov/steadi/media/pdfs/STEADI-Assessment-30Sec-508.pdf">CDC test</a> that clinicians use with older adults. Doing it at home shows your own trend and does not measure muscle or diagnose anything. Both counts get easier as you get lighter.</p>
-    <div class="acts no-print"><button class="btn btn-primary" id="go-count" type="button" disabled>Record a count</button><button class="btn btn-ghost" id="timer" type="button">Start the 30-second timer</button></div>
+    <p class="fine">The chair count is based on a <a href="https://www.cdc.gov/steadi/media/pdfs/STEADI-Assessment-30Sec-508.pdf">CDC test</a> that clinicians use with older adults. Doing it at home shows your own trend and does not measure muscle or diagnose anything. Both counts get easier as you get lighter.</p>
+    <div class="acts no-print"><button class="btn btn-primary" id="go-count" type="button" disabled>Record a count</button><button class="btn btn-ghost" id="timer" type="button" disabled>Start the 30-second timer</button></div>
     <p id="timer-say" role="status" style="font-weight:700;margin-top:10px"></p>
     <form id="count-form" class="no-print" hidden novalidate>
       <div class="count-row">

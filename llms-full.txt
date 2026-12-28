@@ -158,7 +158,7 @@ The good news is that the single most effective thing you can do about it is als
 
 Of everything in this space, resistance training has the strongest and most direct evidence, and it is endorsed as a first-line intervention against weight-loss-associated muscle loss. [7] The size of the effect is what makes it non-negotiable. In a meta-analysis of six randomized controlled trials in older adults under caloric restriction, adding resistance training offset roughly 93.5 percent of the lean mass that dieting alone would have cost, a weighted mean difference of about +0.82 kg of muscle preserved versus dieting without it. [1]
 
-The training effect behind this page, from a meta-analysis in a non-GLP-1 population. [1] See what it could mean for you with the muscle loss calculator.
+The training effect behind this page, from a meta-analysis in a non-GLP-1 population. [1] The 2026 tirzepatide trial found a smaller effect.
 
 No cardio plan, supplement, or diet tweak comes close to that. Cardio and protein both matter, and we get to them, but if you only add one thing while you lose weight, add resistance training. Dedicated trials in GLP-1 users are now underway, including the registered LEAN-PREP study of resistance exercise and protein during semaglutide and tirzepatide therapy, [8] so this is an active area of research rather than a settled or niche one. The direction of the existing evidence is clear enough to act on today.
 
@@ -1099,8 +1099,6 @@ There is no dedicated clinical trial establishing an ideal scan interval for peo
 
 A DEXA-defined drop in "lean mass" includes water and organ tissue, not only contractile muscle, so even a well-run scan is an imperfect proxy for how strong or functional you are. [5] The European sarcopenia criteria start with low strength and confirm it with low appendicular lean mass, measured by DEXA or BIA, [8] which tells you the measurement is clinically meaningful, but a single number below or above a population cutoff still is not the same thing as knowing how you actually perform in daily life.
 
-Already have a report? Enter its lean mass in the lean body mass calculator and it replaces the height-and-weight estimate, so the share of lean mass a planned GLP-1 loss could take is worked out from your own number.
-
 This is where a scan pairs best with something free: our calorie, protein and macro calculator gives you a starting daily protein target and an estimated composition baseline in a couple of minutes, no appointment or radiation required, and you can pair that with tracking what you can actually lift or carry over time. A periodic scan then becomes a confirming data point on top of that baseline, rather than the only source of information you have.
 
 ## What the evidence does not say
@@ -1444,7 +1442,7 @@ Reference
 
 27 terms you will meet in GLP-1 muscle advice, each in a sentence or two, with a link to the page that explains it properly and cites the research.
 
-Bioimpedance (BIA) A way of estimating body composition by passing a small electrical current through the body, used by InBody machines and smart scales. Readings shift with hydration, so they are best read as a trend under the same conditions. DEXA vs InBody on a GLP-1 → BMR (basal metabolic rate) The calories your body burns at complete rest. Calculators estimate it from weight, height, age and sex, commonly with the Mifflin-St Jeor equation. Calorie, protein and macro calculator → Calorie deficit Eating fewer calories than you burn in a day (your TDEE). A GLP-1 creates one mostly by reducing appetite; the size of the deficit sets the pace of weight loss. Calorie, protein and macro calculator → Centile (percentile) Where a reading falls among people like you: at the 25th centile, a quarter of people your age and sex score lower. Grip strength norms are given this way, from the 10th to the 90th. Grip strength by age → Complete protein A protein that supplies all the essential amino acids the body cannot make. Whey, milk, eggs, meat, fish and soy are complete; most single plant proteins are short on one, which a blend can cover. Whey, plant or collagen → Creatine A compound the body makes and stores in muscle, where it recharges energy for short, hard efforts. As a supplement it makes training slightly more productive. It raises the creatinine marker on blood tests without harming the kidneys in healthy people. Creatine and GLP-1s → DEXA (DXA) scan Dual-energy X-ray absorptiometry: a low-dose scan that measures fat, lean mass and bone separately. It is the method most GLP-1 body-composition trials use. DEXA vs InBody on a GLP-1 → Dose escalation Stepping a GLP-1 up from a starting dose to a maintenance dose. Labeled schedules for semaglutide and tirzepatide hold each dose for at least four weeks; side effects cluster around the increases. Five-times chair stand A strength test: the time to stand up from a chair and sit back down five times, arms crossed. The European sarcopenia consensus uses more than 15 seconds as a sign of low strength. Muscle strength check → GLP-1 receptor agonist A medication that mimics the gut hormone GLP-1, slowing stomach emptying and reducing appetite. Semaglutide (Ozempic, Wegovy) is one; tirzepatide adds a second hormone target. Does Ozempic cause muscle loss? → Grip strength How hard you can squeeze a hand dynamometer, a quick proxy for overall muscle strength. The European sarcopenia consensus treats below 27 kg in men or 16 kg in women as low. Muscle strength check → Lean mass (lean body mass) Everything in the body that is not fat: muscle, bone, organs and water. Depending on the study, about 15 percent to 40 to 60 percent of the weight lost on a GLP-1 is lean mass. Lean body mass calculator → Leucine threshold The amount of the amino acid leucine, about 2.5 to 3 g, that a meal seems to need to switch on muscle building fully. It works out to roughly 25 to 30 g of high-quality protein. Protein timing on a GLP-1 → Orforglipron (Foundayo) A once-daily GLP-1 pill, sold as Foundayo and approved by the FDA in April 2026. It is a small molecule rather than a peptide, so it has no empty-stomach rule. Its main trial reported weight, not muscle. Foundayo and muscle loss → PDCAAS The protein digestibility-corrected amino acid score, the FAO/WHO method for rating protein quality. Scores are capped at 1.0, so it cannot rank proteins that both reach the cap. Protein without meat → Progressive overload Gradually asking more of a muscle over time, by adding weight, repetitions or difficulty. It is what keeps resistance training effective after the first weeks. Beginner resistance training on a GLP-1 → Protein target (g/kg) Daily protein expressed in grams per kilogram of body weight. A four-society GLP-1 advisory uses 1.2 to 1.6 g/kg during weight loss. How much protein you need on a GLP-1 → Relative strength Strength divided by body weight. On a GLP-1 it can rise while absolute strength falls a little, because body weight drops faster than strength does, so it is worth tracking both. Muscle strength check → Reps in reserve (RIR) How many more repetitions you could have done when you stop a set. Stopping with two or three in reserve is enough to build muscle and safer while learning technique. Beginner resistance training on a GLP-1 → Resistance training Exercise that makes muscles work against a load: weights, machines, bands or bodyweight. With enough protein, it is the main lever for keeping muscle during weight loss. The best exercises to preserve muscle → Retatrutide An investigational medication that acts on three hormone receptors (GIP, GLP-1 and glucagon). It is not approved, and its lean-mass data are still limited. Retatrutide and muscle → Sarcopenia Loss of muscle strength together with low muscle quantity or quality. The European consensus (EWGSOP2) puts low strength first in the diagnosis. 5 at-home ways to tell if you're losing muscle → Semaglutide The GLP-1 medication in Ozempic (for type 2 diabetes), Wegovy injections (for weight management) and the Wegovy pill. In the STEP 1 trial’s body-composition substudy, fat mass fell 19.3 percent and lean mass 9.7 percent over 68 weeks. Does Ozempic cause muscle loss? → TDEE (total daily energy expenditure) All the calories you burn in a day: your BMR scaled up by an activity factor. Eating below it is a calorie deficit. Calorie, protein and macro calculator → Tirzepatide A medication that acts on both the GIP and GLP-1 receptors, sold as Mounjaro and Zepbound. In the SURMOUNT-1 body-composition data about a quarter of the weight lost was lean mass. Ozempic vs Mounjaro vs Zepbound → Weight regain after stopping The return of lost weight after a GLP-1 is stopped. In the STEP 1 extension, people regained about two thirds of their lost weight within a year of stopping semaglutide. Muscle after stopping Ozempic → Weight-loss plateau A stretch when the scale stops moving even though you are still on the medication. Composition can keep improving during one, which is why strength is worth tracking. Plateaus and muscle →
+Bioimpedance (BIA) A way of estimating body composition by passing a small electrical current through the body, used by InBody machines and smart scales. Readings shift with hydration, so they are best read as a trend under the same conditions. DEXA vs InBody on a GLP-1 → BMR (basal metabolic rate) The calories your body burns at complete rest. Calculators estimate it from weight, height, age and sex, commonly with the Mifflin-St Jeor equation. Calorie, protein and macro calculator → Calorie deficit Eating fewer calories than you burn in a day (your TDEE). A GLP-1 creates one mostly by reducing appetite; the size of the deficit sets the pace of weight loss. Calorie, protein and macro calculator → Centile (percentile) Where a reading falls among people like you: at the 25th centile, a quarter of people your age and sex score lower. Grip strength norms are given this way, from the 10th to the 90th. Grip strength by age → Complete protein A protein that supplies all the essential amino acids the body cannot make. Whey, milk, eggs, meat, fish and soy are complete; most single plant proteins are short on one, which a blend can cover. Whey, plant or collagen → Creatine A compound the body makes and stores in muscle, where it recharges energy for short, hard efforts. As a supplement it makes training slightly more productive. It raises the creatinine marker on blood tests without harming the kidneys in healthy people. Creatine and GLP-1s → DEXA (DXA) scan Dual-energy X-ray absorptiometry: a low-dose scan that measures fat, lean mass and bone separately. It is the method most GLP-1 body-composition trials use. DEXA vs InBody on a GLP-1 → Dose escalation Stepping a GLP-1 up from a starting dose to a maintenance dose. Labeled schedules for semaglutide and tirzepatide hold each dose for at least four weeks; side effects cluster around the increases. Five-times chair stand A strength test: the time to stand up from a chair and sit back down five times, arms crossed. The European sarcopenia consensus uses more than 15 seconds as a sign of low strength. Muscle strength check → GLP-1 receptor agonist A medication that mimics the gut hormone GLP-1, slowing stomach emptying and reducing appetite. Semaglutide (Ozempic, Wegovy) is one; tirzepatide adds a second hormone target. Does Ozempic cause muscle loss? → Grip strength How hard you can squeeze a hand dynamometer, a quick proxy for overall muscle strength. The European sarcopenia consensus treats below 27 kg in men or 16 kg in women as low. Muscle strength check → Lean mass (lean body mass) Everything in the body that is not fat: muscle, bone, organs and water. Depending on the study, about 15 percent to 40 to 60 percent of the weight lost on a GLP-1 is lean mass. Leucine threshold The amount of the amino acid leucine, about 2.5 to 3 g, that a meal seems to need to switch on muscle building fully. It works out to roughly 25 to 30 g of high-quality protein. Protein timing on a GLP-1 → Orforglipron (Foundayo) A once-daily GLP-1 pill, sold as Foundayo and approved by the FDA in April 2026. It is a small molecule rather than a peptide, so it has no empty-stomach rule. Its main trial reported weight, not muscle. Foundayo and muscle loss → PDCAAS The protein digestibility-corrected amino acid score, the FAO/WHO method for rating protein quality. Scores are capped at 1.0, so it cannot rank proteins that both reach the cap. Protein without meat → Progressive overload Gradually asking more of a muscle over time, by adding weight, repetitions or difficulty. It is what keeps resistance training effective after the first weeks. Beginner resistance training on a GLP-1 → Protein target (g/kg) Daily protein expressed in grams per kilogram of body weight. A four-society GLP-1 advisory uses 1.2 to 1.6 g/kg during weight loss. How much protein you need on a GLP-1 → Relative strength Strength divided by body weight. On a GLP-1 it can rise while absolute strength falls a little, because body weight drops faster than strength does, so it is worth tracking both. Muscle strength check → Reps in reserve (RIR) How many more repetitions you could have done when you stop a set. Stopping with two or three in reserve is enough to build muscle and safer while learning technique. Beginner resistance training on a GLP-1 → Resistance training Exercise that makes muscles work against a load: weights, machines, bands or bodyweight. With enough protein, it is the main lever for keeping muscle during weight loss. The best exercises to preserve muscle → Retatrutide An investigational medication that acts on three hormone receptors (GIP, GLP-1 and glucagon). It is not approved, and its lean-mass data are still limited. Retatrutide and muscle → Sarcopenia Loss of muscle strength together with low muscle quantity or quality. The European consensus (EWGSOP2) puts low strength first in the diagnosis. 5 at-home ways to tell if you're losing muscle → Semaglutide The GLP-1 medication in Ozempic (for type 2 diabetes), Wegovy injections (for weight management) and the Wegovy pill. In the STEP 1 trial’s body-composition substudy, fat mass fell 19.3 percent and lean mass 9.7 percent over 68 weeks. Does Ozempic cause muscle loss? → TDEE (total daily energy expenditure) All the calories you burn in a day: your BMR scaled up by an activity factor. Eating below it is a calorie deficit. Calorie, protein and macro calculator → Tirzepatide A medication that acts on both the GIP and GLP-1 receptors, sold as Mounjaro and Zepbound. In the SURMOUNT-1 body-composition data about a quarter of the weight lost was lean mass. Ozempic vs Mounjaro vs Zepbound → Weight regain after stopping The return of lost weight after a GLP-1 is stopped. In the STEP 1 extension, people regained about two thirds of their lost weight within a year of stopping semaglutide. Muscle after stopping Ozempic → Weight-loss plateau A stretch when the scale stops moving even though you are still on the medication. Composition can keep improving during one, which is why strength is worth tracking. Plateaus and muscle →
 
 ---
 
@@ -2199,7 +2197,7 @@ Eat enough protein. Protein intake is the nutritional lever with the most direct
 
 Watch the transition off. Weight regain and the body composition that comes back with it are their own problem, especially for older adults with joint disease. We cover that in coming off a GLP-1 after 65.
 
-Track the composition, not just the scale. Our free muscle loss calculator gives a rough estimate of how much of your loss is likely lean mass, which is more informative for a knee than total pounds lost. If joint or tendon pain is your main concern, our review of GLP-1s and tendon or joint injury risk covers the connective-tissue side of the same question.
+Track the composition, not just the scale. A chair-stand count every four weeks shows whether your legs are keeping their strength, which the scale cannot show. If joint or tendon pain is your main concern, our review of GLP-1s and tendon or joint injury risk covers the connective-tissue side of the same question.
 
 ## What the evidence does not say
 
@@ -4007,7 +4005,7 @@ The injectable GLP-1s give the closest guide. A review of the trial data put lea
 
 ## A smaller loss still puts muscle at stake
 
-A smaller average loss means less lean tissue lost in absolute terms, if the share is similar. On a 220 lb starting weight, 11.2 percent is about 25 lb. If a quarter to a third of that were lean mass, as in the injectable trials, that is roughly 6 to 8 lb. The muscle loss calculator runs this for your own numbers. Lean mass is not all muscle (it includes water and organ tissue), but it is the best measure the trials report.
+A smaller average loss means less lean tissue lost in absolute terms, if the share is similar. On a 220 lb starting weight, 11.2 percent is about 25 lb. If a quarter to a third of that were lean mass, as in the injectable trials, that is roughly 6 to 8 lb. Lean mass is not all muscle (it includes water and organ tissue), but it is the best measure the trials report.
 
 The appetite effect matters as much as the size of the loss. A GLP-1 pill suppresses hunger the same way an injection does, and protein is the nutrient people most often fall short on when they eat less.
 
@@ -4319,7 +4317,7 @@ The two numbers differ because they divide by different things: the first is lea
 
 For context, the headline trials produced large losses: semaglutide 2.4 mg drove about 14.9 percent mean weight loss over 68 weeks in STEP 1, [6] and tirzepatide reached about 20.9 percent at its highest dose in SURMOUNT-1. [7] A quarter of a loss that large is a substantial amount of muscle. One routine-care preprint, which has not yet been peer reviewed, reported a greater lean-mass decline on tirzepatide than on semaglutide outside of trial conditions. [8]
 
-Where the weight goes, using the SURMOUNT-1 body-composition split and its 15 mg trial average. [1,2,7] Run your own numbers with the weight loss calculator and the muscle loss calculator.
+Where the weight goes, using the SURMOUNT-1 body-composition split and its 15 mg trial average. [1,2,7] Run your own numbers with the weight loss calculator.
 
 ## Why it happens
 
@@ -4367,7 +4365,7 @@ Two levers are supported by strong evidence: resistance training and enough prot
 
 **Q:** How much muscle do you lose on Ozempic?
 
-Reviews of the GLP-1 trials that measured body composition place lean mass at anywhere from about 15 percent to 40 to 60 percent of the total weight lost. The range is wide because trials differ in population, dose and how body composition was measured. For tirzepatide (Mounjaro, Zepbound), the SURMOUNT-1 DXA substudy measured about 26 percent. You can estimate your own range with the free GLP-1 muscle loss calculator.
+Reviews of the GLP-1 trials that measured body composition place lean mass at anywhere from about 15 percent to 40 to 60 percent of the total weight lost. The range is wide because trials differ in population, dose and how body composition was measured. For tirzepatide (Mounjaro, Zepbound), the SURMOUNT-1 DXA substudy measured about 26 percent.
 
 **Q:** Do Wegovy, Mounjaro and Zepbound cause muscle loss too?
 
@@ -5282,7 +5280,7 @@ A four-society advisory on nutrition during GLP-1 therapy cites about 1.2 to 1.6
 
 ## Record a strength baseline
 
-The scale cannot tell fat from muscle, so take a number that can. The European sarcopenia consensus measures muscle strength with grip strength or a five-times chair stand. [2] Take both in your first week, before the weight starts moving, and write them down with the date. The muscle strength check compares them with the clinical cut-offs and, next month, shows the change. The lean body mass calculator gives an estimate of the lean mass you are protecting.
+The scale cannot tell fat from muscle, so take a number that can. The European sarcopenia consensus measures muscle strength with grip strength or a five-times chair stand. [2] Take both in your first week, before the weight starts moving, and write them down with the date. The muscle strength check compares them with the clinical cut-offs and, next month, shows the change.
 
 ## Start resistance training
 
@@ -5339,37 +5337,37 @@ A 2026 trial tested it. Here is what it found and what it leaves open.
 
 ## The short answer
 
-Yes, for strength, in one trial. Over 40 weeks, people who took tirzepatide and lifted three times a week could lift more at the end than at the start. People who took tirzepatide alone could lift less. Both groups lost about 22 kg. [1]
+Yes, for strength, in one trial. Over 40 weeks, people who took tirzepatide and lifted three times a week could lift more at the end than at the start. People who took tirzepatide alone could lift less. Both groups lost about 22 kg. This has not been shown for semaglutide or for our home sessions. [1]
 
 ## What the trial did
 
-The trial included 120 adults with overweight or obesity. All of them took tirzepatide for 40 weeks. Half were randomly assigned to lift three times a week as well. They attended 91 percent of their lifting sessions. [1]
+The trial included 120 adults with overweight or obesity. All of them took tirzepatide for 40 weeks. Half were randomly assigned to lift three times a week as well. The other half kept up their usual activity. They attended 91 percent of their lifting sessions. [1]
 
 ## What happened to strength
 
 ### Bench press
 
-Medicine only−4.09 kgMedicine and lifting+4.68 kg
+Medicine and usual activity−4.09 kgMedicine and lifting+4.68 kg
 
 ### Lat pulldown
 
-Medicine only−4.42 kgMedicine and lifting+8.58 kg
+Medicine and usual activity−4.42 kgMedicine and lifting+8.58 kg
 
 ### Knee extension
 
-Medicine only−4.42 kgMedicine and lifting+5.88 kg
+Medicine and usual activity−4.42 kgMedicine and lifting+5.88 kg
 
 The bars show the average change in the most weight people could lift. [1]
 
 ## What happened to weight, fat and lean tissue
 
-| Average change | Medicine only | Medicine and lifting |
+| Average change | Medicine and usual activity | Medicine and lifting |
 | --- | --- | --- |
 | Body weight | −22.61 kg | −22.28 kg |
 | Fat | −17.19 kg | −17.98 kg |
 | Lean soft tissue | −4.67 kg | −3.57 kg |
 
-The lifting group kept about 1.1 kg more lean tissue (95 percent confidence interval 0.43 to 1.75 kg). It still lost some. Lean soft tissue also includes water and organs, so it is a rough measure of muscle. [1]
+The lifting group kept about 1.1 kg more lean tissue (95 percent confidence interval 0.43 to 1.75 kg). It still lost some. Lean soft tissue also includes water and organs, so the trial cannot say exactly how muscle changed. [1]
 
 ## What it cannot tell you
 
@@ -5393,7 +5391,7 @@ No. Both groups lost about 22 kg, so the difference in body weight was small.
 
 **Q:** Did the lifting group gain muscle?
 
-On average, no. They lost less lean soft tissue than the other group, but they still lost some.
+The trial cannot say exactly. It measured lean soft tissue, which includes muscle, water and organs. The lifting group lost less of it than the other group, but still lost some.
 
 **Q:** Do I have to lift three times a week?
 
@@ -5402,124 +5400,6 @@ The trial tested three. It cannot say how two would compare.
 ## References
 
 - Green DJ, et al. Resistance exercise to attenuate lean mass loss during tirzepatide therapy for obesity: a randomized controlled trial. Nature Medicine. 2026. doi.org/10.1038/s41591-026-04752-5
-
----
-
-# Lean body mass calculator
-
-URL: https://liftwhileyoulose.com/lean-body-mass-calculator/
-
-Free tool
-
-Your estimated lean mass from height and weight, and how much of it a GLP-1 weight loss could take, with and without enough protein and resistance training.
-
-Short answer. Lean body mass is everything that is not fat: muscle, bone, organs and water. Two standard equations estimate it from height, weight and sex. [1,2] On a GLP-1, anywhere from about 15 percent to 40 to 60 percent of the weight lost is lean mass, depending on the study, so the size of the loss and the plan behind it decide how much of your lean mass goes with it. [3]
-
-An estimate from height and weight, not a measurement. The equations can misjudge lean mass at a high body mass index. A DEXA scan measures it. This gives no medical advice.
-
-Estimated lean body mass Implied body fat weight minus lean mass Weight to lose
-
-## How much of your lean mass the loss could take
-
-Without enough protein or training With 1.6 g/kg protein and resistance training Without With a plan
-
-Each bar is your current lean mass. The filled part is what the loss could take; the lighter part is the range.
-
-## How this is calculated
-
-Lean body mass. The calculator averages two published equations and shows both as a range. Boer (1984): for men, 0.407 × weight(kg) + 0.267 × height(cm) − 19.2; for women, 0.252 × weight + 0.473 × height − 48.3. [1] Hume (1966): for men, 0.32810 × weight + 0.33929 × height − 29.5336; for women, 0.29569 × weight + 0.41813 × height − 43.2933. [2]
-
-The GLP-1 loss. Reviews of the trial data put lean mass at anywhere from about 15 percent to 40 to 60 percent of the weight lost on a GLP-1, depending on the study, and the SURMOUNT-1 body-composition substudy measured about a quarter for tirzepatide. [3] The "without" figure uses the model's high end, 40 percent, scaled for the medication; some studies report more. The "with a plan" range applies a resistance-training effect measured in older adults dieting without a GLP-1 (an extrapolation), up to the low end reported in GLP-1 trials. [4] These are the same numbers the muscle loss calculator uses.
-
-## Honest limits
-
-Three limits apply. First, both equations were developed largely in people without obesity, and estimates at a high body mass index are less reliable. Second, lean mass includes water, organs and bone, so not all lean loss is muscle. Third, the GLP-1 shares are population averages from trials, not a prediction for one person. If the number matters to a decision, a DEXA or InBody scan measures it.
-
-## Frequently asked
-
-**Q:** How do you calculate lean body mass?
-
-Without a scan, lean body mass is estimated from height, weight and sex with published equations. This calculator averages two of them, Boer (1984) and Hume (1966), and shows both. A DEXA scan measures it directly.
-
-**Q:** How much lean mass do people lose on a GLP-1?
-
-Reviews of the trial data put lean mass at anywhere from about 15 percent to 40 to 60 percent of the weight lost on a GLP-1, depending on the study, and about a quarter in the SURMOUNT-1 tirzepatide substudy. Protein and resistance training are the two levers with evidence for moving it toward the low end.
-
-**Q:** Is the lean body mass estimate accurate if I have obesity?
-
-Less so. Height-and-weight equations were built mostly in people without obesity and can misjudge lean mass at a high body mass index. Treat the number as a starting estimate and use a DEXA or bioimpedance scan if you need a measurement.
-
-## References
-
-- Boer P. Estimated lean body mass as an index for normalization of body fluid volumes in humans. American Journal of Physiology. 1984;247(4 Pt 2):F632–F636. pubmed.ncbi.nlm.nih.gov/6496691
-
-- Hume R. Prediction of lean body mass from height and weight. Journal of Clinical Pathology. 1966;19(4):389–391. pubmed.ncbi.nlm.nih.gov/5929341
-
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
-
-- Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
-
----
-
-# GLP-1 muscle loss calculator
-
-URL: https://liftwhileyoulose.com/muscle-loss-calculator/
-
-Free tool
-
-The share of your weight loss that is likely lean mass, with versus without enough protein and training. An illustrative projection from published ranges, not a measurement or a diagnosis.
-
-Illustrative projection, not a measurement or a diagnosis. It is built from published group averages, your body can differ, and it gives no medical or dosing advice. Confirm your plan with your clinician.
-
-Example person: 210 lb, goal 170 lb, semaglutide, protein around 1.0 to 1.3 g/kg, 1 to 2 training days a week. Change any field above to use your own numbers.
-
-Estimated share of your loss that is lean mass, at your current protein and training habits (a range, because the best-case figure is extrapolated, see below) Without countermeasures (low protein, no training). The model's high end, 40%. Some studies report 40 to 60%. With countermeasures (1.6+ g/kg, 3+ training days). Best case, from trials in non-GLP-1 populations: the low end is extrapolated from older adults dieting without a GLP-1; the high end is about 15 percent, the low end of what GLP-1 trials report. Not measured in GLP-1 users who train.
-
-If you lose — to reach your goal, the approximate lean mass at risk is:
-
-Without countermeasures At your current habits With countermeasures Without Your habits With
-
-Each bar is the whole loss. The filled part is the lean mass in it; the lighter part is the range.
-
-## How this is estimated (and the research behind it)
-
-Lean mass, not only muscle. The research measures lean mass: everything that is not fat. That is mostly muscle, but it also includes water and organs. This page says lean mass when it means the measured figure and muscle when it means the everyday idea.
-
-The baseline share. Reviews of the trial data put lean mass at anywhere from about 15 percent to 40 to 60 percent of the weight lost on a GLP-1 medication. [1] Within that spread, the medication matters. The estimator uses a baseline of about 33 percent for semaglutide and other GLP-1s, and about 26 percent for tirzepatide, the value measured in the DXA substudy of the SURMOUNT-1 trial. [1,2]
-
-Why two scenarios. The share of loss that is muscle is not fixed. Without enough protein and without resistance training, the estimate sits at the model's high end, 40 percent for semaglutide. Some studies report more, up to 60 percent. [1] With both in place, it moves toward the low end. The size of that shift comes from a meta-analysis of older adults with obesity on caloric restriction, not GLP-1 users, where resistance training offset about 93.5 percent of the lean mass that dieting alone would cost. [3] Applying 93.5 percent to a GLP-1 baseline gives about 2 percent, which is an extrapolation, so the best case is shown as a range: that 2 percent floor up to 15 percent, the low end of the lean-mass shares reported in GLP-1 trials. [1] No trial has measured the 2 percent figure in people taking a GLP-1.
-
-Your current-habits estimate. The headline range scales between those scenarios using your reported protein habit and resistance training. The two calculators on this site use the same shared numbers for the no-plan case. Protein and training both count, with training weighted as the primary driver because the offset in the research is a training effect. Protein enables it: benefit to fat-free mass leveled off near 1.6 g/kg of body weight, which is the target used here for the high-protein setting. [4]
-
-Lean mass at risk. If you enter a goal weight, the tool multiplies each scenario's lean-mass share by the total weight you plan to lose, giving an approximate range of lean mass at stake. This is a projection from population ranges, not a prediction of your specific outcome.
-
-## Honest limits
-
-Every number here is an estimate assembled from group averages. The published range, from about 15 percent to 40 to 60 percent, is wide because trials differ in population, dose, and how body composition was measured, and DXA itself carries error. The 93.5 percent offset is a single meta-analytic figure from people who were not taking a GLP-1, and it will not hold identically for every person or program. Your genetics, training quality, sleep, and starting body composition all move the real result. Treat this as a framework for a conversation with your clinician, not a measurement, a prediction, or medical advice.
-
-## Frequently asked
-
-**Q:** How much of GLP-1 weight loss is muscle?
-
-Reviews of the trial data put lean mass at anywhere from about 15 percent to 40 to 60 percent of the weight lost on a GLP-1 medication (Neeland 2024). The DXA substudy of the SURMOUNT-1 tirzepatide trial measured lean mass at about 26 percent of total loss. The exact share depends on the medication, your protein intake, and whether you do resistance training.
-
-**Q:** How does this estimator work?
-
-It starts from a published baseline share of lean mass for your medication (about 33 percent for semaglutide and other GLP-1s, about 26 percent for tirzepatide from the SURMOUNT-1 DXA substudy), then shifts the estimate toward the low or high end of the published range based on your protein habit and resistance training. The shift uses the finding that resistance training offset about 93.5 percent of the lean mass that dieting alone would cost (Sardeli 2018). It is an illustrative projection from population ranges, not a measurement of your body.
-
-**Q:** Can I lower how much muscle I lose?
-
-The evidence points to two levers. Eat enough protein: 1.2 to 1.6 g/kg of body weight a day, the range a four-society GLP-1 advisory cites (Mozaffarian 2025); benefit to fat-free mass leveled off near 1.6 g/kg in lean-mass research (Morton 2018). And do resistance training, which in a meta-analysis offset about 93.5 percent of the lean mass that caloric restriction alone would cost (Sardeli 2018). Together they move the estimate toward the low end of the range.
-
-## References
-
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
-
-- SURMOUNT-1 DXA substudy: body composition change with tirzepatide, reported at roughly 26 percent of total weight loss as lean mass. Summarized in Neeland IJ, et al. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
-
-- Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
-
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 ---
 
@@ -5539,8 +5419,8 @@ In two large trials, people who stopped their medicine regained weight on averag
 | Trial | What people did | What happened over the next year |
 | --- | --- | --- |
 | STEP 1 extension, semaglutide [1] | Stopped the medicine and the lifestyle program after 68 weeks | Average weight loss went from 17.3 percent to 5.6 percent. They regained about two thirds of what they had lost. |
-| SURMOUNT-4, tirzepatide [2] | Switched to placebo after 36 weeks | Regained 14.0 percent of their body weight. 16.6 percent of them kept at least 80 percent of their loss. |
-| SURMOUNT-4, tirzepatide [2] | Stayed on the medicine | Lost another 5.5 percent of their body weight |
+| SURMOUNT-4, tirzepatide [2] | Switched to placebo after 36 weeks | Weighed 14.0 percent more than at week 36, on average. 16.6 percent of them kept at least 80 percent of their loss. |
+| SURMOUNT-4, tirzepatide [2] | Stayed on the medicine | Weighed 5.5 percent less than at week 36, on average |
 
 ## Why the calculator is gone
 
@@ -5552,7 +5432,7 @@ This page used to draw a personal regain curve, with a second line for people wh
 
 - Write down your chair stand and push-up counts now, so you can see a change in strength later.
 
-- Keep training. Lifting helps strength at any weight, even though nobody has tested its effect on regain here.
+- Keep training. Lifting can make you stronger. Neither trial tested whether it changes how much weight comes back.
 
 For more, read what we know about muscle after stopping.
 
@@ -5560,7 +5440,7 @@ For more, read what we know about muscle after stopping.
 
 **Q:** How much weight do people regain after stopping a GLP-1?
 
-In the STEP 1 extension, people regained about two thirds of the weight they had lost within a year of stopping semaglutide. In SURMOUNT-4, people switched from tirzepatide to placebo regained 14.0 percent of their body weight over a year.
+In the STEP 1 extension, people regained about two thirds of the weight they had lost within a year of stopping semaglutide. In SURMOUNT-4, people switched from tirzepatide to placebo weighed 14.0 percent more a year later than when they switched.
 
 **Q:** Does lifting prevent weight regain?
 
@@ -5580,7 +5460,9 @@ URL: https://liftwhileyoulose.com/protein-calculator/
 
 Free tool
 
-A protein calculator for Ozempic, Wegovy, Mounjaro and Zepbound: your daily protein target and per-meal grams, your calorie target and macros, plus a projection of how much muscle you keep with versus without enough protein and training. Built on published equations, not guesses.
+See the daily protein range researchers have proposed for people losing weight, split across your meals, with an estimate of your calories.
+
+The range uses your actual weight, so it can be too high if you carry a lot of extra weight. The same paper offers 80 to 120 g a day as a simpler option.
 
 Population-based estimates, not medical advice. It gives no medical or dosing advice. Confirm calorie and protein targets with your clinician, especially the calorie floor and, with kidney disease, protein. The protein range uses your actual weight, which can overestimate what a heavier person needs. The same four-society paper offers 80 to 120 g a day as a simpler option.
 
@@ -5590,15 +5472,9 @@ BMR (at rest) TDEE (maintenance) Calorie target Daily deficit Protein / day Prot
 
 ## Macros at your calorie target
 
-Protein (1.6 g/kg) Fat 25% of calories Carbohydrate Fiber 14 g per 1,000 kcal
+Protein (1.2 g/kg) Fat 25% of calories Carbohydrate Fiber 14 g per 1,000 kcal
 
-Lean-mass studies used more, . That range is from research in people doing resistance training, not a GLP-1 target. The target is scaled to total body weight, so it can run high if you carry a lot of fat mass. People with kidney disease should ask a clinician before raising protein.
-
-## Where your weight loss comes from
-
-Total loss is similar either way. What changes is how much of it is muscle.
-
-Total weight lost Lean mass lost, without enough protein + training (40% of loss) Lean mass lost, with enough protein + training (best case, shaded range, 2 to 15% of loss; extrapolated from non-GLP-1 trials)
+If you have kidney disease, ask your clinician for your number first.
 
 ## Small-appetite meal plan
 
@@ -5615,8 +5491,6 @@ Tactics for low-appetite days
 
 - Front-load protein earlier in the day, when appetite is usually highest.
 
-- Time your largest protein meal away from the peak side-effect window after a dose.
-
 ## How this is calculated (and the research behind it)
 
 Resting metabolism (BMR). The calculator uses the Mifflin-St Jeor equation, the predictive equation validated as most accurate for healthy adults. [1] For women it is 10 × weight(kg) + 6.25 × height(cm) − 5 × age − 161; for men the last term is + 5.
@@ -5625,17 +5499,17 @@ Total burn (TDEE). BMR is multiplied by a physical-activity factor (1.2 sedentar
 
 Weight-loss trajectory. The pace-to-deficit conversion uses the classic estimate that about 7,700 kcal equals one kilogram of body weight (3,500 kcal per pound). [3] This is a first approximation. Real loss slows over time as metabolism adapts, so a dynamic model predicts less than a straight line at the far end. [4] Treat the timeline as a planning estimate, not a promise.
 
-Protein target. The target is 1.2 to 1.6 g/kg a day, the protein goal in the 2025–2030 Dietary Guidelines for Americans [5] and the range a GLP-1 advisory from four medical societies uses. The calculator shows 1.6 to 2.2 g/kg beside it as the range used in lean-mass studies, where benefit to fat-free mass leveled off near 1.6 g/kg. [6] The macro row uses 1.6 g/kg, the top of the target. People with kidney disease should ask a clinician before raising protein. The target is split across your chosen number of meals because distribution matters more than any single dose. [7]
+Protein target. The target is 1.2 to 1.6 g/kg a day, the protein goal in the 2025–2030 Dietary Guidelines for Americans [5] and the range a GLP-1 advisory from four medical societies uses. In a review of training studies, the benefit to fat-free mass leveled off near 1.6 g/kg. [6] The macro row uses 1.2 g/kg, the low end. People with kidney disease should ask a clinician before raising protein. The target is split across your chosen number of meals because distribution matters more than any single dose. [7]
 
-Macros and fiber. The macro row sets protein at 1.6 g/kg, fat at 25 percent of the calorie target (inside the 20 to 35 percent range the National Academies give for adults), and carbohydrate as what remains. [8] Fiber is 14 g per 1,000 calories, the Dietary Guidelines figure. [9] Fiber matters on a GLP-1 because constipation is one of the most common side effects. Raise it gradually and with fluids, since a sudden jump can worsen bloating.
+Macros and fiber. The macro row sets protein at 1.2 g/kg, fat at 25 percent of the calorie target (inside the 20 to 35 percent range the National Academies give for adults), and carbohydrate as what remains. [8] Fiber is 14 g per 1,000 calories, the Dietary Guidelines figure. [9] Fiber matters on a GLP-1 because constipation is one of the most common side effects. Raise it gradually and with fluids, since a sudden jump can worsen bloating.
 
-Meal timing on a small appetite. The same distribution logic is why the meal planner lets you spread the target across three to five meals: dividing protein into moderate servings through the day supports muscle better than concentrating it in one or two large meals, which is hard to eat anyway when a GLP-1 has cut your hunger. [7] On low-appetite days, eat protein first, front-load it earlier when hunger is highest, use liquid sources like a shake or Greek yogurt, and keep the biggest meal away from the peak side-effect window after a dose.
+Meal timing on a small appetite. The same distribution logic is why the meal planner lets you spread the target across three to five meals: dividing protein into moderate servings through the day supports muscle better than concentrating it in one or two large meals, which is hard to eat anyway when a GLP-1 has cut your hunger. [7] On low-appetite days, eat protein first, front-load it earlier when hunger is highest, use liquid sources like a shake or Greek yogurt.
 
-The two muscle lines. Reviews of the trial data put lean mass at anywhere from about 15 percent to 40 to 60 percent of the weight lost on a GLP-1. [10] The dashed red line models 40 percent, the model's high end without countermeasures. Some studies report more, up to 60 percent. The green band models the outcome with adequate protein and resistance training. Its lower edge, about 2 percent, applies the finding that resistance training offset about 93.5 percent of the lean mass that caloric restriction alone would cost [11]; that result comes from older adults with obesity who were not taking a GLP-1, so it is an extrapolation. Its upper edge, 15 percent, is the lowest lean-mass share reported in GLP-1 trials. The muscle-loss calculator uses the same numbers. These are illustrative projections from published ranges, not a measurement of your body.
+What this page no longer estimates. It used to draw how much muscle you would keep with and without a plan. No trial supports a personal forecast, so we removed it. Reviews put lean mass at anywhere from about 15 percent to 40 to 60 percent of the weight lost on a GLP-1, depending on the study. [10] In the 2026 tirzepatide lifting trial, lean soft tissue was about 21 percent of the average weight lost on the medicine with usual activity (4.67 of 22.61 kg), and about 16 percent with lifting three times a week (3.57 of 22.28 kg). [11]
 
 ## Honest limits
 
-Every number here is an estimate. Predictive BMR equations carry error at the individual level, the 7,700 kcal rule overstates loss over months, and the muscle split is modeled from population ranges rather than a scan of you. A target scaled to total body weight is a starting point, not a prescription, and it can overestimate protein for people carrying more fat mass. For reference, the 2013 adult obesity guideline suggests 1,200 to 1,500 kcal a day for women and 1,500 to 1,800 for men, or a 500 to 750 kcal daily deficit. [12] Use this as a framework, and confirm the specifics with your clinician, especially the calorie floor while on a GLP-1.
+Every number here is an estimate. Predictive BMR equations carry error at the individual level, the 7,700 kcal rule overstates loss over months. A target scaled to total body weight is a starting point, not a prescription, and it can overestimate protein for people carrying more fat mass. For reference, the 2013 adult obesity guideline suggests 1,200 to 1,500 kcal a day for women and 1,500 to 1,800 for men, or a 500 to 750 kcal daily deficit. [12] Use this as a framework, and confirm the specifics with your clinician, especially the calorie floor while on a GLP-1.
 
 ## Frequently asked
 
@@ -5669,11 +5543,7 @@ Yes. Choose your sex first: the Mifflin-St Jeor equation uses a different consta
 
 **Q:** How should I time meals when a GLP-1 has killed my appetite?
 
-Spread your daily protein across three to five smaller meals rather than one or two large ones, because distributing protein through the day supports muscle better than loading it into a single meal. On a small appetite, eat protein first before other foods, front-load it earlier in the day when hunger is highest, lean on liquid sources like a shake or Greek yogurt on nausea days, and keep your largest meal away from the peak side-effect window after a dose. The calculator's meal planner shows the per-meal grams for the number of meals you choose.
-
-**Q:** Why does the chart show a line and a band?
-
-Total weight loss is driven by the calorie deficit and is similar either way. What changes is the composition. Without enough protein and resistance training, a large share of the weight lost is lean mass (studies put it at anywhere from about 15 percent to 40 to 60 percent of GLP-1 weight loss). With adequate protein and resistance training, much of that is spared: a meta-analysis of older adults who were not on a GLP-1 found resistance training offset roughly 93.5 percent of the lean mass that dieting alone would cost, so the best case is shown as a range, not a single point. The red line and green band make that difference visible.
+Spread your daily protein across three to five smaller meals rather than one or two large ones, because distributing protein through the day supports muscle better than loading it into a single meal. On a small appetite, eat protein first before other foods, front-load it earlier in the day when hunger is highest, lean on liquid sources like a shake or Greek yogurt on nausea days. The calculator's meal planner shows the per-meal grams for the number of meals you choose.
 
 ## References
 
@@ -5697,7 +5567,7 @@ Total weight loss is driven by the calorie deficit and is similar either way. Wh
 
 - Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
-- Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
+- Green DJ, et al. Resistance exercise to attenuate lean mass loss during tirzepatide therapy for obesity: a randomized controlled trial. Nature Medicine. 2026. doi.org/10.1038/s41591-026-04752-5
 
 - Jensen MD, Ryan DH, Apovian CM, et al. 2013 AHA/ACC/TOS guideline for the management of overweight and obesity in adults. Circulation. 2014;129(25 Suppl 2):S102–S138. doi:10.1161/01.cir.0000437739.71477.ee
 
@@ -5787,7 +5657,7 @@ URL: https://liftwhileyoulose.com/weight-loss-calculator/
 
 Free tool
 
-See what the average person lost on Wegovy, Ozempic, Zepbound, Mounjaro or Foundayo in the main trials, applied to your weight. Then see how much of that loss may be muscle, and what changes it.
+See what the average person lost on Wegovy, Ozempic, Zepbound, Mounjaro or Foundayo in the main trials, applied to your weight.
 
 Short answer. In the main trials, the average adult without diabetes lost 14.9% of body weight on Wegovy over 68 weeks and 15.0 to 20.9% on Zepbound or Mounjaro over 72 weeks. [1,2] People with type 2 diabetes lost less (7.0 to 9.6%). [3] Studies put anywhere from about 15% to 40 to 60% of that loss as lean mass, and protein plus resistance training push it toward the low end. [4]
 
@@ -5795,11 +5665,11 @@ A trial average, not a prediction. Individual results in every trial ranged wide
 
 Weight at the trial's end if you matched its average (, source) Average loss applied to your weight What the placebo group lost with the same diet and activity advice
 
-## How much of that could be muscle
+## How much of that could be lean mass
 
-Lean mass lost without enough protein or resistance training (high end of the published range) With 1.6 g/kg protein and 3+ training days a week (best-case range, partly extrapolated)
+We do not estimate this for you, because no trial supports a personal number. In the 2026 tirzepatide lifting trial, lean soft tissue was about 21 percent of the average weight lost on the medicine with usual activity (4.67 of 22.61 kg), and about 16 percent with lifting three times a week (3.57 of 22.28 kg).
 
-Run your own protein and training habits through the muscle loss calculator, or get your daily targets from the calorie, protein and macro calculator.
+Get your daily range from the protein calculator.
 
 ## Every option side by side
 
@@ -5811,7 +5681,7 @@ The calculator applies one number to your weight: the average percent change in 
 
 The placebo figure matters as much as the drug figure. Every arm in these trials, placebo included, received diet and physical activity counseling. Therefore the gap between the two numbers is the drug's effect, and the placebo number is what the lifestyle advice alone produced.
 
-The muscle estimate uses the same model as the site's other calculators. Reviews of the trial data put lean mass (everything that is not fat, mostly muscle plus water and organs) at anywhere from about 15% to 40 to 60% of GLP-1 weight loss, depending on the study. [4] The tirzepatide baseline is 26%, the share measured in the SURMOUNT-1 body-composition substudy. [4] The best case applies a resistance-training effect measured in older adults who were dieting without a GLP-1, so it is shown as a range rather than a single number. [7]
+Reviews of the trial data put lean mass (muscle plus water and organs) at anywhere from about 15% to 40 to 60% of GLP-1 weight loss, depending on the study. [4] The page used to split your own loss into fat and lean mass. We removed that because no trial supports a personal forecast. The lifting trial figures above come from one study of 120 adults. [7]
 
 ## Honest limits
 
@@ -5857,7 +5727,7 @@ Reviews of the trial data put lean mass at anywhere from about 15% to 40 to 60% 
 
 - Wharton S, Freitas P, Hjelmesæth J, et al. Once-weekly semaglutide 7.2 mg in adults with obesity (STEP UP): a randomised, controlled, phase 3b trial. Lancet Diabetes & Endocrinology. 2025;13(11):949–963. doi.org/10.1016/S2213-8587(25)00226-8
 
-- Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
+- Green DJ, et al. Resistance exercise to attenuate lean mass loss during tirzepatide therapy for obesity: a randomized controlled trial. Nature Medicine. 2026. doi.org/10.1038/s41591-026-04752-5
 
 - Wilding JPH, et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: the STEP 1 trial extension. Diabetes, Obesity & Metabolism. 2022. doi.org/10.1111/dom.14725
 

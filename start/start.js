@@ -48,7 +48,7 @@
     $("blocked").hidden = !S.isBlocked();
     var last = d.sessions[d.sessions.length - 1];
     $("last").textContent = last ? "Last session: " + nice(last.d) + "." : "";
-    $("ok").checked = d.ok; gate();
+    $("ok").checked = false; gate();   // asked again on every visit: the box is about today
     var c = d.counts, out = $("trend"); out.textContent = "";
     c.slice(-6).forEach(function (r) {
       var tr = document.createElement("tr");
@@ -62,11 +62,11 @@
     if (c.length > 1) {
       var a = c[c.length - 2], b = c[c.length - 1], down = ["chair", "push"].filter(function (k) { return a[k] !== null && b[k] !== null && b[k] < a[k]; }).length;
       msg = down === 0 ? "Neither count fell since last time. Keep going." :
-        "A count is lower than last time. One low day is common after bad sleep, little food or a sick week. Repeat it in a week with the same chair and the same distance from the wall. If it is lower again, tell your prescriber.";
+        "A count is lower than last time. One low day is common after bad sleep, little food or a sick week. Repeat it in a week with the same chair and the same distance from the wall. If everyday things such as stairs are getting harder too, tell your prescriber.";
     }
     $("trend-say").textContent = msg;
   }
-  function gate() { var on = $("ok").checked; $("gate-note").hidden = on; ["go-full", "go-short", "go-count"].forEach(function (i) { $(i).disabled = !on; }); if (!on) { $("session").hidden = true; $("count-form").hidden = true; } }
+  function gate() { var on = $("ok").checked; $("gate-note").hidden = on; ["go-full", "go-short", "go-count", "timer"].forEach(function (i) { $(i).disabled = !on; }); if (!on) { $("session").hidden = true; $("count-form").hidden = true; } }
 
   $("ok").addEventListener("change", function () { var d = S.load(); d.ok = this.checked; S.save(d); gate(); });
   $("go-full").addEventListener("click", function () { choose("full"); });

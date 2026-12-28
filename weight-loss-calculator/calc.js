@@ -6,7 +6,6 @@
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   var form = $("calc"); if (!form) return;
-  var M = window.MOG_MODEL; if (!M) return;
 
   // Mean percent change in body weight in the treatment arm, from each trial's
   // primary publication. `ref` is the trial's number in the page's reference
@@ -64,14 +63,6 @@
     return out.join("");
   }
 
-  // Stacked bar: the loss split into lean mass and fat.
-  function splitBar(leanShare, title) {
-    return '<div style="margin-top:12px"><p class="calc-l" style="margin:0 0 6px">' + title + '</p>' +
-      '<div style="display:flex;height:22px;border-radius:6px;overflow:hidden;border:1px solid var(--line)" aria-hidden="true">' +
-      '<span style="width:' + (leanShare * 100).toFixed(1) + '%;background:#b7791f"></span>' +
-      '<span style="flex:1;background:var(--accent);opacity:.55"></span></div></div>';
-  }
-
   function run() {
     var w = parseFloat($("weight").value), unit = $("weightUnit").value, key = $("scenario").value;
     var s = SCENARIOS[key];
@@ -80,17 +71,11 @@
     clearError();
 
     var loss = w * s.pct / 100, endW = w - loss, placeboLoss = w * s.placebo / 100;
-    var noPlan = M.noPlan(s.med), plan = M.plan(s.med);
 
     $("endWeight").textContent = fmt(endW, unit);
     $("lossAmt").textContent = fmt(loss, unit) + " (−" + s.pct.toFixed(1) + "%)";
     $("placeboAmt").textContent = fmt(placeboLoss, unit) + " (−" + s.placebo.toFixed(1) + "%)";
     $("trialNote").textContent = s.trial + ", " + s.weeks + " weeks";
-    $("leanNoPlan").textContent = fmt(loss * noPlan, unit) + " (" + pct(noPlan) + " of the loss)";
-    $("leanPlan").textContent = fmt(loss * plan[0], unit) + " to " + fmt(loss * plan[1], unit) + " (" + pctRange(plan[0], plan[1]) + ")";
-    $("splits").innerHTML =
-      splitBar(noPlan, "Without protein and training (amber is lean mass, green is fat)") +
-      splitBar(plan[1], "With both, upper end of the best case");
     $("chart").innerHTML = chart(key);
     $("refLink").setAttribute("href", "#ref-" + s.ref);
     $("out").hidden = false;
