@@ -2593,7 +2593,7 @@ Every paper we track is in the weekly research roundups.
 
 - Aronne LJ, Sattar N, Horn DB, et al. Continued treatment with tirzepatide for maintenance of weight reduction in adults with obesity: the SURMOUNT-4 randomized clinical trial. JAMA. 2024;331(1):38–48. doi.org/10.1001/jama.2023.24945
 
-- Trends in 1-year persistence and adherence among initiators of high-potency, weight loss-indicated glucagon-like peptide 1 receptor agonists. 2024. pmc.ncbi.nlm.nih.gov/articles/PMC12948759
+- Marshall LZ, et al. Trends in 1-year persistence and adherence among initiators of high-potency, weight loss-indicated glucagon-like peptide 1 receptor agonists. Journal of Managed Care & Specialty Pharmacy. 2026. pmc.ncbi.nlm.nih.gov/articles/PMC12948759
 
 - Davies M, et al. Semaglutide 2.4 mg once a week in adults with overweight or obesity, and type 2 diabetes (STEP 2). The Lancet. 2021;397:971–984. doi.org/10.1016/S0140-6736(21)00213-0
 
@@ -2897,7 +2897,7 @@ Every paper we track is in the weekly research roundups.
 
 - Wilding JPH, et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: the STEP 1 trial extension. Diabetes, Obesity & Metabolism. 2022. pmc.ncbi.nlm.nih.gov/articles/PMC9542252
 
-- Trends in 1-year persistence and adherence among initiators of high-potency, weight loss-indicated glucagon-like peptide 1 receptor agonists. 2024. pmc.ncbi.nlm.nih.gov/articles/PMC12948759
+- Marshall LZ, et al. Trends in 1-year persistence and adherence among initiators of high-potency, weight loss-indicated glucagon-like peptide 1 receptor agonists. Journal of Managed Care & Specialty Pharmacy. 2026. pmc.ncbi.nlm.nih.gov/articles/PMC12948759
 
 - Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
@@ -3825,7 +3825,7 @@ Weight usually comes back: about two thirds of the weight lost returned within a
 
 - Yi Y, Baek JY, Lee E, Jung HW, Jang IY. A comparative study of high-frequency bioelectrical impedance analysis and dual-energy X-ray absorptiometry for estimating body composition. Life (Basel). 2022;12(7):994. pmc.ncbi.nlm.nih.gov/articles/PMC9323664
 
-- Trends in 1-year persistence and adherence among initiators of high-potency, weight loss-indicated glucagon-like peptide 1 receptor agonists. 2024. pmc.ncbi.nlm.nih.gov/articles/PMC12948759
+- Marshall LZ, et al. Trends in 1-year persistence and adherence among initiators of high-potency, weight loss-indicated glucagon-like peptide 1 receptor agonists. Journal of Managed Care & Specialty Pharmacy. 2026. pmc.ncbi.nlm.nih.gov/articles/PMC12948759
 
 - Wilding JPH, et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: the STEP 1 trial extension. Diabetes, Obesity & Metabolism. 2022. pmc.ncbi.nlm.nih.gov/articles/PMC9542252
 
