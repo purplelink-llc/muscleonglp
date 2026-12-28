@@ -101,12 +101,20 @@ def main():
     # Every Buy button states its price (checkout.js shows it on the confirm
     # click), and that price must be the product's displayPrice in products.mjs.
     prod_src = Path("netlify/functions/lib/products.mjs").read_text(encoding="utf-8")
-    display = dict(re.findall(r'"([a-z0-9-]+)": \{\n\s*displayPrice: (\d+)', prod_src))
+    display = dict(re.findall(r'"([a-z0-9-]+)": \{\n(?:\s*(?:sold|free): true,\n)?\s*displayPrice: (\d+)', prod_src))
+    blocks = re.findall(r'\n  "([a-z0-9-]+)": \{\n(.*?)\n  \},', prod_src, re.S)
+    sold = {k for k, b in blocks if "sold: true" in b}
+    free = {k for k, b in blocks if "free: true" in b}
     for f, s in sorted(pages.items()):
+        for k in re.findall(r"download\?free=([a-z0-9-]*)", s):
+            if k not in free:
+                errors.append(f"{f}: free link for {k}, which products.mjs does not mark as free")
         for tag in re.findall(r"<button[^>]*\bdata-checkout\b[^>]*>", s):
             pm = re.search(r'data-product="([^"]+)"', tag)
-            prod = pm.group(1) if pm else "muscleonglp-guide"
+            prod = pm.group(1) if pm else "complete-pack"
             dp = re.search(r'data-price="(\d+)"', tag)
+            if prod not in sold:
+                errors.append(f"{f}: Buy button for {prod}, which products.mjs does not mark as sold")
             if not dp:
                 errors.append(f"{f}: Buy button for {prod} has no data-price")
             elif display.get(prod) != dp.group(1):

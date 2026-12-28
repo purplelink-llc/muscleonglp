@@ -3,6 +3,9 @@
  *
  * GET /.netlify/functions/download?session_id=cs_live_…
  *
+ * GET /.netlify/functions/download?free=creatine-glp1 streams a file marked `free`
+ * in lib/products.mjs to anyone. Everything below is about the paid ones.
+ *
  * This is the ONLY way to obtain a purchased PDF. The files are not part of
  * the deployed site at all: they live in the `guide-files` Netlify Blobs
  * store, so no public URL for them exists. Before streaming one we require
@@ -70,6 +73,32 @@ export default async function handler(request) {
         "Content-Length": String(mbytes.length),
         "Cache-Control": "private, no-store",
         "X-Content-Type-Options": "nosniff",
+      },
+    });
+  }
+
+  // Free guides: nothing to check except that the file is marked free.
+  const freeKey = params.get("free");
+  if (freeKey !== null) {
+    const entry = Object.hasOwn(PRODUCTS, freeKey) ? PRODUCTS[freeKey] : null;
+    if (!entry || !entry.free) return fail(404, "not_free", "No free guide has that name. See liftwhileyoulose.com/guides/.");
+    let fbytes;
+    try {
+      const blob = await getStore(FILE_STORE).get(entry.file, { type: "arrayBuffer" });
+      if (!blob) throw new Error(`missing blob ${entry.file}`);
+      fbytes = new Uint8Array(blob);
+    } catch (_) {
+      return fail(500, "file_unavailable", "The file is temporarily unavailable. Contact ben@purplelink.llc.");
+    }
+    return new Response(fbytes, {
+      status: 200,
+      headers: {
+        "Content-Type": entry.type || "application/pdf",
+        "Content-Disposition": `attachment; filename="${entry.file}"`,
+        "Content-Length": String(fbytes.length),
+        "Cache-Control": "private, no-store",
+        "X-Content-Type-Options": "nosniff",
+        "X-Robots-Tag": "noindex",
       },
     });
   }

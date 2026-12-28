@@ -2,7 +2,7 @@
  * Netlify Function — Stripe Checkout session creator (Lift While You Lose).
  *
  * POST /.netlify/functions/checkout
- *   body: { product: "muscleonglp-guide" | "protein-playbook" | ... }
+ *   body: { product: "complete-pack" }   (any entry in lib/products.mjs with `sold`)
  *
  * Reuses Purplelink's checkout.mjs pattern and the same Stripe account (per
  * the design decision to ship under Purplelink LLC — same legal entity, same
@@ -111,10 +111,17 @@ export default async function handler(request) {
   } catch (_) {
     body = {};
   }
-  const product = (body && body.product) || "muscleonglp-guide";
+  const product = (body && body.product) || "complete-pack";
   const entry = PRODUCTS[product];
   if (!entry) {
     return jsonResponse(400, { error: "unknown_product", detail: product });
+  }
+  // Retired and free guides keep their entry for past buyers, but nobody can be charged for one.
+  if (!entry.sold) {
+    return jsonResponse(410, {
+      error: "not_for_sale",
+      detail: "We no longer sell this guide. The free guides and the Complete Pack are at liftwhileyoulose.com/guides/.",
+    });
   }
 
   if (body?.accept_terms !== true) {

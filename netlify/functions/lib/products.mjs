@@ -19,6 +19,11 @@
  * Omit `bonus` for a product that shouldn't offer one (Complete Pack already
  * contains everything else here, so it gets none).
  *
+ * `sold` marks what checkout.mjs will take money for. Since 2026-12-28 that is the
+ * Complete Pack alone. `free` marks the files download.mjs gives to anyone who asks
+ * (?free=<key>). Every other entry stays so that past buyers' links keep working:
+ * never delete one, and never rename its `file`.
+ *
  * This lives in lib/ rather than beside the functions because every top-level
  * file in the functions directory is deployed as its own endpoint.
  */
@@ -42,6 +47,7 @@ export const PRODUCTS = {
   // pack was strictly worse than buying à la carte under this promo, which
   // made the "best value" badge false.
   "complete-pack": {
+    sold: true,
     displayPrice: 29, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     envKey: "STRIPE_PRICE_COMPLETE_PACK",
     successPath: "/success/complete-pack/",
@@ -64,6 +70,7 @@ export const PRODUCTS = {
     bonus: "creatine-glp1",
   },
   "creatine-glp1": {
+    free: true,
     displayPrice: 5, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     envKey: "STRIPE_PRICE_CREATINE_GLP1",
     successPath: "/success/creatine-glp1/",
@@ -73,6 +80,7 @@ export const PRODUCTS = {
     bonus: "no-gym-plan",
   },
   "no-gym-plan": {
+    free: true,
     displayPrice: 5, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     envKey: "STRIPE_PRICE_NO_GYM_PLAN",
     successPath: "/success/no-gym-plan/",
@@ -81,6 +89,7 @@ export const PRODUCTS = {
     bonus: "creatine-glp1",
   },
   "off-ramp": {
+    free: true,
     displayPrice: 5, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     envKey: "STRIPE_PRICE_OFF_RAMP",
     successPath: "/success/off-ramp/",
@@ -92,6 +101,7 @@ export const PRODUCTS = {
   // between the $29 Complete Pack and the $39 bundle. Same single-file
   // download/webhook path as every other product.
   "tracker": {
+    free: true,
     displayPrice: 9, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     envKey: "STRIPE_PRICE_TRACKER",
     successPath: "/success/tracker/",
@@ -112,6 +122,7 @@ export const PRODUCTS = {
   // week 1, charts). Priced inline (`amount`/`name`, Checkout price_data), so it
   // needs no Stripe dashboard Price. `type` is the file's MIME type for download.mjs.
   "tracker-sheet": {
+    free: true,
     displayPrice: 12, // USD shown on the site; must equal the Stripe Price (checked by _build/check_site.py)
     amount: 1200,
     name: "The Muscle-on-GLP-1 Tracker, spreadsheet edition",

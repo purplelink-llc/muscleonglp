@@ -389,6 +389,8 @@ img { max-width: 100%; display: block; }
 @media (min-width: 561px) { .guide-grid.store-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 768px) { .guide-grid.store-grid { grid-template-columns: repeat(3, 1fr); } }
 @media (min-width: 1100px) { .guide-grid.store-grid { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 1100px) { .guide-grid.store-grid.free-grid { grid-template-columns: repeat(3, 1fr); } }
+.gc-free { margin: 14px 0; }
 .bundle-math { display: grid; gap: 16px; max-width: 860px; margin: 28px auto 0; text-align: left; }
 .bm-row { display: grid; gap: 14px; padding: 22px 24px; background: #fff; border: 1px solid var(--line); border-radius: 0; }
 @media (min-width: 768px) { .bm-row { grid-template-columns: 1fr 260px; align-items: center; } }
@@ -1077,6 +1079,8 @@ footer a, .foot-col a { color: #fff; }
 .band h2 { max-width: 20ch; }
 .band .say { font-size: clamp(1.2rem, 1.1rem + 0.5vw, 1.4rem); line-height: 1.45; max-width: 46ch; margin-top: 20px; }
 .wrap > p, .band p { max-width: 64ch; }
+#corrections .fine { margin-top: 18px; max-width: 64ch; }
+#corrections .say { margin-bottom: 14px; }
 .band .fine { font-size: 1.0625rem; color: var(--ink-soft); max-width: 64ch; margin-top: 18px; }
 .band-y .fine { color: var(--ink); }
 .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
@@ -1209,3 +1213,21 @@ footer a, .foot-col a { color: #fff; }
 .article table { min-width: 0; }
 .article .plain { display: table; }
 @media (max-width: 640px) { .article table:not(.plain) { max-width: 100%; } .article .plain, .plain tbody { display: block; } main .wrap a:not(.btn) { white-space: normal; } }
+
+/* Guide pages after the one-pack change (2026-12-28) */
+.finalcta p a:not(.btn) { color: var(--ink); }
+main:has(.guide-hero) .wrap.center > .lead { margin: 14px 0 0; }
+main:has(.guide-hero) .finalcta .wrap.center > .lead { margin: 14px auto 0; }
+.guide-next { padding-top: clamp(40px, 5vw, 64px); padding-bottom: clamp(40px, 5vw, 64px); }
+.guide-buybox + .guide-buybox { margin-top: 18px; }
+.guide-buybox .guide-sub { font-size: 1.0625rem; margin-bottom: 18px; }
+.free-grid + .tos-note, #pack .tos-note, #pack .after-pay, #pack .checkout-status { text-align: left; margin-left: 0; margin-right: 0; }
+#pack .guide-hero-grid { align-items: start; }
+#pack .guide-sub { margin: 14px 0 26px; }
+#pack .plainlist { margin-top: 10px; }
+#pack .guide-buybox { background: var(--bg); }
+#pack .checkout-status:empty { display: none; }
+.free-grid .gc-thumb-sheet { background: var(--bg-alt); }
+.free-grid .gc-thumb-sheet .sheet-art { background-color: #fff; }
+@media (max-width: 560px) { .free-grid .gc-thumb-sheet { display: grid; } .free-grid .gc-thumb-sheet .sheet-name { display: none; } .free-grid .gc-thumb-sheet .sheet-art { width: 100%; height: 100%; padding: 0; } }
+h1 + .lead { margin-top: 16px; }

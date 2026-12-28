@@ -31,7 +31,7 @@
   }
 
   function wire(btn) {
-    var product = btn.dataset.product || "muscleonglp-guide";
+    var product = btn.dataset.product || "complete-pack";
     var originalLabel = btn.textContent;
     var scope = btn.parentNode;
     var agreed = false;
