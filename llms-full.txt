@@ -5361,7 +5361,7 @@ Medicine and usual activity−4.42 kgMedicine and lifting+8.58 kg
 
 Medicine and usual activity−4.42 kgMedicine and lifting+5.88 kg
 
-The bars show the average change in the most weight people could lift. All bars use the same scale and start at zero. [1]
+The bars show the average change in strength, in kg, after 40 weeks. All bars use the same scale and start at zero. [1]
 
 ## What happened to weight, fat and lean tissue
 
@@ -5391,7 +5391,7 @@ If you can train, train. US guidelines ask adults to train all their major muscl
 
 **Q:** Did lifting make people lose more weight?
 
-No. Both groups lost about 22 kg, so the difference in body weight was small.
+There was no clear difference. The lifting group lost 22.28 kg on average and the other group lost 22.61 kg.
 
 **Q:** Did the lifting group gain muscle?
 
@@ -5493,7 +5493,7 @@ Tactics for low-appetite days
 
 - Use a liquid protein source (a shake, Greek yogurt, or milk) on nausea or low-appetite days, when solids feel like too much.
 
-- Front-load protein earlier in the day, when appetite is usually highest.
+- Eat more of your protein when your appetite is strongest.
 
 ## How this is calculated (and the research behind it)
 
@@ -5683,7 +5683,7 @@ Average percent weight loss in each trial's treatment arm. The trials had differ
 
 The calculator applies one number to your weight: the average percent change in the treatment arm of each drug's main trial. STEP 1 tested semaglutide 2.4 mg (Wegovy) in 1,961 adults without diabetes for 68 weeks. [1] STEP 2 tested semaglutide 1 mg and 2.4 mg in adults with type 2 diabetes for 68 weeks. [3] SURMOUNT-1 tested tirzepatide 5, 10 and 15 mg (Zepbound, Mounjaro) in adults without diabetes for 72 weeks. [2] STEP UP tested the higher 7.2 mg semaglutide dose against 2.4 mg and placebo in adults with obesity and without diabetes for 72 weeks: 18.7 percent average loss on 7.2 mg, 15.6 percent on 2.4 mg and 3.9 percent on placebo. [6] The retatrutide figure comes from a 48-week phase 2 trial of a drug that is not yet approved. [5]
 
-The placebo figure matters as much as the drug figure. Every arm in these trials, placebo included, received diet and physical activity counseling. Therefore the gap between the two numbers is the drug's effect, and the placebo group received the same counseling.
+The placebo figure matters as much as the drug figure. Every arm in these trials, placebo included, received diet and physical activity counseling. The gap between the two numbers is an estimate of what the drug added in that trial.
 
 Reviews of the trial data put lean mass (muscle plus water and organs) at anywhere from about 15% to 40 to 60% of GLP-1 weight loss, depending on the study. [4] The page used to split your own loss into fat and lean mass. We removed that because no trial supports a personal forecast. The lifting trial figures above come from one study of 120 adults. [7]
 
