@@ -121,9 +121,9 @@ Start with two full-body sessions a week on non-consecutive days, with 2 to 3 se
 
 - Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
 
-- Effect of free-weight versus machine-based strength training on maximal strength and hypertrophy: a systematic review and meta-analysis. BMC Sports Science, Medicine & Rehabilitation. 2023. pmc.ncbi.nlm.nih.gov/articles/PMC10426227
+- Effect of free-weight vs. machine-based strength training on maximal strength, hypertrophy and jump performance: a systematic review and meta-analysis. BMC Sports Science, Medicine & Rehabilitation. 2023. pmc.ncbi.nlm.nih.gov/articles/PMC10426227
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Wharton S, et al. Gastrointestinal tolerability of once-weekly semaglutide 2.4 mg (STEP 1–3 pooled analysis). Diabetes, Obesity & Metabolism. 2022. pmc.ncbi.nlm.nih.gov/articles/PMC9293236
 
@@ -286,13 +286,13 @@ Every paper we track is in the weekly research roundups.
 
 - Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
 
-- Effect of free-weight versus machine-based strength training on maximal strength and hypertrophy: a systematic review and meta-analysis. BMC Sports Science, Medicine & Rehabilitation. 2023. pmc.ncbi.nlm.nih.gov/articles/PMC10426227
+- Effect of free-weight vs. machine-based strength training on maximal strength, hypertrophy and jump performance: a systematic review and meta-analysis. BMC Sports Science, Medicine & Rehabilitation. 2023. pmc.ncbi.nlm.nih.gov/articles/PMC10426227
 
 - American College of Sports Medicine. Position Stand: Progression Models in Resistance Training for Healthy Adults. Medicine & Science in Sports & Exercise. 2009. doi.org/10.1249/MSS.0b013e3181915670
 
-- Schumann M, et al. Compatibility of concurrent aerobic and strength training for muscle size and function: an updated systematic review and meta-analysis. Sports Medicine. 2022. pmc.ncbi.nlm.nih.gov/articles/PMC8891239
+- Schumann M, et al. Compatibility of concurrent aerobic and strength training for skeletal muscle size and function: an updated systematic review and meta-analysis. Sports Medicine. 2022. pmc.ncbi.nlm.nih.gov/articles/PMC8891239
 
-- Neeland IJ, et al. Changes in lean body mass with GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Look M, et al. Body composition changes during weight reduction with tirzepatide (SURMOUNT-1 DXA substudy). Diabetes, Obesity & Metabolism. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC11965027
 
@@ -300,7 +300,7 @@ Every paper we track is in the weekly research roundups.
 
 - LEAN Mass Preservation With Resistance Exercise and Protein During Semaglutide/Tirzepatide (LEAN-PREP). ClinicalTrials.gov NCT06885736. clinicaltrials.gov/study/NCT06885736
 
-- Mandsager K, et al. Association of cardiorespiratory fitness with long-term mortality. JAMA Network Open. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC6324439
+- Mandsager K, et al. Association of cardiorespiratory fitness with long-term mortality among adults undergoing exercise treadmill testing. JAMA Network Open. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC6324439
 
 - Bull FC, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. British Journal of Sports Medicine. 2020. pmc.ncbi.nlm.nih.gov/articles/PMC7719906
 
@@ -310,7 +310,7 @@ Every paper we track is in the weekly research roundups.
 
 - Prokopidis K. Glucagon-like peptide-1 receptor agonists and muscle strength changes in older adults: risks beyond muscle mass reductions. British Journal of Pharmacology. 2026. pubmed.ncbi.nlm.nih.gov/41577337
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Wilding JPH, et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: the STEP 1 trial extension. Diabetes, Obesity & Metabolism. 2022. pmc.ncbi.nlm.nih.gov/articles/PMC9542252
 
@@ -399,7 +399,7 @@ About 1.2 to 1.6 grams of protein per kilogram of body weight per day, the range
 
 - Mozaffarian D, Agarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12304835
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains in muscle mass and strength. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
 
@@ -593,19 +593,19 @@ Two to three full-body sessions a week, with 2 to 3 sets of 8 to 15 repetitions 
 
 ## References
 
-- Effect of free-weight versus machine-based strength training on maximal strength and hypertrophy: a systematic review and meta-analysis. BMC Sports Science, Medicine and Rehabilitation. 2023. pmc.ncbi.nlm.nih.gov/articles/PMC10426227
+- Effect of free-weight vs. machine-based strength training on maximal strength, hypertrophy and jump performance: a systematic review and meta-analysis. BMC Sports Science, Medicine and Rehabilitation. 2023. pmc.ncbi.nlm.nih.gov/articles/PMC10426227
 
 - American College of Sports Medicine. Position Stand: Progression Models in Resistance Training for Healthy Adults. Medicine & Science in Sports & Exercise. 2009. doi.org/10.1249/MSS.0b013e3181915670
 
 - Currier BS, et al. ACSM Position Stand: Resistance Training Prescription (Overview of Reviews). Medicine & Science in Sports & Exercise. 2026. pmc.ncbi.nlm.nih.gov/articles/PMC12965823
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
 
 - Wharton S, et al. Gastrointestinal tolerability of once-weekly semaglutide 2.4 mg (STEP 1–3 pooled). Diabetes, Obesity & Metabolism. 2022. pmc.ncbi.nlm.nih.gov/articles/PMC9293236
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Green DJ, et al. Resistance exercise to attenuate lean mass loss during tirzepatide therapy for obesity: a randomized controlled trial. Nature Medicine. 2026. doi.org/10.1038/s41591-026-04752-5
 
@@ -736,7 +736,7 @@ Every paper we track is in the weekly research roundups.
 
 - Mozaffarian D, Agarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12304835
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 ---
 
@@ -825,13 +825,13 @@ For the best combination of outcomes, yes. Resistance training is the specific l
 
 - Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
 
-- Schumann M, et al. Compatibility of concurrent aerobic and strength training for muscle size and function: an updated systematic review and meta-analysis. Sports Medicine. 2022. pmc.ncbi.nlm.nih.gov/articles/PMC8891239
+- Schumann M, et al. Compatibility of concurrent aerobic and strength training for skeletal muscle size and function: an updated systematic review and meta-analysis. Sports Medicine. 2022. pmc.ncbi.nlm.nih.gov/articles/PMC8891239
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Look M, et al. Body composition changes during weight reduction with tirzepatide (SURMOUNT-1 DXA substudy). Diabetes, Obesity & Metabolism. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC11965027
 
-- Mandsager K, et al. Association of cardiorespiratory fitness with long-term mortality. JAMA Network Open. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC6324439
+- Mandsager K, et al. Association of cardiorespiratory fitness with long-term mortality among adults undergoing exercise treadmill testing. JAMA Network Open. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC6324439
 
 - Eddens L, van Someren K, Howatson G. The role of intra-session exercise sequence in the interference effect: a systematic review with meta-analysis. Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5752732
 
@@ -1016,9 +1016,9 @@ Every paper we track is in the weekly research roundups.
 
 - Antonio J, Candow DG, Forbes SC, et al. Common questions and misconceptions about creatine supplementation: what does the scientific evidence really show? Journal of the International Society of Sports Nutrition. 2021;18:13. doi.org/10.1186/s12970-021-00412-w
 
-- Longobardi I, et al. Creatine supplementation and kidney function: a narrative review. Nutrients. 2023. pmc.ncbi.nlm.nih.gov/articles/PMC10054094
+- Longobardi I, et al. Is it time for a requiem for creatine supplementation-induced kidney failure? A narrative review. Nutrients. 2023. pmc.ncbi.nlm.nih.gov/articles/PMC10054094
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Chilibeck PD, et al. Effect of creatine supplementation during resistance training on lean tissue mass and muscular strength in older adults: a meta-analysis. Open Access Journal of Sports Medicine. 2017. pmc.ncbi.nlm.nih.gov/articles/PMC5679696
 
@@ -1032,7 +1032,7 @@ Every paper we track is in the weekly research roundups.
 
 - Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Macronutrient, Micronutrient Supplementation and Monitoring for Patients on GLP-1 Agonists. Nutrients. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12693348
 
@@ -1246,7 +1246,7 @@ Not as a number. They say to prioritize fiber-rich whole grains, with 2 to 4 ser
 
 - Institute of Medicine. Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids. National Academies Press; 2005. doi.org/10.17226/10490
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Schoenfeld BJ, Aragon AA. How much protein can the body use in a single meal for muscle-building? Implications for daily protein distribution. Journal of the International Society of Sports Nutrition. 2018;15:10. pmc.ncbi.nlm.nih.gov/articles/PMC5828430
 
@@ -1603,7 +1603,7 @@ Every paper we track is in the weekly research roundups.
 
 - Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - U.S. Food and Drug Administration. Wegovy (semaglutide) prescribing information, section 6.1, Fractures. dailymed.nlm.nih.gov
 
@@ -1674,7 +1674,7 @@ No supplement replaces protein from food and resistance training. Protein powder
 
 ## References
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Mozaffarian D, Agarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12304835
 
@@ -1956,9 +1956,9 @@ Every paper we track is in the weekly research roundups.
 
 - Christensen S, Robinson K, Thomas S, Williams DR. Dietary intake by patients taking GLP-1 and dual GIP/GLP-1 receptor agonists: a narrative review and discussion of research needs. Obesity Pillars. 2024;11:100121. pmc.ncbi.nlm.nih.gov/articles/PMC11340591
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 ---
 
@@ -2096,7 +2096,7 @@ Every paper we track is in the weekly research roundups.
 
 - Liu D, Huang Y, Huang C, et al. Calorie restriction with or without time-restricted eating in weight loss. New England Journal of Medicine. 2022;386(16):1495-1504. pubmed.ncbi.nlm.nih.gov/35443107
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Schoenfeld BJ, Aragon AA. How much protein can the body use in a single meal for muscle-building? Journal of the International Society of Sports Nutrition. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5828430
 
@@ -2255,7 +2255,7 @@ Every paper we track is in the weekly research roundups.
 
 - Patterson BE, Girdwood MA, West TJ, Bruder AM, Øiestad BE, Juhl C, Culvenor AG. Muscle strength and osteoarthritis of the knee: a systematic review and meta-analysis of longitudinal studies. Skeletal Radiology. 2023;52:2085-2097. doi.org/10.1007/s00256-022-04266-4
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Betensky DJ, Smith KC, Katz JN, Yang C, Hunter DJ, Collins JE, Feldman CH, Messier SP, Kim JS, Selzer F, Paltiel AD, Losina E. The cost-effectiveness of semaglutide and tirzepatide for patients with knee osteoarthritis and obesity. Annals of Internal Medicine. 2025;178(11):1549-1560. doi.org/10.7326/ANNALS-24-03609
 
@@ -2339,7 +2339,7 @@ Constipation was among the most common side effects in the semaglutide trials, a
 
 - Mozaffarian D, Agarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12304835
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Institute of Medicine. Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids. National Academies Press; 2005. doi.org/10.17226/10490
 
@@ -2569,11 +2569,11 @@ Every paper we track is in the weekly research roundups.
 
 - Wharton S, Aronne LJ, Stefanski A, et al. Orforglipron, an oral small-molecule GLP-1 receptor agonist for obesity treatment (ATTAIN-1). New England Journal of Medicine. 2025;393(18):1796–1806. doi.org/10.1056/NEJMoa2511774
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Wilding JPH, Batterham RL, Calanna S, et al. Impact of semaglutide on body composition in adults with overweight or obesity: exploratory analysis of the STEP 1 study. Journal of the Endocrine Society. 2021;5(Suppl 1):A16. doi.org/10.1210/jendso/bvab048.030
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Mozaffarian D, Agarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12304835
 
@@ -2593,7 +2593,7 @@ Every paper we track is in the weekly research roundups.
 
 - Aronne LJ, Sattar N, Horn DB, et al. Continued treatment with tirzepatide for maintenance of weight reduction in adults with obesity: the SURMOUNT-4 randomized clinical trial. JAMA. 2024;331(1):38–48. doi.org/10.1001/jama.2023.24945
 
-- Trends in 1-year persistence and adherence among initiators of weight-loss-indicated GLP-1 receptor agonists. 2024. pmc.ncbi.nlm.nih.gov/articles/PMC12948759
+- Trends in 1-year persistence and adherence among initiators of high-potency, weight loss-indicated glucagon-like peptide 1 receptor agonists. 2024. pmc.ncbi.nlm.nih.gov/articles/PMC12948759
 
 - Davies M, et al. Semaglutide 2.4 mg once a week in adults with overweight or obesity, and type 2 diabetes (STEP 2). The Lancet. 2021;397:971–984. doi.org/10.1016/S0140-6736(21)00213-0
 
@@ -2730,13 +2730,13 @@ Every paper we track is in the weekly research roundups.
 
 - Wang X, Yang D, Li J, et al. Association between menopause-related symptoms and muscle mass index among perimenopausal and postmenopausal women and the mediating role of estrogen levels. Frontiers in Endocrinology. 2025;16:1628612. pmc.ncbi.nlm.nih.gov/articles/PMC12325020
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Look M, et al. Body composition changes during weight reduction with tirzepatide (SURMOUNT-1 DXA substudy). Diabetes, Obesity & Metabolism. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC11965027
 
 - Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Wilding JPH, et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: the STEP 1 trial extension. Diabetes, Obesity & Metabolism. 2022. pmc.ncbi.nlm.nih.gov/articles/PMC9542252
 
@@ -2893,13 +2893,13 @@ Every paper we track is in the weekly research roundups.
 
 - Sarcopenic obesity: a review. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC11967173
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Wilding JPH, et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: the STEP 1 trial extension. Diabetes, Obesity & Metabolism. 2022. pmc.ncbi.nlm.nih.gov/articles/PMC9542252
 
-- Trends in 1-year persistence and adherence among initiators of weight-loss-indicated GLP-1 receptor agonists. 2024. pmc.ncbi.nlm.nih.gov/articles/PMC12948759
+- Trends in 1-year persistence and adherence among initiators of high-potency, weight loss-indicated glucagon-like peptide 1 receptor agonists. 2024. pmc.ncbi.nlm.nih.gov/articles/PMC12948759
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - U.S. Food and Drug Administration. Wegovy (semaglutide) prescribing information, section 6.1, Fractures. dailymed.nlm.nih.gov
 
@@ -3161,7 +3161,7 @@ Not urgently. A meta-analysis of trials testing protein timing around resistance
 
 - Areta JL, Burke LM, Ross ML, et al. Timing and distribution of protein ingestion during prolonged recovery from resistance exercise alters myofibrillar protein synthesis. The Journal of Physiology. 2013;591(9):2319-2331. pubmed.ncbi.nlm.nih.gov/23459753
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 ---
 
@@ -3557,9 +3557,9 @@ Three chocolate ready-to-drink plant shakes we checked on 2026-10-27 list 0 g of
 
 - USDA FoodData Central. Agricultural Research Service, U.S. Department of Agriculture. Entries used: Tofu, raw, firm, prepared with calcium sulfate (fdcId 172475); Edamame, frozen, prepared (fdcId 168411); Lentils, mature seeds, cooked, boiled, without salt (fdcId 172421); Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt (fdcId 173757); Beans, black, mature seeds, cooked, boiled, without salt; Tempeh (fdcId 174272); Soymilk, original and vanilla, with added calcium, vitamins A and D (fdcId 172456); Yogurt, Greek, plain, nonfat (fdcId 330137); Egg, whole, cooked, fried (fdcId 173423); Peanut butter, smooth style, without salt (fdcId 172470). fdc.nal.usda.gov
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Christensen S, Robinson K, Thomas S, Williams DR. Dietary intake by patients taking GLP-1 and dual GIP/GLP-1 receptor agonists: a narrative review and discussion of research needs. Obesity Pillars. 2024;11:100121. pmc.ncbi.nlm.nih.gov/articles/PMC11340591
 
@@ -3791,7 +3791,7 @@ Weight usually comes back: about two thirds of the weight lost returned within a
 
 - Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. doi.org/10.3390/nu10040423
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Look M, et al. Body composition changes during weight reduction with tirzepatide (SURMOUNT-1 DXA substudy). Diabetes, Obesity & Metabolism. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC11965027
 
@@ -3801,7 +3801,7 @@ Weight usually comes back: about two thirds of the weight lost returned within a
 
 - Prokopidis K. Glucagon-like peptide-1 receptor agonists and muscle strength changes in older adults: risks beyond muscle mass reductions. British Journal of Pharmacology. 2026. pubmed.ncbi.nlm.nih.gov/41577337
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - U.S. Department of Agriculture and U.S. Department of Health and Human Services. Dietary Guidelines for Americans, 2025–2030. 2026. realfood.gov
 
@@ -3811,7 +3811,7 @@ Weight usually comes back: about two thirds of the weight lost returned within a
 
 - Currier BS, et al. ACSM Position Stand: Resistance Training Prescription (Overview of Reviews). Medicine & Science in Sports & Exercise. 2026. pmc.ncbi.nlm.nih.gov/articles/PMC12965823
 
-- Effect of free-weight versus machine-based strength training on maximal strength and hypertrophy: a systematic review and meta-analysis. BMC Sports Science, Medicine & Rehabilitation. 2023. pmc.ncbi.nlm.nih.gov/articles/PMC10426227
+- Effect of free-weight vs. machine-based strength training on maximal strength, hypertrophy and jump performance: a systematic review and meta-analysis. BMC Sports Science, Medicine & Rehabilitation. 2023. pmc.ncbi.nlm.nih.gov/articles/PMC10426227
 
 - Christensen S, Robinson K, Thomas S, Williams DR. Dietary intake by patients taking GLP-1 and dual GIP/GLP-1 receptor agonists: a narrative review and discussion of research needs. Obesity Pillars. 2024;11:100121. pmc.ncbi.nlm.nih.gov/articles/PMC11340591
 
@@ -3825,7 +3825,7 @@ Weight usually comes back: about two thirds of the weight lost returned within a
 
 - Yi Y, Baek JY, Lee E, Jung HW, Jang IY. A comparative study of high-frequency bioelectrical impedance analysis and dual-energy X-ray absorptiometry for estimating body composition. Life (Basel). 2022;12(7):994. pmc.ncbi.nlm.nih.gov/articles/PMC9323664
 
-- Trends in 1-year persistence and adherence among initiators of weight-loss-indicated GLP-1 receptor agonists. 2024. pmc.ncbi.nlm.nih.gov/articles/PMC12948759
+- Trends in 1-year persistence and adherence among initiators of high-potency, weight loss-indicated glucagon-like peptide 1 receptor agonists. 2024. pmc.ncbi.nlm.nih.gov/articles/PMC12948759
 
 - Wilding JPH, et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: the STEP 1 trial extension. Diabetes, Obesity & Metabolism. 2022. pmc.ncbi.nlm.nih.gov/articles/PMC9542252
 
@@ -4051,11 +4051,11 @@ Yes. The FDA approved orforglipron for chronic weight management on April 1, 202
 
 - Wharton S, Aronne LJ, Stefanski A, et al. Orforglipron, an oral small-molecule GLP-1 receptor agonist for obesity treatment (ATTAIN-1). New England Journal of Medicine. 2025;393(18):1796–1806. doi.org/10.1056/NEJMoa2511774
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Wilding JPH, et al. Once-weekly semaglutide in adults with overweight or obesity (STEP 1). New England Journal of Medicine. 2021;384:989–1002. doi.org/10.1056/NEJMoa2032183
 
@@ -4255,7 +4255,7 @@ That has not been directly tested. Excess skin after major weight loss is well d
 
 - Hany M, Zidan A, Ghozlan NA, et al. Comparison of Histological Skin Changes After Massive Weight Loss in Post-bariatric and Non-bariatric Patients. Obesity Surgery. 2024;34(3):855-865. pmc.ncbi.nlm.nih.gov/articles/PMC10899414
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Nuijten MAH, Monpellier VM, Eijsvogels TMH, Janssen IMC, Hazebroek EJ, Hopman MTE. Rate and Determinants of Excessive Fat-Free Mass Loss After Bariatric Surgery. Obesity Surgery. 2020;30(8):3119-3126. pmc.ncbi.nlm.nih.gov/articles/PMC7305251
 
@@ -4271,7 +4271,7 @@ That has not been directly tested. Excess skin after major weight loss is well d
 
 - Cleveland Clinic. Ozempic Butt Explained: How to Avoid It. Reviewed December 3, 2025. health.clevelandclinic.org/ozempic-butt
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Nguyen N, Aguilar A, Afzal N, et al. Topical volumizing cream improves facial volume and skin health in adults with rapid weight loss from pharmacologic (GLP-1/GIP agonists), surgical, or behavioral interventions. Journal of Cosmetic Dermatology. 2026;25(1):e70681. pmc.ncbi.nlm.nih.gov/articles/PMC12817327
 
@@ -4441,13 +4441,13 @@ Every paper we track is in the weekly research roundups.
 
 ## References
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Look M, et al. Body composition changes during weight reduction with tirzepatide (SURMOUNT-1 DXA substudy). Diabetes, Obesity & Metabolism. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC11965027
 
 - Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Wilding JPH, Batterham RL, Calanna S, et al. Impact of semaglutide on body composition in adults with overweight or obesity: exploratory analysis of the STEP 1 study. Journal of the Endocrine Society. 2021;5(Suppl 1):A16. doi.org/10.1210/jendso/bvab048.030
 
@@ -4727,13 +4727,13 @@ Every paper we track is in the weekly research roundups.
 
 - Retatrutide Phase 3 obesity program (TRIUMPH-1). ClinicalTrials.gov NCT05929066. clinicaltrials.gov/study/NCT05929066
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Murugadoss K, et al. Greater lean-body-mass decline with tirzepatide than semaglutide in routine care (preprint, not peer-reviewed). medRxiv. 2026. medrxiv.org
 
 - Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Prokopidis K. Glucagon-like peptide-1 receptor agonists and muscle strength changes in older adults: risks beyond muscle mass reductions. British Journal of Pharmacology. 2026. pubmed.ncbi.nlm.nih.gov/41577337
 
@@ -5003,7 +5003,7 @@ Every paper we track is in the weekly research roundups.
 
 - Mozaffarian D, Agarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12304835
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Dietary intake by patients taking GLP-1 and dual GIP/GLP-1 receptor agonists: a narrative review. 2024. pmc.ncbi.nlm.nih.gov/articles/PMC11340591
 
@@ -5011,7 +5011,7 @@ Every paper we track is in the weekly research roundups.
 
 - Schoenfeld BJ, Aragon AA. How much protein can the body use in a single meal for muscle-building? Journal of the International Society of Sports Nutrition. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5828430
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - U.S. Department of Agriculture and U.S. Department of Health and Human Services. Dietary Guidelines for Americans, 2025–2030. 2026. realfood.gov
 
@@ -5122,7 +5122,7 @@ No. As of October 2026, retatrutide is not approved by the FDA for any use. The 
 
 - Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 ---
 
@@ -5235,7 +5235,7 @@ Every paper we track is in the weekly research roundups.
 
 ## References
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Look M, et al. Body composition changes during weight reduction with tirzepatide (SURMOUNT-1 DXA substudy). Diabetes, Obesity & Metabolism. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC11965027
 
@@ -5243,7 +5243,7 @@ Every paper we track is in the weekly research roundups.
 
 - Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Wilding JPH, et al. Once-weekly semaglutide in adults with overweight or obesity (STEP 1). New England Journal of Medicine. 2021. pubmed.ncbi.nlm.nih.gov/33567185
 
@@ -5324,7 +5324,7 @@ Track strength, not just weight. A grip reading and a five-times chair-stand tim
 
 - Wharton S, et al. Gastrointestinal tolerability of once-weekly semaglutide 2.4 mg (STEP 1–3 pooled analysis). Diabetes, Obesity & Metabolism. 2022. pmc.ncbi.nlm.nih.gov/articles/PMC9293236
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Currier BS, et al. ACSM Position Stand: Resistance Training Prescription (Overview of Reviews). Medicine & Science in Sports & Exercise. 2026. pmc.ncbi.nlm.nih.gov/articles/PMC12965823
 
@@ -5379,7 +5379,7 @@ The lifting group kept about 1.1 kg more lean tissue (95 percent confidence inte
 
 - It lasted 40 weeks. It does not show what happens after people stop.
 
-- People came to nine of every ten sessions. Results at home, with fewer sessions, may be smaller.
+- The lifting group attended 91 percent of its sessions. Results at home, with fewer sessions, may be smaller.
 
 - The authors report speaker fees from Eli Lilly, which makes tirzepatide, and from Novo Nordisk.
 
@@ -5497,7 +5497,7 @@ Tactics for low-appetite days
 
 ## How this is calculated (and the research behind it)
 
-Resting metabolism (BMR). The calculator uses the Mifflin-St Jeor equation, the predictive equation validated as most accurate for healthy adults. [1] For women it is 10 × weight(kg) + 6.25 × height(cm) − 5 × age − 161; for men the last term is + 5.
+Resting metabolism (BMR). The calculator uses the Mifflin-St Jeor equation, a widely used equation for the energy adults use at rest. [1] For women it is 10 × weight(kg) + 6.25 × height(cm) − 5 × age − 161; for men the last term is + 5.
 
 Total burn (TDEE). BMR is multiplied by an activity factor, the method in the FAO, WHO and UNU report on energy needs. [2] The steps here, 1.2 to 1.9, are the ones many online calculators use. They are our assumption. The report uses higher values, 1.40 to 2.40. Your calorie target is TDEE minus the deficit implied by your chosen pace.
 
@@ -5527,7 +5527,7 @@ This calculator uses the same weight-based range for every GLP-1. Your own needs
 
 **Q:** How does this calculator estimate my calories?
 
-It uses the Mifflin-St Jeor equation for basal metabolic rate (BMR), the most validated predictive equation for healthy adults, then multiplies by a physical-activity factor to estimate total daily energy expenditure (TDEE). Your calorie target is TDEE minus the deficit implied by your chosen pace of weight loss.
+It uses the Mifflin-St Jeor equation for basal metabolic rate (BMR), a widely used equation for adults, then multiplies by a physical-activity factor to estimate total daily energy expenditure (TDEE). Your calorie target is TDEE minus the deficit implied by your chosen pace of weight loss.
 
 **Q:** How much protein does it recommend, and of what type?
 
@@ -5561,7 +5561,7 @@ Spread your daily protein across three to five smaller meals rather than one or 
 
 - U.S. Department of Agriculture and U.S. Department of Health and Human Services. Dietary Guidelines for Americans, 2025–2030. 2026. realfood.gov
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Schoenfeld BJ, Aragon AA. How much protein can the body use in a single meal for muscle-building? Journal of the International Society of Sports Nutrition. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5828430
 
@@ -5569,7 +5569,7 @@ Spread your daily protein across three to five smaller meals rather than one or 
 
 - U.S. Department of Agriculture and U.S. Department of Health and Human Services. Dietary Guidelines for Americans, 2020–2025. 9th ed. 2020. odphp.health.gov
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Green DJ, et al. Resistance exercise to attenuate lean mass loss during tirzepatide therapy for obesity: a randomized controlled trial. Nature Medicine. 2026. doi.org/10.1038/s41591-026-04752-5
 
@@ -5649,7 +5649,7 @@ A large egg has about 6 g of protein, according to USDA FoodData Central. Three 
 
 - U.S. Department of Agriculture, Agricultural Research Service. FoodData Central. fdc.nal.usda.gov
 
-- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
+- Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436
 
 - Schoenfeld BJ, Aragon AA. How much protein can the body use in a single meal for muscle-building? Journal of the International Society of Sports Nutrition. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5828430
 
@@ -5663,11 +5663,11 @@ Free tool
 
 See what the average person lost on Wegovy, Ozempic, Zepbound, Mounjaro or orforglipron in the main trials, applied to your weight.
 
-Short answer. In the main trials, the average adult without diabetes lost 14.9% of body weight on Wegovy over 68 weeks and 15.0 to 20.9% on Zepbound or Mounjaro over 72 weeks. [1,2] In STEP 2, adults with type 2 diabetes lost 7.0 to 9.6% on semaglutide. [3] Studies put anywhere from about 15% to 40 to 60% of that loss as lean mass. [4] In one tirzepatide trial, people who also lifted lost less lean tissue. [7]
+Short answer. In the main trials, the average adult without diabetes lost 14.9% of body weight on Wegovy over 68 weeks and 15.0 to 20.9% on tirzepatide (Zepbound, Mounjaro) over 72 weeks. [1,2] In STEP 2, adults with type 2 diabetes lost 7.0 to 9.6% on semaglutide. [3] Studies put anywhere from about 15% to 40 to 60% of that loss as lean mass. [4] In one tirzepatide trial, people who also lifted lost less lean tissue. [7]
 
 A trial average, not a prediction. Individual results in every trial ranged widely around these averages. This gives no medical or dosing advice. Your prescriber sets your dose.
 
-Weight at the trial's end if you matched its average (, source) Average loss applied to your weight What the placebo group lost with the same diet and activity advice
+Weight at the trial's end if you matched its average (, source) Average loss applied to your weight The placebo group's average percent loss, applied to your weight
 
 ## How much of that could be lean mass
 
@@ -5725,7 +5725,7 @@ These studies cannot give an exact muscle share, because they measured lean mass
 
 - Davies M, et al. Semaglutide 2.4 mg once a week in adults with overweight or obesity, and type 2 diabetes (STEP 2). The Lancet. 2021;397:971–984. doi.org/10.1016/S0140-6736(21)00213-0
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Jastreboff AM, et al. Triple-hormone-receptor agonist retatrutide for obesity: a phase 2 trial. New England Journal of Medicine. 2023;389:514–526. doi.org/10.1056/NEJMoa2301972
 
@@ -5818,7 +5818,7 @@ Every four weeks is enough to see a trend without chasing day-to-day noise. Use 
 
 - Cruz-Jentoft AJ, Bahat G, Bauer J, et al. Sarcopenia: revised European consensus on definition and diagnosis. Age and Ageing. 2019;48(1):16-31. academic.oup.com/ageing/article/48/1/16/5126243
 
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
+- Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
 
 - Muñoz-Bermejo L, Adsuar JC, Mendoza-Muñoz M, et al. Test-retest reliability of five times sit to stand test (FTSST) in adults: a systematic review and meta-analysis. Biology. 2021;10(6):510. pmc.ncbi.nlm.nih.gov/articles/PMC8228261
 
