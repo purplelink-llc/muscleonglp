@@ -1079,6 +1079,8 @@ footer a, .foot-col a { color: #fff; }
 .band h2 { max-width: 20ch; }
 .band .say { font-size: clamp(1.2rem, 1.1rem + 0.5vw, 1.4rem); line-height: 1.45; max-width: 46ch; margin-top: 20px; }
 .wrap > p, .band p { max-width: 64ch; }
+#corrections .fine { margin-top: 18px; max-width: 64ch; }
+#corrections .say { margin-bottom: 14px; }
 .band .fine { font-size: 1.0625rem; color: var(--ink-soft); max-width: 64ch; margin-top: 18px; }
 .band-y .fine { color: var(--ink); }
 .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
