@@ -56,7 +56,7 @@ test("the Complete Pack still opens a Stripe page", async () => {
   session = { id: "cs_test_1234567890abc", url: "https://checkout.stripe.com/c/pay/x" };
   const r = await buy("complete-pack");
   assert.equal(r.status, 200);
-  assert.ok(calls.some((c) => c.url.includes("api.stripe.com") && c.body.includes("price_pack")));
+  assert.ok(calls.some((c) => new URL(c.url).hostname === "api.stripe.com" && c.body.includes("price_pack")));
 });
 
 test("free files download with no email and no order", async () => {
@@ -64,7 +64,7 @@ test("free files download with no email and no order", async () => {
     const r = await get(`free=${key}`);
     assert.equal(r.status, 200, key);
     assert.equal(await r.text(), p.file);
-    assert.match(r.headers.get("content-disposition"), new RegExp(p.file.replace(/\./g, "\\.")));
+    assert.ok(r.headers.get("content-disposition").includes(p.file), key);
   }
 });
 
