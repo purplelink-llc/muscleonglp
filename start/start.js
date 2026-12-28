@@ -30,6 +30,8 @@
     });
     $("now").textContent = type === "short" ? "Short session: three moves, one easy set of each." :
       "Stage " + w + " of 4: " + sets + (sets === 1 ? " set" : " sets") + " of " + reps + " for each move." + (w === 4 ? " When 12 feels easy, use the harder version." : "");
+    var past = S.load().sessions, last = past[past.length - 1];
+    if (last && last.d === today()) $("now").textContent += " You already finished a session today, so rest is the better choice.";
     $("finish-note").textContent = "";
   }
   function tap() {

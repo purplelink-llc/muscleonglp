@@ -131,6 +131,13 @@ def main():
             if not target.exists():
                 errors.append(f"sitemap.xml lists /{loc}, which has no file")
 
+    # One nav and footer everywhere (_build/chrome.py), and drawings that match figures.js.
+    for cmd, fix in ((["python3", "_build/chrome.py", "--check"], "python3 _build/chrome.py"),
+                     (["node", "_build/figures.mjs", "--check"], "node _build/figures.mjs")):
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        if r.returncode:
+            errors.append(f"{r.stdout.strip() or r.stderr.strip()} (fix: {fix})")
+
     for w in warnings:
         print("warning:", w)
     for e in errors:

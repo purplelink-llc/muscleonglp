@@ -7,7 +7,7 @@
 <meta name="description" content="A short guided tool that routes you to the right guide and calculator for keeping muscle on your GLP-1, based on where you are in the process.">
 <meta name="keywords" content="glp-1 plan, ozempic muscle plan, wegovy next step, mounjaro protein plan, zepbound maintenance, glp-1 quiz, find your plan">
 <link rel="canonical" href="https://liftwhileyoulose.com/find-your-plan/">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="robots" content="noindex, follow">
 <meta name="author" content="Lift While You Lose">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lift While You Lose">
@@ -34,47 +34,48 @@
 }
 </script>
 <link rel="icon" type="image/png" href="/assets/brand-favicon.png">
+<link rel="preload" href="/assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <style>
 /* Find-your-plan widget (page-scoped) */
 .fyp { max-width: 760px; margin: 0 auto; }
 .fyp-progress { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
 .fyp-progress-label { font-size: 0.82rem; font-weight: 650; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
-@media (prefers-color-scheme: dark) { .fyp-progress-label { color: var(--accent-bright); } }
-.fyp-progress-track { flex: 1; height: 6px; background: var(--accent-light); border-radius: 100px; overflow: hidden; }
-.fyp-progress-fill { height: 100%; width: 100%; transform: scaleX(0.5); transform-origin: left center; background: var(--accent); border-radius: 100px; transition: transform .3s cubic-bezier(.22,1,.36,1); }
+
+.fyp-progress-track { flex: 1; height: 6px; background: var(--accent-light); border-radius: 0; overflow: hidden; }
+.fyp-progress-fill { height: 100%; width: 100%; transform: scaleX(0.5); transform-origin: left center; background: var(--accent); border-radius: 0; transition: transform .3s cubic-bezier(.22,1,.36,1); }
 @media (prefers-reduced-motion: reduce) { .fyp-progress-fill { transition: none; } }
-.fyp-panel { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg, 20px); padding: 28px 26px 30px; }
-@media (prefers-color-scheme: dark) { .fyp-panel { background: #172420; } }
+.fyp-panel { background: #fff; border: 1px solid var(--line); border-radius: 0; padding: 28px 26px 30px; }
+
 .fyp-q { font-size: 1.4rem; margin: 0 0 4px; }
 .fyp-q:focus { outline: none; }
 .fyp-hint { color: var(--ink-soft); font-size: 0.96rem; margin: 0 0 20px; }
 .fyp-options { display: grid; gap: 12px; }
-.fyp-option { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; text-align: left; width: 100%; padding: 16px 18px; background: var(--bg-alt); border: 1.5px solid var(--line); border-radius: 14px; cursor: pointer; font-family: var(--font, inherit); transition: border-color .18s ease, transform .18s ease, background .18s ease; }
+.fyp-option { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; text-align: left; width: 100%; padding: 16px 18px; background: var(--bg-alt); border: 1.5px solid var(--line); border-radius: 0; cursor: pointer; font-family: var(--font, inherit); transition: border-color .18s ease, transform .18s ease, background .18s ease; }
 .fyp-option:hover { border-color: var(--accent); transform: translateY(-2px); }
 .fyp-option:focus-visible { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(47,111,94,.18); }
 @media (prefers-reduced-motion: reduce) { .fyp-option:hover { transform: none; } }
 .fyp-option-t { font-weight: 700; font-size: 1.04rem; color: var(--ink); }
-.fyp-option-s { font-size: 0.9rem; color: var(--ink-soft); }
+.fyp-option-s { font-size: 1rem; color: var(--ink-soft); }
 .fyp-nav { display: flex; align-items: center; gap: 14px; margin-top: 22px; }
 .fyp-back { display: inline-flex; align-items: center; gap: 7px; background: none; border: none; padding: 6px 4px; cursor: pointer; color: var(--ink-soft); font-family: var(--font, inherit); font-weight: 650; font-size: 0.96rem; }
 .fyp-back:hover { color: var(--accent); }
-.fyp-back:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+.fyp-back:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 0; }
 .fyp-result-eyebrow { font-size: 0.82rem; font-weight: 650; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); margin: 0 0 8px; }
 .fyp-result h2 { font-size: 1.5rem; margin: 0 0 12px; text-wrap: balance; }
 .fyp-result h2:focus { outline: none; }
 .fyp-result p { color: var(--ink-soft); font-size: 1.04rem; line-height: 1.6; margin: 0 0 16px; }
 .fyp-links { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 10px; }
-.fyp-links a { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px; background: var(--bg-alt); border: 1px solid var(--line); border-radius: 12px; color: var(--ink); font-weight: 650; transition: border-color .18s ease, transform .18s ease; }
+.fyp-links a { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px; background: var(--bg-alt); border: 1px solid var(--line); border-radius: 0; color: var(--ink); font-weight: 650; transition: border-color .18s ease, transform .18s ease; }
 .fyp-links a:hover { border-color: var(--accent); transform: translateY(-2px); text-decoration: none; }
 @media (prefers-reduced-motion: reduce) { .fyp-links a:hover, .fyp-links a:active { transform: none; } }
 .fyp-links a .arr { color: var(--accent); font-weight: 800; }
-.fyp-cta { margin-top: 24px; background: var(--accent-light); border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; }
+.fyp-cta { margin-top: 24px; background: var(--accent-light); border: 1px solid var(--line); border-radius: 0; padding: 22px 24px; }
 .fyp-cta p { margin: 0 0 14px; color: var(--ink-soft); font-size: 0.98rem; line-height: 1.55; }
 .fyp-cta .k { display: block; font-size: 0.8rem; font-weight: 650; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
-.fyp-note { margin: 22px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: 0.9rem; color: var(--ink-soft); line-height: 1.55; }
+.fyp-note { margin: 22px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: 1rem; color: var(--ink-soft); line-height: 1.55; }
 .fyp-restart { margin-top: 18px; }
-.fyp-noscript { background: var(--bg-alt); border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; }
+.fyp-noscript { background: var(--bg-alt); border: 1px solid var(--line); border-radius: 0; padding: 22px 24px; }
 .fyp-noscript p { color: var(--ink-soft); margin: 0 0 12px; }
 </style>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6407975157274256" crossorigin="anonymous"></script>
@@ -210,7 +211,7 @@
         <h2>Related reading</h2>
         <ul>
           <li><a href="/protein-calculator/">The GLP-1 calorie, protein and macro calculator</a></li>
-          <li><a href="/off-ramp-calculator/">The weight-regain calculator</a></li>
+          <li><a href="/off-ramp-calculator/">The weight regain table</a></li>
           <li><a href="/guides/">All the mini-guides ($5 each, the Protein Playbook free)</a></li>
           <li><a href="/learn/">The Learn library</a></li>
         </ul>

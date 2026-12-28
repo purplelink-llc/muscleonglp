@@ -39,36 +39,33 @@
 }
 </script>
 <link rel="icon" type="image/png" href="/assets/brand-favicon.png">
+<link rel="preload" href="/assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <style>
 /* Evidence library — page-local styles (CSP allows 'unsafe-inline' sitewide for AdSense) */
 .ev-controls { margin: 8px 0 26px; }
 .ev-search-row { margin-bottom: 18px; }
-.ev-search-label { display: block; font-weight: 650; font-size: 0.9rem; margin-bottom: 6px; color: var(--ink); }
-.ev-search { width: 100%; box-sizing: border-box; max-width: 480px; padding: 12px 14px; font: inherit; font-size: 0.95rem; border: 1.5px solid var(--line); border-radius: 10px; background: var(--bg-alt); color: var(--ink); }
-.ev-search:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(47,111,94,.15); }
+.ev-search-label { display: block; font-weight: 650; font-size: 1rem; margin-bottom: 6px; color: var(--ink); }
+.ev-search { width: 100%; box-sizing: border-box; max-width: 480px; padding: 12px 14px; font: inherit; font-size: 0.95rem; border: 1.5px solid var(--line); border-radius: 0; background: var(--bg-alt); color: var(--ink); }
+.ev-search:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--plate); }
 .ev-filters { display: flex; flex-wrap: wrap; gap: 8px; }
-.ev-filter { font: inherit; font-size: 0.9rem; font-weight: 600; padding: 8px 16px; border-radius: 100px; border: 1.5px solid var(--line); background: var(--bg-alt); color: var(--ink-soft); cursor: pointer; transition: background .15s ease, border-color .15s ease, color .15s ease; }
+.ev-filter { font: inherit; font-size: 1rem; font-weight: 600; padding: 12px 16px; border-radius: 0; border: 1.5px solid var(--line); background: var(--bg-alt); color: var(--ink-soft); cursor: pointer; transition: background .15s ease, border-color .15s ease, color .15s ease; }
 .ev-filter:hover { border-color: var(--accent); color: var(--accent); }
 .ev-filter:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .ev-filter[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
-.ev-count { font-size: 0.9rem; color: var(--ink-soft); margin: 0 0 18px; }
+.ev-count { font-size: 1rem; color: var(--ink-soft); margin: 0 0 18px; }
 .ev-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
-.ev-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; }
+.ev-card { background: var(--bg-alt); border: 0; border-radius: 0; padding: 20px 22px; }
 .ev-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
-.ev-tag { font-size: 0.72rem; font-weight: 700; letter-spacing: .02em; color: var(--accent-dark); background: var(--accent-light); padding: 4px 10px; border-radius: 100px; }
+.ev-tag { font-size: 1rem; font-weight: 700; letter-spacing: .02em; color: var(--accent-dark); background: none; padding: 0; border-radius: 0; }
 .ev-title { font-size: 1.06rem; line-height: 1.35; margin: 0 0 6px; }
 .ev-title a { color: var(--ink); text-decoration: none; }
 .ev-title a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
-.ev-meta { font-size: 0.86rem; color: var(--ink-soft); margin: 0 0 8px; font-style: italic; }
+.ev-meta { font-size: 1rem; color: var(--ink-soft); margin: 0 0 8px; font-style: italic; }
 .ev-note { font-size: 0.95rem; line-height: 1.55; color: var(--ink); margin: 0; }
-.ev-empty { display: none; padding: 26px 22px; background: var(--bg-alt); border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink-soft); font-size: 0.95rem; }
-.ev-note-box { max-width: 720px; margin: 0 auto 26px; padding: 16px 20px; background: var(--accent-light); border-radius: var(--radius); font-size: 0.92rem; line-height: 1.55; color: var(--ink-soft); }
-@media (prefers-color-scheme: dark) {
-  .ev-card { background: #172420; }
-  .ev-title a { color: var(--ink); }
-  .ev-tag { color: var(--accent-bright); }
-}
+.ev-empty { display: none; padding: 26px 22px; background: var(--bg-alt); border: 1px solid var(--line); border-radius: 0; color: var(--ink-soft); font-size: 0.95rem; }
+.ev-note-box { max-width: 720px; margin: 0 auto 26px; padding: 16px 20px; background: var(--accent-light); border-radius: 0; font-size: 0.92rem; line-height: 1.55; color: var(--ink-soft); }
+
 </style>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6407975157274256" crossorigin="anonymous"></script>
 </head>

@@ -12,8 +12,8 @@ const BUTTON = "background:#2f6f5e;color:#ffffff;padding:12px 24px;border-radius
 const p = (s) => `<p>${s}</p>`;
 
 const LEARN_D7 = "https://liftwhileyoulose.com/learn/?utm_source=email&utm_medium=email&utm_campaign=hub-lwyl-welcome-seq7-learn&utm_content=lwyl-welcome-seq7-learn-email-261205";
-const PACK_D7 = "https://liftwhileyoulose.com/?utm_source=email&utm_medium=email&utm_campaign=hub-lwyl-welcome-seq7-pack&utm_content=lwyl-welcome-seq7-pack-email-261205#pricing";
-const PACK_D12 = "https://liftwhileyoulose.com/?utm_source=email&utm_medium=email&utm_campaign=hub-lwyl-welcome-seq12-pack&utm_content=lwyl-welcome-seq12-pack-email-261205#pricing";
+const PACK_D7 = "https://liftwhileyoulose.com/guides/?utm_source=email&utm_medium=email&utm_campaign=hub-lwyl-welcome-seq7-pack&utm_content=lwyl-welcome-seq7-pack-email-261205";
+const PACK_D12 = "https://liftwhileyoulose.com/guides/?utm_source=email&utm_medium=email&utm_campaign=hub-lwyl-welcome-seq12-pack&utm_content=lwyl-welcome-seq12-pack-email-261205";
 
 const packPrice = () => `$${PRODUCTS["complete-pack"].displayPrice}`;
 

@@ -2487,7 +2487,7 @@ Lean mass as a share of total weight lost on a GLP-1. Source: Neeland 2024. [5]
 
 Average percent weight loss by drug and dose in its main trial. Sources: STEP 1, STEP 2, SURMOUNT-1. [1–18] Apply these to your own weight with the GLP-1 weight loss calculator.
 
-STEP 1 extension: about two thirds of the lost weight returned within a year of stopping semaglutide. Lines join the three measured averages; the path between them was not reported in this form. Source: Wilding 2022. [15] Run your own numbers with the weight-regain calculator.
+STEP 1 extension: about two thirds of the lost weight returned within a year of stopping semaglutide. Lines join the three measured averages; the path between them was not reported in this form. Source: Wilding 2022. [15] Run your own numbers with the weight regain table.
 
 ## How to cite or reuse these figures
 
@@ -3735,7 +3735,7 @@ Most people stop a GLP-1 at some point: in real-world data, roughly 65 percent o
 
 Those trials did not measure whether regained weight was fat or muscle, so the claim that it is "all fat" is not established. The practical point is narrower: muscle is slow to rebuild and quick to lose, so the transition is the worst time to stop training. Keep lifting, keep protein near your target as appetite comes back, and keep checking strength. Any change to the medication itself is a decision for you and your prescriber.
 
-Go deeper: read what happens to your muscle when you stop Ozempic and run the weight regain calculator.
+Go deeper: read what happens to your muscle when you stop Ozempic and run the weight regain table.
 
 ## Who should take extra care
 
@@ -3884,7 +3884,7 @@ Whatever the reason, the numbers say the same thing. If you are on one of these 
 
 In the STEP 1 trial extension, participants who came off semaglutide regained about two-thirds of their lost weight within one year. Average net weight loss fell from 17.3 percent at the end of treatment to 5.6 percent twelve months later. [1] That is the trial-level expectation for what happens when the medication stops and nothing replaces the work it was doing on appetite.
 
-STEP 1 extension: average weight change at the start, at week 68 when semaglutide stopped, and one year later. Lines join the three measured averages. [1] Estimate your own regain risk with the weight-regain calculator.
+STEP 1 extension: average weight change at the start, at week 68 when semaglutide stopped, and one year later. Lines join the three measured averages. [1] Estimate your own regain risk with the weight regain table.
 
 This is not a reason to avoid the medication or to feel defeated if it happens to you. It is the documented behavior of the intervention. What you can influence is not whether appetite returns, but the body you bring into that moment.
 
@@ -5294,7 +5294,7 @@ In the pooled STEP 1 to 3 trials of semaglutide 2.4 mg, 43.9 percent of particip
 
 ## Check every four weeks
 
-Every four weeks, retest grip and the chair stand on the same device and chair, look at the weight trend rather than single weigh-ins, and ask two questions: did you hit protein most days, and did the training sessions happen? Strength holding or rising while weight falls is the result you want. A drop is a reason to fix protein or training before the next check, not a reason to panic. If you ever plan to stop the medication, the weight-regain calculator shows why: in the STEP 1 extension, people regained about two thirds of the weight they had lost within a year of stopping semaglutide. [8]
+Every four weeks, retest grip and the chair stand on the same device and chair, look at the weight trend rather than single weigh-ins, and ask two questions: did you hit protein most days, and did the training sessions happen? Strength holding or rising while weight falls is the result you want. A drop is a reason to fix protein or training before the next check, not a reason to panic. If you ever plan to stop the medication, the weight regain table shows why: in the STEP 1 extension, people regained about two thirds of the weight they had lost within a year of stopping semaglutide. [8]
 
 ## Frequently asked
 
@@ -5327,6 +5327,81 @@ Track strength, not just weight. A grip reading and a five-times chair-stand tim
 - Currier BS, et al. ACSM Position Stand: Resistance Training Prescription (Overview of Reviews). Medicine & Science in Sports & Exercise. 2026. pmc.ncbi.nlm.nih.gov/articles/PMC12965823
 
 - Wilding JPH, et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: the STEP 1 trial extension. Diabetes, Obesity & Metabolism. 2022. pmc.ncbi.nlm.nih.gov/articles/PMC9542252
+
+---
+
+# Does lifting work while you take tirzepatide?
+
+URL: https://liftwhileyoulose.com/learn/tirzepatide-lifting-trial/
+Updated: 2026-12-28
+
+A 2026 trial tested it. Here is what it found and what it leaves open.
+
+## The short answer
+
+Yes, for strength, in one trial. Over 40 weeks, people who took tirzepatide and lifted three times a week could lift more at the end than at the start. People who took tirzepatide alone could lift less. Both groups lost about 22 kg. [1]
+
+## What the trial did
+
+The trial included 120 adults with overweight or obesity. All of them took tirzepatide for 40 weeks. Half were randomly assigned to lift three times a week as well. They attended 91 percent of their lifting sessions. [1]
+
+## What happened to strength
+
+### Bench press
+
+Medicine only−4.09 kgMedicine and lifting+4.68 kg
+
+### Lat pulldown
+
+Medicine only−4.42 kgMedicine and lifting+8.58 kg
+
+### Knee extension
+
+Medicine only−4.42 kgMedicine and lifting+5.88 kg
+
+The bars show the average change in the most weight people could lift. [1]
+
+## What happened to weight, fat and lean tissue
+
+| Average change | Medicine only | Medicine and lifting |
+| --- | --- | --- |
+| Body weight | −22.61 kg | −22.28 kg |
+| Fat | −17.19 kg | −17.98 kg |
+| Lean soft tissue | −4.67 kg | −3.57 kg |
+
+The lifting group kept about 1.1 kg more lean tissue (95 percent confidence interval 0.43 to 1.75 kg). It still lost some. Lean soft tissue also includes water and organs, so it is a rough measure of muscle. [1]
+
+## What it cannot tell you
+
+- It tested tirzepatide. It does not show what happens with semaglutide or a pill.
+
+- It lasted 40 weeks. It does not show what happens after people stop.
+
+- People came to nine of every ten sessions. Results at home, with fewer sessions, may be smaller.
+
+- The authors report speaker fees from Eli Lilly, which makes tirzepatide, and from Novo Nordisk.
+
+## What you can do with it
+
+If you can train, train. Two sessions a week is the amount US guidelines ask of all adults, and it is where our free home sessions begin. Those sessions are lighter than the trial’s program and have not been tested. If you already use a gym, start with the beginner plan. Ask your prescriber first if you have a health condition.
+
+## Questions people ask
+
+**Q:** Did lifting make people lose more weight?
+
+No. Both groups lost about 22 kg, so the difference in body weight was small.
+
+**Q:** Did the lifting group gain muscle?
+
+On average, no. They lost less lean soft tissue than the other group, but they still lost some.
+
+**Q:** Do I have to lift three times a week?
+
+The trial tested three. It cannot say how two would compare.
+
+## References
+
+- Green DJ, et al. Resistance exercise to attenuate lean mass loss during tirzepatide therapy for obesity: a randomized controlled trial. Nature Medicine. 2026. doi.org/10.1038/s41591-026-04752-5
 
 ---
 
@@ -5448,75 +5523,52 @@ The evidence points to two levers. Eat enough protein: 1.2 to 1.6 g/kg of body w
 
 ---
 
-# GLP-1 weight-regain calculator
+# How much weight comes back after you stop?
 
 URL: https://liftwhileyoulose.com/off-ramp-calculator/
+Updated: 2026-12-28
 
-Free tool
+What two large trials measured, in one table.
 
-What happens to your weight after you stop, and how the muscle you kept changes the trajectory. Anchored to the STEP 1 trial data, honest about what is measured and what is modeled.
+## The short answer
 
-Illustrative projection, not a prediction or medical advice. On this curve, only the 12-month semaglutide cold-stop point is trial-measured; the muscle line is modeled. Decisions about stopping belong to you and your prescriber.
+In two large trials, people who stopped their medicine regained weight on average. In one of them, people who stayed on it kept losing. Neither trial tested whether lifting changes this. An average cannot predict what will happen to you.
 
-Example person: 170 lb, 40 lb lost. Change any field above to use your own numbers.
+## What the trials measured
 
-Projected regain (12 mo) Weight at 12 months Share of loss you keep Cold-stop baseline
+| Trial | What people did | What happened over the next year |
+| --- | --- | --- |
+| STEP 1 extension, semaglutide [1] | Stopped the medicine and the lifestyle program after 68 weeks | Average weight loss went from 17.3 percent to 5.6 percent. They regained about two thirds of what they had lost. |
+| SURMOUNT-4, tirzepatide [2] | Switched to placebo after 36 weeks | Regained 14.0 percent of their body weight. 16.6 percent of them kept at least 80 percent of their loss. |
+| SURMOUNT-4, tirzepatide [2] | Stayed on the medicine | Lost another 5.5 percent of their body weight |
 
-## Your weight over the next 12 months
+## Why the calculator is gone
 
-The red line is trial-measured (a full stop). The green line is your plan, modeled from it.
+This page used to draw a personal regain curve, with a second line for people who kept their muscle. No trial supports a personal forecast, and the muscle line was our own estimate. We removed both.
 
-Cold stop, no muscle plan (~two-thirds regained) Your plan
+## What you can do
 
-## Muscle across the four phases
+- Talk to your prescriber before you stop or change anything. Ask what the plan is if your weight comes back.
 
-One journey, two endings. Lines are shown as a percentage of your starting level. This is an illustrative diagram of the trajectory, not tied to the numbers above.
+- Write down your chair stand and push-up counts now, so you can see a change in strength later.
 
-Body weight (falls, then partly regains) Muscle held with protein + resistance training Muscle lost without countermeasures
+- Keep training. Lifting helps strength at any weight, even though nobody has tested its effect on regain here.
 
-Two endings from the same start. Run the calculator above to see which muscle line your plan follows.
+For more, read what we know about muscle after stopping.
 
-## How this is calculated (and the research behind it)
-
-The anchor is trial-measured. In the STEP 1 trial extension, people who stopped semaglutide regained about two-thirds of their lost weight within twelve months: mean net weight loss fell from 17.3 percent to 5.6 percent. [1] That two-thirds figure is the red line, and it is what the best available trial shows for a full stop. Most people face this transition, since roughly 65 percent discontinue within a year. [2]
-
-The muscle line is modeled, not measured. No trial isolates a muscle-preservation protocol against regain, so the calculator projects preserved muscle as reducing regain relative to a cold stop. The direction has support, since muscle is metabolically active tissue, but the exact size of the effect is an estimate. Treat the green line as a direction you can influence, not a promise.
-
-Why muscle changes the picture. Reviews of GLP-1 body-composition data place lean mass at anywhere from about 15 percent to 40 to 60 percent of total weight lost, [3] and in older adults dieting without a GLP-1, resistance training offset most diet-induced lean loss. [4] The regain risk is not only how many pounds return but their composition: regaining fat while muscle stays low trends toward sarcopenic obesity. [5] Arriving at your exit with muscle intact is the variable you most control.
-
-## The four phases, and where muscle decides the ending
-
-The diagram above traces the journey in four phases. During active loss the medication suppresses appetite and weight falls fast, and this is when composition is set, because without countermeasures anywhere from about 15 percent to 40 to 60 percent of what you lose can be lean mass. [3] The plateau is where weight settles. The off-ramp is where appetite returns: in the STEP 1 trial extension people regained about two-thirds of their lost weight within a year of stopping semaglutide, and since roughly 65 percent of users discontinue within twelve months, most people reach this phase. [1] [2] Maintenance is the ending, and it splits in two. If you preserved muscle on the way down, you arrive with more metabolically active tissue and more reserve. If you did not, weight can return as fat while muscle stays low, the pattern that trends toward sarcopenic obesity. [5] The muscle you build during the loss phase is the reserve you spend later.
-
-## Honest limits
-
-The two-thirds figure comes from one population (semaglutide, STEP 1) and your result may differ. For tirzepatide (Zepbound, Mounjaro), the SURMOUNT-4 trial points the same way: people switched to placebo after 36 weeks regained 14.0 percent of their body weight over the next year, and only 16.6 percent kept at least 80 percent of their loss. [6] The muscle adjustment is an illustrative projection, not a trial outcome, and the curve shape assumes regain is front-loaded and then plateaus. This is a planning tool to show the shape of the risk and the levers you hold, not a prediction of your body. Decisions about staying on or stopping a GLP-1 belong to you and your prescriber.
-
-## Frequently asked
+## Questions people ask
 
 **Q:** How much weight do people regain after stopping a GLP-1?
 
-In the best-documented trial, the STEP 1 extension, participants regained about two-thirds of their lost weight within a year of stopping semaglutide: mean net weight loss fell from 17.3 percent at the end of treatment to 5.6 percent twelve months later. That is the trial-level expectation for a full stop with nothing replacing the medication's effect on appetite.
+In the STEP 1 extension, people regained about two thirds of the weight they had lost within a year of stopping semaglutide. In SURMOUNT-4, people switched from tirzepatide to placebo regained 14.0 percent of their body weight over a year.
 
-**Q:** Why does preserving muscle matter for regain?
+**Q:** Does lifting prevent weight regain?
 
-Muscle is metabolically active tissue, so arriving at your exit with more of it means a higher resting metabolism and more reserve. The bigger risk is composition: if you regain fat while muscle stays low, you trend toward a sarcopenic-obesity pattern. The loss phase, while you are still on the medication, is when you have the most control over how much muscle you carry into maintenance.
-
-**Q:** What happens to muscle across the phases of a GLP-1 journey?
-
-There are four phases. In active loss, weight falls fast and composition is set, since without countermeasures anywhere from about 15 percent to 40 to 60 percent of what you lose can be lean mass. The plateau is where weight settles. The off-ramp is where appetite returns: in the STEP 1 trial extension, people regained about two-thirds of their lost weight within a year of stopping semaglutide. Maintenance is the ending, and it splits by how much muscle you kept: preserve it during the loss phase and you carry a reserve into maintenance; lose it and weight can return as fat while muscle stays low, the pattern that trends toward sarcopenic obesity.
+We do not know. Neither trial tested it.
 
 ## References
 
 - Wilding JPH, et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: the STEP 1 trial extension. Diabetes, Obesity & Metabolism. 2022. pmc.ncbi.nlm.nih.gov/articles/PMC9542252
-
-- Trends in 1-year persistence and adherence among initiators of weight-loss-indicated GLP-1 receptor agonists. 2024. pmc.ncbi.nlm.nih.gov/articles/PMC12948759
-
-- Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728
-
-- Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423
-
-- Weight cycling and its effects on muscle mass, sarcopenia and sarcopenic obesity. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12534291
 
 - Aronne LJ, Sattar N, Horn DB, et al. Continued treatment with tirzepatide for maintenance of weight reduction in adults with obesity: the SURMOUNT-4 randomized clinical trial. JAMA. 2024;331(1):38–48. doi.org/10.1001/jama.2023.24945
 
@@ -5530,7 +5582,7 @@ Free tool
 
 A protein calculator for Ozempic, Wegovy, Mounjaro and Zepbound: your daily protein target and per-meal grams, your calorie target and macros, plus a projection of how much muscle you keep with versus without enough protein and training. Built on published equations, not guesses.
 
-Population-based estimates, not medical advice. It gives no medical or dosing advice. Confirm calorie and protein targets with your clinician, especially the calorie floor and, with kidney disease, protein.
+Population-based estimates, not medical advice. It gives no medical or dosing advice. Confirm calorie and protein targets with your clinician, especially the calorie floor and, with kidney disease, protein. The protein range uses your actual weight, which can overestimate what a heavier person needs. The same four-society paper offers 80 to 120 g a day as a simpler option.
 
 Example person: woman, 45, 66 in, 210 lb, goal 170 lb, light activity, about 1 lb a week. Change any field above to use your own numbers.
 
