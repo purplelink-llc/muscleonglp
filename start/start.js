@@ -118,5 +118,7 @@
     clearTimeout(sure); sure = 0; S.clear(); b.textContent = "Delete my record"; $("session").hidden = true; $("done").hidden = true; refresh(); $("rec-say").textContent = "Deleted from this browser.";
   });
   $("print").addEventListener("click", function () { type = "full"; $("session").hidden = false; paint(); window.print(); });
+  // Printing shows the session on paper only; on screen it stays behind the safety check.
+  window.addEventListener("afterprint", gate);
   $("needs-js").hidden = false; refresh();
 })();

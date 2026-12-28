@@ -1176,8 +1176,12 @@ footer a, .foot-col a { color: #fff; }
 @media print {
   .h-hero, .band, .move { padding: 8px 0 !important; background: #fff !important; }
   .fig-play, .acts, .s-choice, .no-print { display: none !important; }
-  .move { break-inside: avoid; }
-  .pose svg { max-width: 150px; }
+  .move, .band ul, .band ol { break-inside: avoid; }
+  .pose svg { max-width: 110px; }
+  .sets { display: none !important; }
+  .h-hero *, .band *, .move * { color: #000 !important; }
+  .band h2, .band h3 { break-after: avoid; }
+  .band ul, .band ol, .move ol { margin-block: 4px; } .move p { margin-block: 2px; }
 }
 
 /* Hub pages: a yellow head, then plain lists grouped by question. */
