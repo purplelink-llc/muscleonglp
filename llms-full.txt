@@ -787,7 +787,7 @@ The flip side of "can't I just do cardio" is the worry that adding cardio to a l
 
 ## How to combine them
 
-Three practical rules turn the research above into a weekly plan. Make resistance training the non-negotiable anchor. Two to three sessions a week covering the major movement patterns, squat, hinge, push, pull, is what actually produces the 93.5 percent lean-mass protection cited above; nothing about adding cardio replaces this. If you have no equipment, our No-Gym Plan lays out a full bodyweight-only version. Add cardio for your heart, not instead of the weights. Public-health guidance recommends at least 150 to 300 minutes of moderate aerobic activity per week alongside muscle-strengthening work on two or more days, and a daily step target of 6,000 to 10,000 is a legitimate low-impact way to hit much of that volume. [9] Separate hard efforts, or lift first if you must combine them. Put your hardest runs and your heaviest leg day on different days where your schedule allows, and when they land in the same session, do resistance training first. [4] [8]
+Three practical rules turn the research above into a weekly plan. Make resistance training the non-negotiable anchor. Two to three sessions a week covering the major movement patterns, squat, hinge, push, pull, is what actually produces the 93.5 percent lean-mass protection cited above; nothing about adding cardio replaces this. If you train at home, our No-Gym Plan lays out a full bodyweight-only version. Add cardio for your heart, not instead of the weights. Public-health guidance recommends at least 150 to 300 minutes of moderate aerobic activity per week alongside muscle-strengthening work on two or more days, and a daily step target of 6,000 to 10,000 is a legitimate low-impact way to hit much of that volume. [9] Separate hard efforts, or lift first if you must combine them. Put your hardest runs and your heaviest leg day on different days where your schedule allows, and when they land in the same session, do resistance training first. [4] [8]
 
 For a full breakdown of which specific exercises do the most for muscle preservation and how often to train them, see our exercise guide. If a lack of equipment is what has kept you on cardio-only, bodyweight training builds muscle by the same mechanism once it is loaded and progressed hard enough.
 
@@ -5337,11 +5337,11 @@ A 2026 trial tested it. Here is what it found and what it leaves open.
 
 ## The short answer
 
-Yes, for strength, in one trial. Over 40 weeks, people who took tirzepatide and lifted three times a week could lift more at the end than at the start. People who took tirzepatide alone could lift less. Both groups lost about 22 kg. This has not been shown for semaglutide or for our home sessions. [1]
+Yes, for strength, in one trial. Over 40 weeks, people who took tirzepatide and lifted three times a week could lift more at the end than at the start. People who took it and kept to their usual activity could lift less. Both groups lost about 22 kg. This has not been shown for semaglutide or for our home sessions. [1]
 
 ## What the trial did
 
-The trial included 120 adults with overweight or obesity. All of them took tirzepatide for 40 weeks. Half were randomly assigned to lift three times a week as well. The other half kept up their usual activity. They attended 91 percent of their lifting sessions. [1]
+The trial included 120 adults with overweight or obesity. All of them took tirzepatide for 40 weeks. Half were randomly assigned to lift three times a week as well. The other half kept up their usual activity. The lifting group attended 91 percent of its sessions. [1]
 
 ## What happened to strength
 
@@ -5381,7 +5381,7 @@ The lifting group kept about 1.1 kg more lean tissue (95 percent confidence inte
 
 ## What you can do with it
 
-If you can train, train. Two sessions a week is the amount US guidelines ask of all adults, and it is where our free home sessions begin. Those sessions are lighter than the trial’s program and have not been tested. If you already use a gym, start with the beginner plan. Ask your prescriber first if you have a health condition.
+If you can train, train. US guidelines ask adults to train all their major muscle groups on at least two days a week, and our free home sessions start at two. Those sessions are lighter than the trial’s program and have not been tested. If you already use a gym, start with the beginner plan. Ask your prescriber first if you have a health condition.
 
 ## Questions people ask
 
@@ -5499,11 +5499,11 @@ Total burn (TDEE). BMR is multiplied by a physical-activity factor (1.2 sedentar
 
 Weight-loss trajectory. The pace-to-deficit conversion uses the classic estimate that about 7,700 kcal equals one kilogram of body weight (3,500 kcal per pound). [3] This is a first approximation. Real loss slows over time as metabolism adapts, so a dynamic model predicts less than a straight line at the far end. [4] Treat the timeline as a planning estimate, not a promise.
 
-Protein target. The target is 1.2 to 1.6 g/kg a day, the protein goal in the 2025–2030 Dietary Guidelines for Americans [5] and the range a GLP-1 advisory from four medical societies uses. In a review of training studies, the benefit to fat-free mass leveled off near 1.6 g/kg. [6] The macro row uses 1.2 g/kg, the low end. People with kidney disease should ask a clinician before raising protein. The target is split across your chosen number of meals because distribution matters more than any single dose. [7]
+Protein target. The target is 1.2 to 1.6 g/kg a day, the protein goal in the 2025–2030 Dietary Guidelines for Americans [5] and the range a GLP-1 advisory from four medical societies uses. In a review of training studies, the benefit to fat-free mass leveled off near 1.6 g/kg. [6] The macro row uses 1.2 g/kg, the low end. People with kidney disease should ask a clinician before raising protein. The target is split across your chosen number of meals to make it easier to eat. One review of muscle-building studies suggests spreading protein over at least four meals a day. [7]
 
 Macros and fiber. The macro row sets protein at 1.2 g/kg, fat at 25 percent of the calorie target (inside the 20 to 35 percent range the National Academies give for adults), and carbohydrate as what remains. [8] Fiber is 14 g per 1,000 calories, the Dietary Guidelines figure. [9] Fiber matters on a GLP-1 because constipation is one of the most common side effects. Raise it gradually and with fluids, since a sudden jump can worsen bloating.
 
-Meal timing on a small appetite. The same distribution logic is why the meal planner lets you spread the target across three to five meals: dividing protein into moderate servings through the day supports muscle better than concentrating it in one or two large meals, which is hard to eat anyway when a GLP-1 has cut your hunger. [7] On low-appetite days, eat protein first, front-load it earlier when hunger is highest, use liquid sources like a shake or Greek yogurt.
+Meal timing on a small appetite. The meal planner spreads the target across three to five meals, because one or two large meals are hard to eat when a GLP-1 has cut your hunger. On low-appetite days, eat protein first, front-load it earlier when hunger is highest, use liquid sources like a shake or Greek yogurt.
 
 What this page no longer estimates. It used to draw how much muscle you would keep with and without a plan. No trial supports a personal forecast, so we removed it. Reviews put lean mass at anywhere from about 15 percent to 40 to 60 percent of the weight lost on a GLP-1, depending on the study. [10] In the 2026 tirzepatide lifting trial, lean soft tissue was about 21 percent of the average weight lost on the medicine with usual activity (4.67 of 22.61 kg), and about 16 percent with lifting three times a week (3.57 of 22.28 kg). [11]
 
@@ -5519,7 +5519,7 @@ Obesity guidelines suggest 1,200 to 1,500 calories a day for women and 1,500 to 
 
 **Q:** How much protein do I need on Zepbound or Mounjaro?
 
-The same as on any GLP-1: the target is set by your body weight, not the drug. The calculator uses 1.2 to 1.6 g per kilogram a day, the range the 2025-2030 Dietary Guidelines and a four-society GLP-1 advisory use. For a 210 lb (95 kg) person that is about 114 to 152 g a day. Lean-mass studies used 1.6 to 2.2 g/kg (152 to 209 g at that weight); the calculator shows that range beside the target.
+The same as on any GLP-1: the target is set by your body weight, not the drug. The calculator uses 1.2 to 1.6 g per kilogram a day, the range the 2025-2030 Dietary Guidelines and a four-society GLP-1 advisory use. For a 210 lb (95 kg) person that is about 114 to 152 g a day.
 
 **Q:** How does this calculator estimate my calories?
 
@@ -5527,11 +5527,11 @@ It uses the Mifflin-St Jeor equation for basal metabolic rate (BMR), the most va
 
 **Q:** How much protein does it recommend, and of what type?
 
-It applies 1.2 to 1.6 g per kilogram of body weight a day, the range the 2025-2030 Dietary Guidelines and a four-society GLP-1 advisory use, split across four meals. Hit it from complete, leucine-rich sources; collagen is low in leucine and does little for muscle despite the label.
+It applies 1.2 to 1.6 g per kilogram of body weight a day, the range the 2025-2030 Dietary Guidelines and a four-society GLP-1 advisory use, split across the three, four or five meals you choose. Hit it from complete, leucine-rich sources; collagen is low in leucine and does little for muscle despite the label.
 
 **Q:** What macros should I eat on a GLP-1?
 
-Protein first: 1.2 to 1.6 g per kilogram of body weight a day, the GLP-1 advisory range; in lean-mass studies the benefit leveled off near 1.6 g/kg, so the macro row uses 1.6. Fat at 20 to 35 percent of calories is the adult range the National Academies give; the calculator uses 25 percent. Carbohydrate fills the rest of the calorie target. The calculator shows all three in grams for your numbers.
+Protein first: 1.2 to 1.6 g per kilogram of body weight a day, the GLP-1 advisory range. The macro row uses 1.2 g/kg, the low end. Fat at 20 to 35 percent of calories is the adult range the National Academies give; the calculator uses 25 percent. Carbohydrate fills the rest of the calorie target. The calculator shows all three in grams for your numbers.
 
 **Q:** How much fiber should I eat on a GLP-1?
 
@@ -5543,7 +5543,7 @@ Yes. Choose your sex first: the Mifflin-St Jeor equation uses a different consta
 
 **Q:** How should I time meals when a GLP-1 has killed my appetite?
 
-Spread your daily protein across three to five smaller meals rather than one or two large ones, because distributing protein through the day supports muscle better than loading it into a single meal. On a small appetite, eat protein first before other foods, front-load it earlier in the day when hunger is highest, lean on liquid sources like a shake or Greek yogurt on nausea days. The calculator's meal planner shows the per-meal grams for the number of meals you choose.
+Spread your daily protein across three to five smaller meals rather than one or two large ones. Smaller servings are easier to eat when you are not hungry. On a small appetite, eat protein first before other foods, front-load it earlier in the day when hunger is highest, lean on liquid sources like a shake or Greek yogurt on nausea days. The calculator's meal planner shows the per-meal grams for the number of meals you choose.
 
 ## References
 
@@ -5659,7 +5659,7 @@ Free tool
 
 See what the average person lost on Wegovy, Ozempic, Zepbound, Mounjaro or Foundayo in the main trials, applied to your weight.
 
-Short answer. In the main trials, the average adult without diabetes lost 14.9% of body weight on Wegovy over 68 weeks and 15.0 to 20.9% on Zepbound or Mounjaro over 72 weeks. [1,2] People with type 2 diabetes lost less (7.0 to 9.6%). [3] Studies put anywhere from about 15% to 40 to 60% of that loss as lean mass, and protein plus resistance training push it toward the low end. [4]
+Short answer. In the main trials, the average adult without diabetes lost 14.9% of body weight on Wegovy over 68 weeks and 15.0 to 20.9% on Zepbound or Mounjaro over 72 weeks. [1,2] People with type 2 diabetes lost less (7.0 to 9.6%). [3] Studies put anywhere from about 15% to 40 to 60% of that loss as lean mass. In one tirzepatide trial, people who also lifted lost less lean tissue. [4]
 
 A trial average, not a prediction. Individual results in every trial ranged widely around these averages. This gives no medical or dosing advice. Your prescriber sets your dose.
 
@@ -5673,13 +5673,13 @@ Get your daily range from the protein calculator.
 
 ## Every option side by side
 
-Average percent weight loss in each trial's treatment arm. Sources: STEP 1, STEP 2, SURMOUNT-1, retatrutide phase 2. [1–5]
+Average percent weight loss in each trial's treatment arm. Trials: STEP 1, STEP 2, STEP UP, SURMOUNT-1, ATTAIN-1, OASIS 4 and retatrutide phase 2. [5] Each trial is in the reference list.
 
 ## How this calculator works
 
 The calculator applies one number to your weight: the average percent change in the treatment arm of each drug's main trial. STEP 1 tested semaglutide 2.4 mg (Wegovy) in 1,961 adults without diabetes for 68 weeks. [1] STEP 2 tested semaglutide 1 mg and 2.4 mg in adults with type 2 diabetes for 68 weeks. [3] SURMOUNT-1 tested tirzepatide 5, 10 and 15 mg (Zepbound, Mounjaro) in adults without diabetes for 72 weeks. [2] STEP UP tested the higher 7.2 mg semaglutide dose against 2.4 mg and placebo in adults with obesity and without diabetes for 72 weeks: 18.7 percent average loss on 7.2 mg, 15.6 percent on 2.4 mg and 3.9 percent on placebo. [6] The retatrutide figure comes from a 48-week phase 2 trial of a drug that is not yet approved. [5]
 
-The placebo figure matters as much as the drug figure. Every arm in these trials, placebo included, received diet and physical activity counseling. Therefore the gap between the two numbers is the drug's effect, and the placebo number is what the lifestyle advice alone produced.
+The placebo figure matters as much as the drug figure. Every arm in these trials, placebo included, received diet and physical activity counseling. Therefore the gap between the two numbers is the drug's effect, and the placebo group received the same counseling.
 
 Reviews of the trial data put lean mass (muscle plus water and organs) at anywhere from about 15% to 40 to 60% of GLP-1 weight loss, depending on the study. [4] The page used to split your own loss into fat and lean mass. We removed that because no trial supports a personal forecast. The lifting trial figures above come from one study of 120 adults. [7]
 
@@ -5711,7 +5711,7 @@ About 13.6 percent of body weight on average. The Wegovy pill is semaglutide tak
 
 **Q:** How much of GLP-1 weight loss is muscle?
 
-Reviews of the trial data put lean mass at anywhere from about 15% to 40 to 60% of the weight lost, depending on the study. Protein of 1.2 to 1.6 g/kg a day and regular resistance training are the two levers with evidence for moving it toward the low end. The full answer is here.
+Reviews of the trial data put lean mass at anywhere from about 15% to 40 to 60% of the weight lost, depending on the study. In one tirzepatide trial, people who also lifted three times a week lost less lean tissue. The full answer is here.
 
 ## References
 

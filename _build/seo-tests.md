@@ -67,3 +67,8 @@ Home tests and Ozempic face were the last two rewrite-free "crawled, not indexed
 group is now only /learn/glp1-muscle-loss-statistics/. Primary metric: Google position and impressions per page,
 28 days before vs after (matched weekdays), minus the control batch from test 1; for the two unindexed pages,
 indexing status first. Read-out: 2026-11-25 or later.
+
+## Tests 1 to 5 ended on 2026-12-28
+The full makeover changed the navigation, internal links, design and many summaries on every page at once, so no
+before/after read from tests 1 to 5 is valid past that date. Do not start a new page test before the makeover's own
+read-out on 2027-04-12.

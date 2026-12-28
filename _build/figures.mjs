@@ -13,7 +13,7 @@ for (const f of ["index.html", "start/index.html"]) {
   const out = s.replace(/(<div [^>]*data-fig="(\w+)"([^>]*)>)[\s\S]*?<\/div><!--\/fig-->/g, (_, open, id) => {
     const m = FIG.MOVES[id];
     const single = open.includes("data-fig-once");
-    const pose = (t, i) => `<figure>${FIG.svg(id, t, m.desc[i])}<figcaption>${i ? "Finish" : "Start"}</figcaption></figure>`;
+    const pose = (t, i) => `<figure>${FIG.svg(id, t, m.desc[i])}<figcaption>${i ? "Halfway" : "Start"}</figcaption></figure>`;
     return open + (single ? FIG.svg(id, 0, `${m.name}. ${m.desc[0]} ${m.desc[1]}`) : pose(0, 0) + pose(1, 1)) + "</div><!--/fig-->";
   });
   if (out !== s) { stale++; if (!process.argv.includes("--check")) fs.writeFileSync(f, out); }

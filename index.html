@@ -55,7 +55,7 @@
    "name": "What if I feel sick?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Choose the short session or rest. Rest counts as a normal choice here, and the plan waits for you. If you cannot keep fluids down, stop training and call your prescriber."
+    "text": "Rest, or do the short session if you feel up to it. Do not train while you are vomiting. If you cannot keep fluids down, call your prescriber today."
    }
   },
   {
@@ -139,7 +139,7 @@
       <p class="fine">Use the same chair and the same distance from the wall, or the two counts cannot be compared. Both moves get easier as you get lighter, so a higher count does not prove you added muscle. If stairs or getting up from a chair are becoming harder, tell your prescriber.</p>
       <div class="acts"><a class="btn btn-primary" href="/start/#count">Record my first count</a></div>
     </div>
-    <div class="pose" style="--fig-ground:var(--bg-alt)" data-fig="wall"><figure><svg viewBox="20 -14 270 258" role="img" aria-label="Standing at arm&#39;s length from a wall, hands flat on it at chest height, body straight."><path d="M250 14h18v222h-18z" fill="#A9AFBA"/><path d="M0 236h320v8H0z" fill="#16181D"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M155.2 118.8L138.0 174.2L112.0 226.0L133.0 230.0" stroke="#16181D" stroke-width="14"/><path d="M155.2 118.8L178.0 62.0" stroke="#16181D" stroke-width="19"/></g><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M178.0 62.0L209.2 79.9L244.0 84.0" stroke="var(--fig-ground, #fff)" stroke-width="17"/><path d="M178.0 62.0L209.2 79.9L244.0 84.0" stroke="#16181D" stroke-width="11"/></g><circle cx="190.8" cy="35.1" r="14" fill="#16181D"/></svg><figcaption>Start</figcaption></figure><figure><svg viewBox="20 -14 270 258" role="img" aria-label="Elbows bent, chest close to the wall, body still straight."><path d="M250 14h18v222h-18z" fill="#A9AFBA"/><path d="M0 236h320v8H0z" fill="#16181D"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M181.5 133.6L150.6 182.7L112.0 226.0L133.0 230.0" stroke="#16181D" stroke-width="14"/><path d="M181.5 133.6L218.0 85.0" stroke="#16181D" stroke-width="19"/></g><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M218.0 85.0L233.6 117.4L244.0 84.0" stroke="var(--fig-ground, #fff)" stroke-width="17"/><path d="M218.0 85.0L233.6 117.4L244.0 84.0" stroke="#16181D" stroke-width="11"/></g><circle cx="237.4" cy="61.8" r="14" fill="#16181D"/></svg><figcaption>Finish</figcaption></figure></div><!--/fig-->
+    <div class="pose" style="--fig-ground:var(--bg-alt)" data-fig="wall"><figure><svg viewBox="20 -14 270 258" role="img" aria-label="Standing at arm&#39;s length from a wall, hands flat on it at chest height, body straight."><path d="M250 14h18v222h-18z" fill="#A9AFBA"/><path d="M0 236h320v8H0z" fill="#16181D"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M155.2 118.8L138.0 174.2L112.0 226.0L133.0 230.0" stroke="#16181D" stroke-width="14"/><path d="M155.2 118.8L178.0 62.0" stroke="#16181D" stroke-width="19"/></g><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M178.0 62.0L209.2 79.9L244.0 84.0" stroke="var(--fig-ground, #fff)" stroke-width="17"/><path d="M178.0 62.0L209.2 79.9L244.0 84.0" stroke="#16181D" stroke-width="11"/></g><circle cx="190.8" cy="35.1" r="14" fill="#16181D"/></svg><figcaption>Start</figcaption></figure><figure><svg viewBox="20 -14 270 258" role="img" aria-label="Elbows bent, chest close to the wall, body still straight."><path d="M250 14h18v222h-18z" fill="#A9AFBA"/><path d="M0 236h320v8H0z" fill="#16181D"/><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M181.5 133.6L150.6 182.7L112.0 226.0L133.0 230.0" stroke="#16181D" stroke-width="14"/><path d="M181.5 133.6L218.0 85.0" stroke="#16181D" stroke-width="19"/></g><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M218.0 85.0L233.6 117.4L244.0 84.0" stroke="var(--fig-ground, #fff)" stroke-width="17"/><path d="M218.0 85.0L233.6 117.4L244.0 84.0" stroke="#16181D" stroke-width="11"/></g><circle cx="237.4" cy="61.8" r="14" fill="#16181D"/></svg><figcaption>Halfway</figcaption></figure></div><!--/fig-->
   </div>
 </section>
 
@@ -169,7 +169,7 @@
         <p class="field-error" id="htError" role="alert" hidden></p>
         <div class="ht-out" id="htOut" role="status" hidden>
           <p class="ht-n"><span id="htRange"></span> of protein a day</p>
-          <p class="ht-meal">Over four meals, that is <span id="htMeal"></span> each.</p>
+          <p class="ht-meal">Split over four meals, that is <span id="htMeal"></span> each.</p>
           <p class="ht-study" id="htHigh" hidden>This number may be too high for you. The paper warns that using actual weight can overestimate what a heavier person needs. Its simpler option is 80 to 120 g a day.</p>
         </div>
       </form>
@@ -208,11 +208,11 @@
     <div>
       <h2>Who writes this</h2>
       <p class="say">Purplelink LLC publishes this site. Nobody here is a clinician.</p>
-      <p class="fine">We read the trials, link every claim to its source and say what a study cannot show. If you find a mistake, <a href="/contact/">tell us</a> and we will correct it. The <a href="/editorial-policy/">editorial policy</a> explains how we use AI and how the site makes money.</p>
+      <p class="fine">We link to the studies behind our main health claims and say what a study cannot show. If you find a mistake, <a href="/contact/">tell us</a> and we will correct it. The <a href="/editorial-policy/">editorial policy</a> explains how we use AI and how the site makes money.</p>
       <p class="fine" id="pricing">We sell <a href="/guides/">PDF guides</a>. Everything on this page is free.</p>
     </div>
     <div class="faq-list">
-      <details><summary>Do I need a gym?</summary><p>No. The sessions use a chair, a wall and a backpack. If you already go to a gym, the <a href="/learn/beginner-resistance-training-glp1/">beginner guide to machines</a> is a better place to start.</p></details><details><summary>What if I feel sick?</summary><p>Choose the short session or rest. Rest counts as a normal choice here, and the plan waits for you. If you cannot keep fluids down, stop training and call your prescriber.</p></details><details><summary>Does this apply to semaglutide?</summary><p>Nobody knows how closely. The trial on this page tested tirzepatide. We have not found a published trial that tests lifting for strength during semaglutide treatment.</p></details><details><summary>What do you do with my data?</summary><p>Your sessions and counts stay in your own browser. We never receive them. The site counts how many people start and finish a session, without names or cookies of its own. If you join the email list, we store your address to send it.</p></details>
+      <details><summary>Do I need a gym?</summary><p>No. The sessions use a chair, a wall and a backpack. If you already go to a gym, the <a href="/learn/beginner-resistance-training-glp1/">beginner guide to machines</a> is a better place to start.</p></details><details><summary>What if I feel sick?</summary><p>Rest, or do the short session if you feel up to it. Do not train while you are vomiting. If you cannot keep fluids down, call your prescriber today.</p></details><details><summary>Does this apply to semaglutide?</summary><p>Nobody knows how closely. The trial on this page tested tirzepatide. We have not found a published trial that tests lifting for strength during semaglutide treatment.</p></details><details><summary>What do you do with my data?</summary><p>Your sessions and counts stay in your own browser. We never receive them. The site counts how many people start and finish a session, without names or cookies of its own. If you join the email list, we store your address to send it.</p></details>
     </div>
   </div>
 </section>
