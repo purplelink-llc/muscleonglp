@@ -33,6 +33,11 @@ export default async function handler(request, context) {
   if (request.headers.get("dnt") === "1" || request.headers.get("sec-gpc") === "1") return done();
   if (BOT_RE.test(request.headers.get("user-agent") || "")) return done();
 
+  // Browsers say where a request came from. Another site's page cannot add to our counts.
+  const site = request.headers.get("sec-fetch-site"), origin = request.headers.get("origin");
+  if (site && site !== "same-origin") return done();
+  try { if (origin && new URL(origin).host !== new URL(request.url).host) return done(); } catch (_) { return done(); }
+
   let b;
   try {
     const text = await request.text();

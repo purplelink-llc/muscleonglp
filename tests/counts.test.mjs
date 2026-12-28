@@ -63,6 +63,15 @@ test("Do Not Track, Global Privacy Control, bots, unknown types, bad paths and b
   assert.deepEqual(week(), {});
 });
 
+test("a page on another site cannot add to the counts", async () => {
+  reset();
+  await send({ t: "pageview", p: "/" }, { "sec-fetch-site": "cross-site" });
+  await send({ t: "pageview", p: "/" }, { origin: "https://elsewhere.example" });
+  assert.equal(stores.analytics?.size || 0, 0);
+  await send({ t: "pageview", p: "/" }, { "sec-fetch-site": "same-origin", origin: "https://x" });
+  assert.equal(stores.analytics.size, 1);
+});
+
 test("calculators and sessions only raise weekly totals", async () => {
   reset();
   await send({ t: "calc_use", m: "protein", p: "/protein-calculator/" });

@@ -20,7 +20,7 @@ const KINDS = ["full", "short"];
 const CLICKS = ["menu", "link", "button", "buy", "other"];
 const PRICE_BANDS = ["lt5s", "5to15s", "15to60s", "gt60s"];
 const SCROLL = [25, 50, 75, 100];
-const EUROPE = new Set("AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH".split(" "));
+const EUROPE = new Set("AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH AL AD BA BY FO GG GI IM JE MC MD ME MK RS SM UA VA XK".split(" "));
 const CAMPAIGNS = new Set("youtube instagram facebook linkedin bluesky threads mastodon tiktok pinterest reddit x email newsletter outreach purplelink".split(" "));
 
 /** The ISO week of a date (UTC), e.g. "2026-W53", moved back by `ago` weeks. */
