@@ -78,6 +78,7 @@
 }
 </script>
 <link rel="icon" type="image/png" href="/assets/brand-favicon.png">
+<link rel="preload" href="/assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6407975157274256" crossorigin="anonymous"></script>
 </head>
@@ -86,14 +87,13 @@
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="/"><img class="brand-logo" src="/assets/brand-64.png" alt="" width="32" height="32"> Lift While You Lose</a>
+    <a class="brand" href="/"><svg class="brand-logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#16181D"/><circle cx="16" cy="16" r="10" fill="none" stroke="#FFC72C" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#FFC72C"/></svg> Lift While You Lose</a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="/research/">Research</a>
+      <a href="/start/">Start</a>
+      <a href="/protein-calculator/">Protein</a>
       <a href="/learn/">Learn</a>
+      <a href="/evidence/">Evidence</a>
       <a href="/guides/">Guides</a>
-      <a href="/tools/">Calculators</a>
-      <a href="/#evidence">The Evidence</a>
-      <a class="btn btn-primary nav-cta" href="/#pricing">The Full Handbook</a>
     </nav>
   </div>
 </header>
@@ -238,7 +238,6 @@
         <ul>
           <li><a href="/learn/home-tests-muscle-loss-glp1/">5 at-home ways to tell if you're losing muscle on a GLP-1</a></li>
           <li><a href="/learn/signs-of-muscle-loss-glp1/">Signs of muscle loss on a GLP-1</a></li>
-          <li><a href="/lean-body-mass-calculator/">Lean body mass calculator</a></li>
           <li><a href="/learn/best-exercises-preserve-muscle-glp1/">The best exercises to preserve muscle on a GLP-1</a></li>
           <li><a href="/guides/tracker/">The Muscle-on-GLP-1 Tracker: a weekly log with a strength check</a></li>
         </ul>
@@ -247,7 +246,7 @@
         <h2>References</h2>
         <ol>
           <li id="ref-1">Cruz-Jentoft AJ, Bahat G, Bauer J, et al. Sarcopenia: revised European consensus on definition and diagnosis. <em>Age and Ageing.</em> 2019;48(1):16-31. <a href="https://academic.oup.com/ageing/article/48/1/16/5126243">academic.oup.com/ageing/article/48/1/16/5126243</a></li>
-          <li id="ref-2">Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. <em>Diabetes, Obesity &amp; Metabolism.</em> 2024. <a href="https://doi.org/10.1111/dom.15728">doi.org/10.1111/dom.15728</a></li>
+          <li id="ref-2">Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. <em>Diabetes, Obesity &amp; Metabolism.</em> 2024. <a href="https://doi.org/10.1111/dom.15728">doi.org/10.1111/dom.15728</a></li>
           <li id="ref-3">Muñoz-Bermejo L, Adsuar JC, Mendoza-Muñoz M, et al. Test-retest reliability of five times sit to stand test (FTSST) in adults: a systematic review and meta-analysis. <em>Biology.</em> 2021;10(6):510. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8228261/">pmc.ncbi.nlm.nih.gov/articles/PMC8228261</a></li>
           <li id="ref-4">Dodds RM, Syddall HE, Cooper R, et al. Grip strength across the life course: normative data from twelve British studies. <em>PLOS ONE.</em> 2014;9(12):e113637. <a href="https://doi.org/10.1371/journal.pone.0113637">doi.org/10.1371/journal.pone.0113637</a></li>
           <li id="ref-5">Bohannon RW. Reference values for the five-repetition sit-to-stand test: a descriptive meta-analysis of data from elders. <em>Perceptual and Motor Skills.</em> 2006;103(1):215-222. <a href="https://doi.org/10.2466/pms.103.1.215-222">doi.org/10.2466/pms.103.1.215-222</a></li>
@@ -263,17 +262,42 @@
 
 <footer>
   <div class="wrap">
-    <p class="foot-disclaimer">This tool is educational and does not constitute medical advice. These checks are screening cut-offs, not a diagnosis. It gives no medical or dosing advice. Consult a qualified healthcare provider before starting, changing or stopping a medication, or changing your nutrition or exercise program.</p>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/"><svg class="brand-logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#FFC72C"/><circle cx="16" cy="16" r="10" fill="none" stroke="#16181D" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#16181D"/></svg> Lift While You Lose</a>
+        <p>Strength training and protein for people taking a GLP-1.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h2>Do</h2>
+          <a href="/start/">Home strength sessions</a>
+          <a href="/protein-calculator/">Protein calculator</a>
+          <a href="/protein-food-calculator/">Protein in foods</a>
+          <a href="/muscle-strength-check/">Strength check</a>
+          <a href="/tools/">All calculators</a>
+        </div>
+        <div class="foot-col">
+          <h2>Read</h2>
+          <a href="/learn/">Articles</a>
+          <a href="/evidence/">Evidence library</a>
+          <a href="/research/">Weekly research</a>
+          <a href="/learn/glossary/">Glossary</a>
+          <a href="/guides/">Guides</a>
+        </div>
+        <div class="foot-col">
+          <h2>About</h2>
+          <a href="/about/">Who runs this site</a>
+          <a href="/editorial-policy/">Editorial policy</a>
+          <a href="/contact/">Contact and corrections</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+        </div>
+      </div>
+    </div>
+    <p class="foot-disclaimer">This site is for education. It is not medical advice, diagnosis or treatment, and nobody here is your clinician. Ask your prescriber before you start an exercise program or change how you eat, and never change a medication because of something you read here. The site gives no advice on getting, dosing or sourcing any medicine.</p>
     <div class="foot-legal">
-      <span>&copy; 2026 Lift While You Lose. All rights reserved.</span>
-      <span><a href="/terms/">Terms of Service</a></span>
-      <span><a href="/about/">About</a></span>
-      <span><a href="/contact/">Contact</a></span>
-      <span><a href="/editorial-policy/">Editorial policy</a></span>
-      <span><a href="/for-clinicians/">For clinicians</a></span>
-      <span><a href="/learn/glossary/">Glossary</a></span>
-      <span><a href="/privacy/">Privacy</a></span>
-      <span>Not affiliated with Novo Nordisk, Eli Lilly, or any medication manufacturer.</span>
+      <span>&copy; 2026 Purplelink LLC, publisher of Lift While You Lose.</span>
+      <span>Not affiliated with Novo Nordisk, Eli Lilly or any other medicine maker.</span>
     </div>
   </div>
 </footer>

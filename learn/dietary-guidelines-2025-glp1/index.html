@@ -26,6 +26,7 @@
 <meta name="twitter:image" content="https://liftwhileyoulose.com/assets/og/dietary-guidelines-2025-glp1.jpg">
 
 <link rel="icon" type="image/png" href="/assets/brand-favicon.png">
+<link rel="preload" href="/assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/motion.css">
 <script src="/motion.js" defer></script>
@@ -98,14 +99,13 @@
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="/"><img class="brand-logo" src="/assets/brand-64.png" alt="" width="32" height="32"> Lift While You Lose</a>
+    <a class="brand" href="/"><svg class="brand-logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#16181D"/><circle cx="16" cy="16" r="10" fill="none" stroke="#FFC72C" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#FFC72C"/></svg> Lift While You Lose</a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="/research/">Research</a>
-      <a href="/learn/">Learn</a>
+      <a href="/start/">Start</a>
+      <a href="/protein-calculator/">Protein</a>
+      <a href="/learn/" aria-current="true">Learn</a>
+      <a href="/evidence/">Evidence</a>
       <a href="/guides/">Guides</a>
-      <a href="/tools/">Calculators</a>
-      <a href="/#evidence">The Evidence</a>
-      <a class="btn btn-primary nav-cta" href="/#pricing">The Full Handbook</a>
     </nav>
   </div>
 </header>
@@ -120,7 +120,7 @@
       <p class="article-dek">The federal guidelines published in January 2026 set protein at 1.2 to 1.6 g per kilogram of body weight a day, the same range GLP-1 nutrition experts already use. Here is what changed, what it means on a small appetite, and what the guidelines leave out.</p>
       <div class="article-meta">
         <span>Updated October 27, 2026</span>
-        <span class="badge-cited"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg> Evidence-based, every claim cited</span>
+        <span class="badge-cited"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg> With linked references</span>
       </div>
     </div>
   </header>
@@ -173,8 +173,8 @@
       <div class="article-cta">
         <p class="k">Go deeper</p>
         <h3>The complete, fully-cited protocol</h3>
-        <p>Our 33-page handbook turns the evidence on this page into an exact plan: two training routines plus a bodyweight-only option, a protein strategy built for a suppressed appetite, training through side effects, and the maintenance phase. Every claim is cited to the research.</p>
-        <a class="btn btn-primary btn-lg" href="/#pricing">See the handbook &mdash; $19 &rarr;</a>
+        <p>Our 33-page handbook turns the evidence on this page into an exact plan: two training routines plus a bodyweight-only option, a protein strategy built for a suppressed appetite, training through side effects, and the maintenance phase. References are included.</p>
+        <a class="btn btn-primary btn-lg" href="/guides/">See the handbook &mdash; $19 &rarr;</a>
       </div>
 
       <div class="article">
@@ -220,7 +220,7 @@
           <li id="ref-1">U.S. Department of Agriculture and U.S. Department of Health and Human Services. <em>Dietary Guidelines for Americans, 2025&ndash;2030.</em> 2026. <a href="https://cdn.realfood.gov/DGA.pdf">realfood.gov</a></li>
           <li id="ref-2">Mozaffarian D, Agarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. 2025. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12304835/">pmc.ncbi.nlm.nih.gov/articles/PMC12304835</a></li>
           <li id="ref-3">Institute of Medicine. <em>Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids.</em> National Academies Press; 2005. <a href="https://doi.org/10.17226/10490">doi.org/10.17226/10490</a></li>
-          <li id="ref-4">Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. <em>British Journal of Sports Medicine.</em> 2018. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/">pmc.ncbi.nlm.nih.gov/articles/PMC5867436</a></li>
+          <li id="ref-4">Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. <em>British Journal of Sports Medicine.</em> 2018. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/">pmc.ncbi.nlm.nih.gov/articles/PMC5867436</a></li>
           <li id="ref-5">Schoenfeld BJ, Aragon AA. How much protein can the body use in a single meal for muscle-building? Implications for daily protein distribution. <em>Journal of the International Society of Sports Nutrition.</em> 2018;15:10. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/">pmc.ncbi.nlm.nih.gov/articles/PMC5828430</a></li>
           <li id="ref-6">Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. <em>Nutrients.</em> 2018;10(4):423. <a href="https://www.mdpi.com/2072-6643/10/4/423">mdpi.com/2072-6643/10/4/423</a></li>
         </ol>
@@ -232,17 +232,42 @@
 
 <footer>
   <div class="wrap">
-    <p class="foot-disclaimer">This article is educational and does not constitute medical advice. It gives no medical or dosing advice for any medication. Consult a qualified healthcare provider before changing your nutrition or exercise program, particularly while taking a GLP-1 medication or if you have kidney disease.</p>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/"><svg class="brand-logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#FFC72C"/><circle cx="16" cy="16" r="10" fill="none" stroke="#16181D" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#16181D"/></svg> Lift While You Lose</a>
+        <p>Strength training and protein for people taking a GLP-1.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h2>Do</h2>
+          <a href="/start/">Home strength sessions</a>
+          <a href="/protein-calculator/">Protein calculator</a>
+          <a href="/protein-food-calculator/">Protein in foods</a>
+          <a href="/muscle-strength-check/">Strength check</a>
+          <a href="/tools/">All calculators</a>
+        </div>
+        <div class="foot-col">
+          <h2>Read</h2>
+          <a href="/learn/">Articles</a>
+          <a href="/evidence/">Evidence library</a>
+          <a href="/research/">Weekly research</a>
+          <a href="/learn/glossary/">Glossary</a>
+          <a href="/guides/">Guides</a>
+        </div>
+        <div class="foot-col">
+          <h2>About</h2>
+          <a href="/about/">Who runs this site</a>
+          <a href="/editorial-policy/">Editorial policy</a>
+          <a href="/contact/">Contact and corrections</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+        </div>
+      </div>
+    </div>
+    <p class="foot-disclaimer">This site is for education. It is not medical advice, diagnosis or treatment, and nobody here is your clinician. Ask your prescriber before you start an exercise program or change how you eat, and never change a medication because of something you read here. The site gives no advice on getting, dosing or sourcing any medicine.</p>
     <div class="foot-legal">
-      <span>&copy; 2026 Lift While You Lose. All rights reserved.</span>
-      <span><a href="/terms/">Terms of Service</a></span>
-      <span><a href="/about/">About</a></span>
-      <span><a href="/contact/">Contact</a></span>
-      <span><a href="/editorial-policy/">Editorial policy</a></span>
-      <span><a href="/for-clinicians/">For clinicians</a></span>
-      <span><a href="/learn/glossary/">Glossary</a></span>
-      <span><a href="/privacy/">Privacy</a></span>
-      <span>Not affiliated with Novo Nordisk, Eli Lilly, or any medication manufacturer.</span>
+      <span>&copy; 2026 Purplelink LLC, publisher of Lift While You Lose.</span>
+      <span>Not affiliated with Novo Nordisk, Eli Lilly or any other medicine maker.</span>
     </div>
   </div>
 </footer>

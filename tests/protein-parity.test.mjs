@@ -28,8 +28,7 @@ test("protein() matches 1.2 to 1.6 g/kg, four meals, for 20 weights", () => {
     const low = Math.round(kg * 1.2), high = Math.round(kg * 1.6);
     assert.deepEqual(
       { ...P },
-      { low, high, mealLow: Math.round(low / 4), mealHigh: Math.round(high / 4),
-        studyLow: Math.round(kg * 1.6), studyHigh: Math.round(kg * 2.2) },
+      { low, high, mealLow: Math.round(low / 4), mealHigh: Math.round(high / 4) },
       `${lb} lb`
     );
   }

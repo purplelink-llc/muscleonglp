@@ -24,6 +24,7 @@
 <meta name="twitter:image" content="https://liftwhileyoulose.com/assets/og/guides-hub.jpg">
 
 <link rel="icon" type="image/png" href="/assets/brand-favicon.png">
+<link rel="preload" href="/assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/motion.css">
 <script src="/motion.js" defer></script>
@@ -37,7 +38,7 @@
    "@type": "ListItem",
    "position": 1,
    "name": "The Core Handbook",
-   "url": "https://liftwhileyoulose.com/#pricing"
+   "url": "https://liftwhileyoulose.com/guides/"
   },
   {
    "@type": "ListItem",
@@ -127,30 +128,48 @@
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="/"><img class="brand-logo" src="/assets/brand-64.png" alt="" width="32" height="32"> Lift While You Lose</a>
+    <a class="brand" href="/"><svg class="brand-logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#16181D"/><circle cx="16" cy="16" r="10" fill="none" stroke="#FFC72C" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#FFC72C"/></svg> Lift While You Lose</a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="/research/">Research</a>
+      <a href="/start/">Start</a>
+      <a href="/protein-calculator/">Protein</a>
       <a href="/learn/">Learn</a>
-      <a href="/guides/">Guides</a>
-      <a href="/tools/">Calculators</a>
-      <a href="/#evidence">The Evidence</a>
-      <a class="btn btn-primary nav-cta" href="/#pricing">The Full Handbook</a>
+      <a href="/evidence/">Evidence</a>
+      <a href="/guides/" aria-current="page">Guides</a>
     </nav>
   </div>
 </header>
 
 <main id="main" tabindex="-1">
-<section class="section store-head">
-  <div class="wrap center">
-    <span class="eyebrow">Cited PDFs &middot; one-time price</span>
+<section class="hub-head">
+  <div class="wrap">
     <h1>Guides, plans and bundles</h1>
-    <p class="lead">Each guide answers one problem people hit on a GLP-1, with the numbers and the sources. Start with the handbook, pick a $5 guide, or get the set in one download.</p>
+    <p class="say">Each guide answers one problem people hit on a GLP-1, with references. Read the <a href="#corrections">corrections</a> first, because the current files contain mistakes.</p>
+  </div>
+</section>
+<section class="section store-head">
+  <div class="wrap">
     <ul class="store-trust" aria-label="How buying works">
       <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Instant PDF download</li>
-      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Every figure has a source</li>
+      <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> References in each guide</li>
       <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Checkout on Stripe</li>
       <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Not medical advice</li>
     </ul>
+  </div>
+</section>
+
+<section class="band band-g" id="corrections">
+  <div class="wrap">
+    <h2>Corrections to the current PDFs</h2>
+    <p class="say">Some of these files contain mistakes. Where a PDF and this list differ, follow this list.</p>
+    <ul class="plainlist">
+      <li>Chest pain or pressure, fainting, or shortness of breath that does not settle: stop and call 911 or your local emergency number. The No-Gym Plan and the Workbook say to contact your clinician.</li>
+      <li>Severe stomach pain that does not go away: stop and get medical care right away.</li>
+      <li>If you are vomiting or cannot keep fluids down, do not train. The handbook, the No-Gym Plan and the Workbook say to do a short session on nauseated days. Rest instead, and start again when you feel well enough.</li>
+      <li>Follow the instructions that came with your medicine, and ask your pharmacist or prescriber about injections. Do not rely on the handbook for this.</li>
+      <li>Where a file gives 1.6 g of protein for each kilogram as the target, read it as the top of a range that starts at 1.2 g. The range can be too high if you carry a lot of extra weight.</li>
+      <li>The handbook, the mini-guides and the Workbook were written before the <a href="/learn/tirzepatide-lifting-trial/">2026 tirzepatide lifting trial</a>. Some files still carry our old name, MuscleOnGLP.</li>
+    </ul>
+    <p class="fine">Questions about a file you bought? <a href="/contact/">Write to us</a>.</p>
   </div>
 </section>
 
@@ -161,7 +180,7 @@
       <article class="guide-card tier-card">
         <div class="gc-body">
           <p class="gc-kicker">The core guide</p>
-          <h3><a href="/#pricing">The Core Handbook</a></h3>
+          <h3><a href="/guides/">The Core Handbook</a></h3>
           <p class="gc-desc">Training, protein, side effects and the maintenance phase in one guide, with two gym routines and a bodyweight program.</p>
           <div class="gc-meta">
             <span class="gc-price">$19</span>
@@ -172,13 +191,13 @@
           <p class="tos-note">Buying confirms the <a href="/terms/">Terms</a> and medical disclaimer.</p>
           <p class="after-pay">After payment the download opens at once, and a copy comes by email.</p>
           <p class="gc-bundle">Also in the <a href="#start">Complete Pack</a> ($29, five guides).</p>
-          <a class="gc-more" href="/#pricing">See what is inside &rarr;</a>
+          <a class="gc-more" href="/guides/">See what is inside &rarr;</a>
         </div>
       </article>
       <article class="guide-card tier-card">
         <div class="gc-body">
           <p class="gc-kicker">Five guides <span class="tier-tag">Save $5</span></p>
-          <h3><a href="/#pricing">The Complete Pack</a></h3>
+          <h3><a href="/guides/">The Complete Pack</a></h3>
           <p class="gc-desc">The handbook, the Protein Playbook, Creatine on a GLP-1, The No-Gym Plan and The GLP-1 Off-Ramp in one file.</p>
           <div class="gc-meta">
             <span class="gc-price">$29</span>
@@ -189,7 +208,7 @@
           <p class="tos-note">Buying confirms the <a href="/terms/">Terms</a> and medical disclaimer.</p>
           <p class="after-pay">After payment the download opens at once, and a copy comes by email.</p>
           <p class="gc-bundle">Also in the <a href="#start">Everything Bundle</a> ($39).</p>
-          <a class="gc-more" href="/#pricing">Compare the three &rarr;</a>
+          <a class="gc-more" href="/guides/">Compare the three &rarr;</a>
         </div>
       </article>
       <article class="guide-card tier-card tier-best">
@@ -214,7 +233,6 @@
 
 <section class="section features" id="bundles">
   <div class="wrap center">
-    <span class="eyebrow">Bought together</span>
     <h2>What the bundles save</h2>
     <div class="bundle-math">
       <div class="bm-row">
@@ -230,7 +248,7 @@
       <div class="bm-row">
         <div>
           <p class="bm-sum">Complete Pack $29 + Workbook $19 + Tracker $9 + Tracker spreadsheet $12 = $69.</p>
-          <p class="bm-total">The Everything Bundle: $39, one zip.</p>
+          <p class="bm-total">The Everything Bundle: $39, one zip. Research reviews are sold separately.</p>
         </div>
         <div class="bm-buy">
           <button type="button" class="btn btn-primary" data-checkout data-price="39" data-product="everything-bundle" data-status="hub-bundle">Buy the Everything Bundle</button>
@@ -256,10 +274,10 @@
         <div class="gc-body">
           <p class="gc-kicker">Nutrition</p>
           <h3><a href="/guides/protein-playbook/">The Protein Playbook</a></h3>
-          <p class="gc-desc">Your exact daily target, a four-meal system, a food table, and three sample days, built for an appetite that is gone.</p>
+          <p class="gc-desc">A daily protein range, a four-meal system, a food table and three sample days for a small appetite.</p>
           <div class="gc-meta">
             <span class="gc-price">Free</span>
-            <span class="gc-pages">12 pages &middot; fully cited &middot; for your email</span>
+            <span class="gc-pages">12 pages &middot; by email, with our weekly research email. Unsubscribe anytime.</span>
           </div>
           <a class="btn btn-primary" href="/guides/protein-playbook/#buy">Get it free</a>
           <p class="gc-bundle">Also in the <a href="#start">Complete Pack</a>.</p>
@@ -274,10 +292,10 @@
         <div class="gc-body">
           <p class="gc-kicker">Supplements</p>
           <h3><a href="/guides/creatine-glp1/">Creatine on a GLP-1</a></h3>
-          <p class="gc-desc">The kidney myth, the scale bump nobody warns you about, and the one limitation no honest source can hide.</p>
+          <p class="gc-desc">What the studies say about kidneys, the early weight gain, and what nobody has tested with a GLP-1.</p>
           <div class="gc-meta">
             <span class="gc-price">$5</span>
-            <span class="gc-pages">11 pages &middot; fully cited</span>
+            <span class="gc-pages">11 pages &middot; with references</span>
           </div>
           <button type="button" class="btn btn-primary" data-checkout data-price="5" data-product="creatine-glp1" data-status="hub-creatine-glp1">Buy now</button>
           <p id="hub-creatine-glp1" class="checkout-status" role="status" aria-live="polite"></p>
@@ -295,10 +313,10 @@
         <div class="gc-body">
           <p class="gc-kicker">Training</p>
           <h3><a href="/guides/no-gym-plan/">The No-Gym Plan</a></h3>
-          <p class="gc-desc">Five movement patterns, progression ladders, two sessions, a twelve-week arc. Zero equipment, zero membership.</p>
+          <p class="gc-desc">Two workouts that alternate, three times a week for twelve weeks, with ladders from easier to harder. It uses a chair, a table, a towel and a backpack.</p>
           <div class="gc-meta">
             <span class="gc-price">$5</span>
-            <span class="gc-pages">11 pages &middot; fully cited</span>
+            <span class="gc-pages">11 pages &middot; with references</span>
           </div>
           <button type="button" class="btn btn-primary" data-checkout data-price="5" data-product="no-gym-plan" data-status="hub-no-gym-plan">Buy now</button>
           <p id="hub-no-gym-plan" class="checkout-status" role="status" aria-live="polite"></p>
@@ -316,10 +334,10 @@
         <div class="gc-body">
           <p class="gc-kicker">Maintenance</p>
           <h3><a href="/guides/off-ramp/">The GLP-1 Off-Ramp</a></h3>
-          <p class="gc-desc">Two-thirds of lost weight came back within a year. If you and your prescriber decide to stop: what to train and eat for twelve weeks.</p>
+          <p class="gc-desc">In one semaglutide trial, about two thirds of the lost weight came back within a year. If you and your prescriber decide to stop: what to train and eat for twelve weeks.</p>
           <div class="gc-meta">
             <span class="gc-price">$5</span>
-            <span class="gc-pages">10 pages &middot; fully cited</span>
+            <span class="gc-pages">10 pages &middot; with references</span>
           </div>
           <button type="button" class="btn btn-primary" data-checkout data-price="5" data-product="off-ramp" data-status="hub-off-ramp">Buy now</button>
           <p id="hub-off-ramp" class="checkout-status" role="status" aria-live="polite"></p>
@@ -381,10 +399,10 @@
         <div class="gc-body">
           <p class="gc-kicker">Guided workbook</p>
           <h3><a href="/guides/workbook/">The Muscle-on-GLP-1 Workbook</a></h3>
-          <p class="gc-desc">Seven short parts with a checklist and prompts in each, a quick-reference of the key figures, and the tracker built in. The higher-value tier.</p>
+          <p class="gc-desc">Seven short parts with a checklist and prompts in each, a quick-reference of the key figures, and the tracker built in.</p>
           <div class="gc-meta">
             <span class="gc-price">$19</span>
-            <span class="gc-pages">26 pages &middot; fully cited</span>
+            <span class="gc-pages">26 pages &middot; with references</span>
           </div>
           <button type="button" class="btn btn-primary" data-checkout data-price="19" data-product="workbook" data-status="hub-workbook">Buy now</button>
           <p id="hub-workbook" class="checkout-status" role="status" aria-live="polite"></p>
@@ -408,7 +426,7 @@
           <p class="gc-desc">The GLP-1 and muscle studies from our weekly roundups, November 2026, synthesized into one cited review. Preprints flagged, sources named.</p>
           <div class="gc-meta">
             <span class="gc-price">$5</span>
-            <span class="gc-pages">Monthly &middot; fully cited</span>
+            <span class="gc-pages">One issue, paid once &middot; with references</span>
           </div>
           <button type="button" class="btn btn-primary" data-checkout data-price="5" data-product="research-review-2026-11" data-status="hub-research-review-2026-11">Buy now</button>
           <p id="hub-research-review-2026-11" class="checkout-status" role="status" aria-live="polite"></p>
@@ -428,7 +446,7 @@
           <p class="gc-desc">The GLP-1 and muscle studies from our weekly roundups, October 2026, synthesized into one cited review. Preprints flagged, sources named.</p>
           <div class="gc-meta">
             <span class="gc-price">$5</span>
-            <span class="gc-pages">Monthly &middot; fully cited</span>
+            <span class="gc-pages">One issue, paid once &middot; with references</span>
           </div>
           <button type="button" class="btn btn-primary" data-checkout data-price="5" data-product="research-review-2026-10" data-status="hub-research-review-2026-10">Buy now</button>
           <p id="hub-research-review-2026-10" class="checkout-status" role="status" aria-live="polite"></p>
@@ -448,7 +466,7 @@
           <p class="gc-desc">The GLP-1 and muscle studies from our weekly roundups, September 2026, synthesized into one cited review. Preprints flagged, sources named.</p>
           <div class="gc-meta">
             <span class="gc-price">$5</span>
-            <span class="gc-pages">Monthly &middot; fully cited</span>
+            <span class="gc-pages">One issue, paid once &middot; with references</span>
           </div>
           <button type="button" class="btn btn-primary" data-checkout data-price="5" data-product="research-review-2026-09" data-status="hub-research-review-2026-09">Buy now</button>
           <p id="hub-research-review-2026-09" class="checkout-status" role="status" aria-live="polite"></p>
@@ -468,7 +486,7 @@
           <p class="gc-desc">The GLP-1 and muscle studies from our weekly roundups, August 2026, synthesized into one cited review. Preprints flagged, sources named.</p>
           <div class="gc-meta">
             <span class="gc-price">$5</span>
-            <span class="gc-pages">Monthly &middot; fully cited</span>
+            <span class="gc-pages">One issue, paid once &middot; with references</span>
           </div>
           <button type="button" class="btn btn-primary" data-checkout data-price="5" data-product="research-review-2026-08" data-status="hub-research-review-2026-08">Buy now</button>
           <p id="hub-research-review-2026-08" class="checkout-status" role="status" aria-live="polite"></p>
@@ -484,17 +502,42 @@
 
 <footer>
   <div class="wrap">
-    <p class="foot-disclaimer">This guide is educational and does not constitute medical advice. It gives no medical, dosing or sourcing advice. Consult your prescribing clinician before beginning a new exercise, nutrition, or supplement program.</p>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/"><svg class="brand-logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#FFC72C"/><circle cx="16" cy="16" r="10" fill="none" stroke="#16181D" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#16181D"/></svg> Lift While You Lose</a>
+        <p>Strength training and protein for people taking a GLP-1.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h2>Do</h2>
+          <a href="/start/">Home strength sessions</a>
+          <a href="/protein-calculator/">Protein calculator</a>
+          <a href="/protein-food-calculator/">Protein in foods</a>
+          <a href="/muscle-strength-check/">Strength check</a>
+          <a href="/tools/">All calculators</a>
+        </div>
+        <div class="foot-col">
+          <h2>Read</h2>
+          <a href="/learn/">Articles</a>
+          <a href="/evidence/">Evidence library</a>
+          <a href="/research/">Weekly research</a>
+          <a href="/learn/glossary/">Glossary</a>
+          <a href="/guides/">Guides</a>
+        </div>
+        <div class="foot-col">
+          <h2>About</h2>
+          <a href="/about/">Who runs this site</a>
+          <a href="/editorial-policy/">Editorial policy</a>
+          <a href="/contact/">Contact and corrections</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+        </div>
+      </div>
+    </div>
+    <p class="foot-disclaimer">This site is for education. It is not medical advice, diagnosis or treatment, and nobody here is your clinician. Ask your prescriber before you start an exercise program or change how you eat, and never change a medication because of something you read here. The site gives no advice on getting, dosing or sourcing any medicine.</p>
     <div class="foot-legal">
-      <span>&copy; 2026 Lift While You Lose. All rights reserved.</span>
-      <span><a href="/terms/">Terms of Service</a></span>
-      <span><a href="/about/">About</a></span>
-      <span><a href="/contact/">Contact</a></span>
-      <span><a href="/editorial-policy/">Editorial policy</a></span>
-      <span><a href="/for-clinicians/">For clinicians</a></span>
-      <span><a href="/learn/glossary/">Glossary</a></span>
-      <span><a href="/privacy/">Privacy</a></span>
-      <span>Not affiliated with Novo Nordisk, Eli Lilly, or any medication manufacturer.</span>
+      <span>&copy; 2026 Purplelink LLC, publisher of Lift While You Lose.</span>
+      <span>Not affiliated with Novo Nordisk, Eli Lilly or any other medicine maker.</span>
     </div>
   </div>
 </footer>

@@ -26,6 +26,7 @@
 <meta name="twitter:image" content="https://liftwhileyoulose.com/assets/og/creatine-and-ozempic.jpg">
 
 <link rel="icon" type="image/png" href="/assets/brand-favicon.png">
+<link rel="preload" href="/assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/motion.css">
 <script src="/motion.js" defer></script>
@@ -117,14 +118,13 @@
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="/"><img class="brand-logo" src="/assets/brand-64.png" alt="" width="32" height="32"> Lift While You Lose</a>
+    <a class="brand" href="/"><svg class="brand-logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#16181D"/><circle cx="16" cy="16" r="10" fill="none" stroke="#FFC72C" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#FFC72C"/></svg> Lift While You Lose</a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="/research/">Research</a>
-      <a href="/learn/">Learn</a>
+      <a href="/start/">Start</a>
+      <a href="/protein-calculator/">Protein</a>
+      <a href="/learn/" aria-current="true">Learn</a>
+      <a href="/evidence/">Evidence</a>
       <a href="/guides/">Guides</a>
-      <a href="/tools/">Calculators</a>
-      <a href="/#evidence">The Evidence</a>
-      <a class="btn btn-primary nav-cta" href="/#pricing">The Full Handbook</a>
     </nav>
   </div>
 </header>
@@ -139,7 +139,7 @@
       <p class="article-dek">Creatine is the second-most-proven supplement for muscle, and one of the most misunderstood. Here is what the evidence actually says about taking it on a GLP-1, the kidney myth, the scale bump nobody warns you about, and the one thing no study can yet tell you.</p>
       <div class="article-meta">
         <span>Updated November 2, 2026</span>
-        <span class="badge-cited"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg> Evidence-based, every claim cited</span>
+        <span class="badge-cited"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg> With linked references</span>
       </div>
     </div>
   </header>
@@ -173,7 +173,7 @@
         <p>That mechanism matters for one reason. Creatine does not build muscle on its own; it makes the training that builds muscle marginally more productive. Take away the training and you have taken away the thing creatine amplifies.</p>
 
       <aside class="inline-capture">
-        <p><strong>Keeping muscle on a GLP-1 starts with hitting a protein target on an appetite that is gone.</strong> The Protein Playbook is the $5 guide to exactly that &mdash; your daily number, a four-meal system, a food table and three sample days, every figure cited &mdash; and it is free for your email. A short weekly digest of new research comes with it.</p>
+        <p><strong>Keeping muscle on a GLP-1 starts with hitting a protein target on an appetite that is gone.</strong> The free Protein Playbook covers that: a daily range, a four-meal system, a food table and three sample days. A short weekly digest of new research comes with it.</p>
         <form data-subscribe data-source="inline:creatine-and-ozempic" class="subscribe-form" novalidate>
           <input type="email" name="email" data-email placeholder="you@example.com" aria-label="Email address" autocomplete="email" required>
           <button type="submit" class="btn btn-primary">Email me the Protein Playbook</button>
@@ -258,7 +258,7 @@
         <h3>The Creatine on a GLP-1 mini-guide</h3>
         <p>A short, fully-cited walkthrough for people on semaglutide or tirzepatide: the safety evidence in plain terms, what form and how much the studies actually used, how to read the scale bump, and where creatine sits behind training and protein. Five dollars.</p>
         <a class="btn btn-primary btn-lg" href="/guides/creatine-glp1/">Get the Creatine guide &mdash; $5 &rarr;</a>
-        <p class="article-cta-alt">Want the whole plan? The <a href="/#pricing">full 33-page handbook</a> covers protein, training, side effects, and maintenance for $19.</p>
+        <p class="article-cta-alt">Want the whole plan? The <a href="/guides/">full 33-page handbook</a> covers protein, training, side effects, and maintenance for $19.</p>
       </div>
 
       <div class="article">
@@ -328,15 +328,15 @@
         <ol>
           <li id="ref-1">Kreider RB, et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. <em>Journal of the International Society of Sports Nutrition.</em> 2017. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5469049/">pmc.ncbi.nlm.nih.gov/articles/PMC5469049</a></li>
           <li id="ref-2">Antonio J, Candow DG, Forbes SC, et al. Common questions and misconceptions about creatine supplementation: what does the scientific evidence really show? <em>Journal of the International Society of Sports Nutrition.</em> 2021;18:13. <a href="https://doi.org/10.1186/s12970-021-00412-w">doi.org/10.1186/s12970-021-00412-w</a></li>
-          <li id="ref-3">Longobardi I, et al. Creatine supplementation and kidney function: a narrative review. <em>Nutrients.</em> 2023. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10054094/">pmc.ncbi.nlm.nih.gov/articles/PMC10054094</a></li>
-          <li id="ref-4">Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. <em>Diabetes, Obesity &amp; Metabolism.</em> 2024. <a href="https://doi.org/10.1111/dom.15728">doi.org/10.1111/dom.15728</a></li>
+          <li id="ref-3">Longobardi I, et al. Is it time for a requiem for creatine supplementation-induced kidney failure? A narrative review. <em>Nutrients.</em> 2023. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10054094/">pmc.ncbi.nlm.nih.gov/articles/PMC10054094</a></li>
+          <li id="ref-4">Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. <em>Diabetes, Obesity &amp; Metabolism.</em> 2024. <a href="https://doi.org/10.1111/dom.15728">doi.org/10.1111/dom.15728</a></li>
           <li id="ref-5">Chilibeck PD, et al. Effect of creatine supplementation during resistance training on lean tissue mass and muscular strength in older adults: a meta-analysis. <em>Open Access Journal of Sports Medicine.</em> 2017. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5679696/">pmc.ncbi.nlm.nih.gov/articles/PMC5679696</a></li>
           <li id="ref-6">LEAN Mass Preservation With Resistance Exercise and Protein During Semaglutide/Tirzepatide (LEAN-PREP). <em>ClinicalTrials.gov</em> NCT06885736. <a href="https://clinicaltrials.gov/study/NCT06885736">clinicaltrials.gov/study/NCT06885736</a></li>
           <li id="ref-7">FDA approves Wegovy pill, the first oral GLP-1 to treat obesity. <em>Healio Endocrinology.</em> December 23, 2025. <a href="https://www.healio.com/news/endocrinology/20260213/fda-approves-wegovy-pill-the-first-oral-glp1-to-treat-obesity">healio.com</a></li>
           <li id="ref-8">U.S. Food and Drug Administration. FDA approves first new molecular entity under National Priority Voucher program (orforglipron, Foundayo). Press announcement, April 1, 2026. <a href="https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-molecular-entity-under-national-priority-voucher-program">fda.gov</a></li>
           <li id="ref-9">Wharton S, Aronne LJ, Stefanski A, et al. Orforglipron, an oral small-molecule GLP-1 receptor agonist for obesity treatment (ATTAIN-1). <em>New England Journal of Medicine.</em> 2025;393(18):1796&ndash;1806. <a href="https://doi.org/10.1056/NEJMoa2511774">doi.org/10.1056/NEJMoa2511774</a></li>
           <li id="ref-10">Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. <em>Nutrients.</em> 2018;10(4):423. <a href="https://www.mdpi.com/2072-6643/10/4/423">mdpi.com/2072-6643/10/4/423</a></li>
-          <li id="ref-11">Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. <em>British Journal of Sports Medicine.</em> 2018. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/">pmc.ncbi.nlm.nih.gov/articles/PMC5867436</a></li>
+          <li id="ref-11">Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. <em>British Journal of Sports Medicine.</em> 2018. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/">pmc.ncbi.nlm.nih.gov/articles/PMC5867436</a></li>
           <li id="ref-12">Macronutrient, Micronutrient Supplementation and Monitoring for Patients on GLP-1 Agonists. <em>Nutrients.</em> 2025. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12693348/">pmc.ncbi.nlm.nih.gov/articles/PMC12693348</a></li>
           <li id="ref-13">National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Treatment for Constipation. <a href="https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/treatment">niddk.nih.gov/health-information/digestive-diseases/constipation/treatment</a></li>
         </ol>
@@ -348,17 +348,42 @@
 
 <footer>
   <div class="wrap">
-    <p class="foot-disclaimer">This article is educational and does not constitute medical advice. It gives no medical, dosing or sourcing advice. GLP-1 medications are prescription drugs; decisions about them belong to you and your clinician. Dietary supplements are not evaluated by the FDA for the treatment of any condition. Consult a qualified healthcare provider before beginning any exercise, nutrition, or supplement program, particularly while taking a GLP-1 medication.</p>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/"><svg class="brand-logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#FFC72C"/><circle cx="16" cy="16" r="10" fill="none" stroke="#16181D" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#16181D"/></svg> Lift While You Lose</a>
+        <p>Strength training and protein for people taking a GLP-1.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h2>Do</h2>
+          <a href="/start/">Home strength sessions</a>
+          <a href="/protein-calculator/">Protein calculator</a>
+          <a href="/protein-food-calculator/">Protein in foods</a>
+          <a href="/muscle-strength-check/">Strength check</a>
+          <a href="/tools/">All calculators</a>
+        </div>
+        <div class="foot-col">
+          <h2>Read</h2>
+          <a href="/learn/">Articles</a>
+          <a href="/evidence/">Evidence library</a>
+          <a href="/research/">Weekly research</a>
+          <a href="/learn/glossary/">Glossary</a>
+          <a href="/guides/">Guides</a>
+        </div>
+        <div class="foot-col">
+          <h2>About</h2>
+          <a href="/about/">Who runs this site</a>
+          <a href="/editorial-policy/">Editorial policy</a>
+          <a href="/contact/">Contact and corrections</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+        </div>
+      </div>
+    </div>
+    <p class="foot-disclaimer">This site is for education. It is not medical advice, diagnosis or treatment, and nobody here is your clinician. Ask your prescriber before you start an exercise program or change how you eat, and never change a medication because of something you read here. The site gives no advice on getting, dosing or sourcing any medicine.</p>
     <div class="foot-legal">
-      <span>&copy; 2026 Lift While You Lose. All rights reserved.</span>
-      <span><a href="/terms/">Terms of Service</a></span>
-      <span><a href="/about/">About</a></span>
-      <span><a href="/contact/">Contact</a></span>
-      <span><a href="/editorial-policy/">Editorial policy</a></span>
-      <span><a href="/for-clinicians/">For clinicians</a></span>
-      <span><a href="/learn/glossary/">Glossary</a></span>
-      <span><a href="/privacy/">Privacy</a></span>
-      <span>Not affiliated with Novo Nordisk, Eli Lilly, or any medication manufacturer.</span>
+      <span>&copy; 2026 Purplelink LLC, publisher of Lift While You Lose.</span>
+      <span>Not affiliated with Novo Nordisk, Eli Lilly or any other medicine maker.</span>
     </div>
   </div>
 </footer>

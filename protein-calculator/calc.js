@@ -2,18 +2,13 @@
 // script-src 'self'). Equations: BMR = Mifflin-St Jeor (1990); TDEE = BMR x PAL;
 // pace->deficit via ~7700 kcal/kg (Wishnofsky 1958, a linear approximation);
 // protein 1.2-1.6 g/kg (the GLP-1 joint advisory and 2025-2030 Dietary Guidelines
-// range, the same target the protein-food calculator uses), with the 1.6-2.2 g/kg
-// range used in lean-mass studies (Morton 2018) shown beside it; muscle split from the shared model in /glp1-model.js (Neeland
-// 2024 range, Sardeli 2018 offset), the same numbers the muscle-loss calculator uses.
-// The chart is drawn as inline SVG (no third-party library).
+// range, the same target the protein-food calculator uses). No lean-mass projection:
+// no trial supports a personal one.
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   var form = $("calc"); if (!form) return;
   var LB = 0.453592, INCH = 2.54, KCAL_PER_KG = 7700;
   var M = window.MOG_MODEL; if (!M) return;
-  var LEAN_NOPLAN = M.noPlan("other");    // lean fraction of loss without countermeasures (40%)
-  var PLAN = M.plan("other");             // best case with countermeasures: [~2%, 15%]
-  var LEAN_PLAN_LOW = PLAN[0], LEAN_PLAN_HIGH = PLAN[1];
   var PR = M.PROTEIN;   // g/kg range and its rounding live in /glp1-model.js (shared with the homepage tool)
   var errBox = $("calcError"), liveBox = $("liveSummary"), liveTimer = null;
   var FIELDS = ["age", "height", "weight", "goal"];
@@ -58,7 +53,7 @@
       return;
     }
     if (!isNaN(g) && (g <= 0 || g >= w)) {
-      showError(g <= 0 ? "Goal weight must be above 0, or leave it blank." : "Goal weight must be below your current weight. The time-to-goal and chart are hidden until it is.", ["goal"]);
+      showError(g <= 0 ? "Goal weight must be above 0, or leave it blank." : "Goal weight must be below your current weight. The time to goal is hidden until it is.", ["goal"]);
     } else { clearError(); }
 
     var kg = wu === "kg" ? w : w * LB;
@@ -72,7 +67,7 @@
     var deficit = pace * KCAL_PER_KG / 7;
     var target = tdee - deficit;
     var P = M.protein(kg, meals);
-    var pLow = P.low, pHigh = P.high, sLow = P.studyLow, sHigh = P.studyHigh;
+    var pLow = P.low, pHigh = P.high;
 
     $("bmr").textContent = fmt(bmr) + " kcal";
     $("tdee").textContent = fmt(tdee) + " kcal";
@@ -81,24 +76,19 @@
     $("protein").textContent = pLow + "–" + pHigh + " g";
     // The same target per pound of body weight, the unit most US searchers use.
     if ($("proteinLb")) { $("proteinLb").textContent = "(" + (PR.LOW * LB).toFixed(2) + "–" + (PR.HIGH * LB).toFixed(2) + " g/lb)"; }
-    medNote();
-    $("studyRange").textContent = sLow + " to " + sHigh + " g a day (" + PR.STUDY_LOW + " to " + PR.STUDY_HIGH + " g/kg)";
     $("permeal").textContent = P.mealLow + "–" + P.mealHigh + " g";
     var permealLabel = $("permealLabel");
     if (permealLabel) { permealLabel.textContent = "Protein / meal (×" + meals + ")"; }
     drawPlan(meals, pLow, pHigh);
-    drawMacros(target, pHigh);   // macro row at 1.6 g/kg, the top of the range
+    drawMacros(target, pLow);   // macro row at 1.2 g/kg, the low end of the range
 
     if (goalKg > 0 && goalKg < kg) {
       var totalKg = kg - goalKg;
       var weeks = Math.max(1, Math.ceil(totalKg / pace));
       $("weeks").textContent = weeks + (weeks === 1 ? " week" : " weeks");
       $("weeksRow").hidden = false;
-      drawChart(weeks, totalKg, pace, wu);
-      $("chartWrap").hidden = false;
     } else {
       $("weeksRow").hidden = true;
-      $("chartWrap").hidden = true;
     }
 
     var floor = sex === "female" ? 1200 : 1500;
@@ -114,22 +104,6 @@
     announce("Calorie target " + fmt(target) + " kcal a day, " + fmt(deficit) + " below maintenance. Protein " + pLow + " to " + pHigh +
       " g a day, " + $("permeal").textContent.replace("–", " to ") + " per meal." +
       (!s.hidden ? " " + s.textContent : ""));
-  }
-
-  // The protein target is set by body weight, not by the drug; the note says so
-  // for the medication picked, and points to the per-drug weight-loss figures.
-  var MED_NOTE = {
-    sema: "On semaglutide (Ozempic, Wegovy)",
-    tirz: "On tirzepatide (Mounjaro, Zepbound)",
-    other: "On other GLP-1s, including the Wegovy and Foundayo pills"
-  };
-  function medNote() {
-    var el = $("medNote"), m = $("med");
-    if (!el || !m || !MED_NOTE[m.value]) return;
-    el.innerHTML = "<strong>" + MED_NOTE[m.value] + ",</strong> the protein target is the same as on any GLP-1: it is set by your body weight, not the drug. " +
-      "What differs by drug is how fast and how far weight falls; see the average loss for your medication in the " +
-      '<a href="/weight-loss-calculator/">weight loss calculator</a>.';
-    el.hidden = false;
   }
 
   // Macros at the calorie target. Protein at the low end of the training range
@@ -177,64 +151,6 @@
     wrap.hidden = false;
   }
 
-  function drawChart(weeks, totalKg, pace, wu) {
-    var conv = wu === "kg" ? 1 : 1 / LB, unit = wu === "kg" ? "kg" : "lb";
-    var W = 640, H = 340, m = { t: 16, r: 74, b: 40, l: 46 };
-    var iw = W - m.l - m.r, ih = H - m.t - m.b;
-    var maxLost = totalKg * conv;
-    if (!(maxLost > 0)) { $("chart").innerHTML = ""; return; }
-    var xs = function (wk) { return m.l + (wk / weeks) * iw; };
-    var ys = function (v) { return m.t + ih - (v / maxLost) * ih; };
-
-    var total = [], noPlan = [], plan = [], planLo = [], wk, lost;
-    for (wk = 0; wk <= weeks; wk++) {
-      lost = Math.min(wk * pace, totalKg) * conv;
-      total.push([xs(wk), ys(lost)]);
-      noPlan.push([xs(wk), ys(lost * LEAN_NOPLAN)]);
-      plan.push([xs(wk), ys(lost * LEAN_PLAN_HIGH)]);
-      planLo.push([xs(wk), ys(lost * LEAN_PLAN_LOW)]);
-    }
-    function d(pts) {
-      return pts.map(function (p, i) { return (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1); }).join(" ");
-    }
-
-    var band = plan.concat(planLo.slice().reverse());
-    var endLabel = function (pts, text, fill, dy) {
-      var p = pts[pts.length - 1];
-      return '<text x="' + (p[0] + 6).toFixed(1) + '" y="' + (p[1] + 4 + (dy || 0)).toFixed(1) + '" font-size="11" font-weight="600" fill="' + fill + '">' + text + '</text>';
-    };
-    var lastLost = Math.min(weeks * pace, totalKg) * conv;
-    var summary = "Of " + lastLost.toFixed(0) + " " + unit + " lost over " + weeks + " weeks, lean mass lost is about " +
-      (lastLost * LEAN_NOPLAN).toFixed(1) + " " + unit + " without enough protein and training, and about " +
-      (lastLost * LEAN_PLAN_LOW).toFixed(1) + " to " + (lastLost * LEAN_PLAN_HIGH).toFixed(1) + " " + unit +
-      " with both. The best case is extrapolated from trials that were not in GLP-1 users.";
-    if ($("chartSummary")) { $("chartSummary").textContent = summary; }
-
-    var grid = "", i, val, y;
-    for (i = 0; i <= 4; i++) {
-      val = maxLost * i / 4; y = ys(val);
-      grid += '<line x1="' + m.l + '" y1="' + y.toFixed(1) + '" x2="' + (W - m.r) + '" y2="' + y.toFixed(1) + '" stroke="#e5e7eb" stroke-width="1"/>';
-      grid += '<text x="' + (m.l - 6) + '" y="' + (y + 4).toFixed(1) + '" text-anchor="end" font-size="11" fill="#6b7280">' + val.toFixed(0) + '</text>';
-    }
-    var xl = "";
-    [0, Math.round(weeks / 2), weeks].forEach(function (w2) {
-      xl += '<text x="' + xs(w2).toFixed(1) + '" y="' + (H - m.b + 18) + '" text-anchor="middle" font-size="11" fill="#6b7280">wk ' + w2 + '</text>';
-    });
-
-    $("chart").innerHTML =
-      '<svg viewBox="0 0 ' + W + ' ' + H + '" width="100%" role="img" ' +
-      'aria-label="Projected total weight lost and lean mass lost over time, with and without adequate protein and training. A text summary follows the chart.">' +
-      grid +
-      '<path d="' + d(total) + '" fill="none" stroke="#9ca3af" stroke-width="2" stroke-dasharray="5 4"/>' +
-      '<path d="M' + band.map(function (p) { return p[0].toFixed(1) + " " + p[1].toFixed(1); }).join(" L") + ' Z" fill="#2f6f5e" fill-opacity="0.18" stroke="none"/>' +
-      '<path d="' + d(noPlan) + '" fill="none" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="9 3 2 3"/>' +
-      '<path d="' + d(plan) + '" fill="none" stroke="#2f6f5e" stroke-width="2.5"/>' +
-      endLabel(total, "Total", "#4b5563", 0) + endLabel(noPlan, "No plan", "#a02f23", 0) + endLabel(plan, "With plan", "#245546", 0) +
-      '<text x="' + m.l + '" y="10" font-size="10.5" fill="#6b7280">' + unit + ' lost</text>' +
-      xl +
-      '</svg>';
-  }
-
   // ── live calculation ──────────────────────────────────────────────────────
   // This used to be submit-gated: nothing appeared until you filled every field
   // and pressed the button. Over the week to 2026-08-18 that converted 1 of 40
@@ -257,7 +173,6 @@
       goal: '170',
       activity: '1.375',
       pace: '0.45',
-      med: 'sema',
       meals: '4'
   };
   var touched = false;

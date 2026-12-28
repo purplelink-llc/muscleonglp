@@ -26,6 +26,7 @@
 <meta name="twitter:image" content="https://liftwhileyoulose.com/assets/og/women-over-50.jpg">
 
 <link rel="icon" type="image/png" href="/assets/brand-favicon.png">
+<link rel="preload" href="/assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/motion.css">
 <script src="/motion.js" defer></script>
@@ -106,14 +107,13 @@
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="/"><img class="brand-logo" src="/assets/brand-64.png" alt="" width="32" height="32"> Lift While You Lose</a>
+    <a class="brand" href="/"><svg class="brand-logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#16181D"/><circle cx="16" cy="16" r="10" fill="none" stroke="#FFC72C" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#FFC72C"/></svg> Lift While You Lose</a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="/research/">Research</a>
-      <a href="/learn/">Learn</a>
+      <a href="/start/">Start</a>
+      <a href="/protein-calculator/">Protein</a>
+      <a href="/learn/" aria-current="true">Learn</a>
+      <a href="/evidence/">Evidence</a>
       <a href="/guides/">Guides</a>
-      <a href="/tools/">Calculators</a>
-      <a href="/#evidence">The Evidence</a>
-      <a class="btn btn-primary nav-cta" href="/#pricing">The Full Handbook</a>
     </nav>
   </div>
 </header>
@@ -128,7 +128,7 @@
       <p class="article-dek">Menopause already puts muscle and bone on a faster downward slope before a GLP-1 ever enters the picture. Here is what the menopause research actually shows, what GLP-1 trials do and do not report about women, and what genuinely protects muscle after 50.</p>
       <div class="article-meta">
         <span>Updated 2026-12-14</span>
-        <span class="badge-cited"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg> Evidence-based, every claim cited</span>
+        <span class="badge-cited"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg> With linked references</span>
       </div>
     </div>
   </header>
@@ -162,7 +162,7 @@
         <p>Bone follows a similar, arguably steeper, pattern. In the Study of Women's Health Across the Nation (SWAN), one of the largest longitudinal cohorts to track this directly in a multiethnic population of nearly 1,900 women, bone mineral density loss accelerated substantially once women entered late perimenopause, with spine and hip loss continuing at a similarly rapid pace through the first postmenopausal years before slowing again.<sup><a href="#ref-3">3</a></sup> None of this requires a GLP-1 medication to happen. It is simply what the menopause transition does to the musculoskeletal system, on its own timeline, in essentially every woman who goes through it.</p>
 
       <aside class="inline-capture">
-        <p><strong>Keeping muscle on a GLP-1 starts with hitting a protein target on an appetite that is gone.</strong> The Protein Playbook is the $5 guide to exactly that &mdash; your daily number, a four-meal system, a food table and three sample days, every figure cited &mdash; and it is free for your email. A short weekly digest of new research comes with it.</p>
+        <p><strong>Keeping muscle on a GLP-1 starts with hitting a protein target on an appetite that is gone.</strong> The free Protein Playbook covers that: a daily range, a four-meal system, a food table and three sample days. A short weekly digest of new research comes with it.</p>
         <form data-subscribe data-source="inline:glp1-muscle-loss-women-over-50" class="subscribe-form" novalidate>
           <input type="email" name="email" data-email placeholder="you@example.com" aria-label="Email address" autocomplete="email" required>
           <button type="submit" class="btn btn-primary">Email me the Protein Playbook</button>
@@ -182,8 +182,8 @@
       <div class="article-cta">
         <p class="k">Go deeper</p>
         <h3>The complete, fully-cited protocol</h3>
-        <p>Our 33-page handbook turns the evidence on this page into an exact plan: two training routines plus a bodyweight-only option, a protein strategy built for a suppressed appetite, training through side effects, and the maintenance phase. Every claim is cited to the research.</p>
-        <a class="btn btn-primary btn-lg" href="/#pricing">See the handbook &mdash; $19 &rarr;</a>
+        <p>Our 33-page handbook turns the evidence on this page into an exact plan: two training routines plus a bodyweight-only option, a protein strategy built for a suppressed appetite, training through side effects, and the maintenance phase. References are included.</p>
+        <a class="btn btn-primary btn-lg" href="/guides/">See the handbook &mdash; $19 &rarr;</a>
         <p>If you and your prescriber decide to stop, the <a href="/guides/off-ramp/">GLP-1 Off-Ramp</a> covers what to train and eat to keep the muscle you built, for $5.</p>
       </div>
 
@@ -262,7 +262,6 @@
         <h2>Related reading</h2>
         <ul>
           <li><a href="/muscle-strength-check/">Muscle strength check: grip against your age group and a timed chair stand</a></li>
-          <li><a href="/lean-body-mass-calculator/">Lean body mass calculator: your lean mass, and what a loss could take</a></li>
           <li><a href="/learn/creatine-and-ozempic/">Can you take creatine with a GLP-1? Safety, kidneys and the scale bump</a></li>
           <li><a href="/learn/glp1-bone-density-fracture-risk/">What happens to your bone density</a></li>
           <li><a href="/learn/glp1-off-ramp-older-adults/">Coming off a GLP-1 after 65</a></li>
@@ -284,10 +283,10 @@
           <li id="ref-4">Geraci A, Calvani R, Ferri E, Marzetti E, Arosio B, Cesari M. Sarcopenia and menopause: the role of estradiol. <em>Frontiers in Endocrinology.</em> 2021;12:682012. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8170301/">pmc.ncbi.nlm.nih.gov/articles/PMC8170301</a></li>
           <li id="ref-5">Karakasis P, Patoulias D, Fragakis N, Mantzoros CS. Effect of glucagon-like peptide-1 receptor agonists and co-agonists on body composition: systematic review and network meta-analysis. <em>Metabolism.</em> 2025;164:156113. <a href="https://pubmed.ncbi.nlm.nih.gov/39719170/">pubmed.ncbi.nlm.nih.gov/39719170</a></li>
           <li id="ref-6">Wang X, Yang D, Li J, et al. Association between menopause-related symptoms and muscle mass index among perimenopausal and postmenopausal women and the mediating role of estrogen levels. <em>Frontiers in Endocrinology.</em> 2025;16:1628612. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12325020/">pmc.ncbi.nlm.nih.gov/articles/PMC12325020</a></li>
-          <li id="ref-7">Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. <em>Diabetes, Obesity &amp; Metabolism.</em> 2024. <a href="https://doi.org/10.1111/dom.15728">doi.org/10.1111/dom.15728</a></li>
+          <li id="ref-7">Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. <em>Diabetes, Obesity &amp; Metabolism.</em> 2024. <a href="https://doi.org/10.1111/dom.15728">doi.org/10.1111/dom.15728</a></li>
           <li id="ref-8">Look M, et al. Body composition changes during weight reduction with tirzepatide (SURMOUNT-1 DXA substudy). <em>Diabetes, Obesity &amp; Metabolism.</em> 2025. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11965027/">pmc.ncbi.nlm.nih.gov/articles/PMC11965027</a></li>
           <li id="ref-9">Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. <em>Nutrients.</em> 2018;10(4):423. <a href="https://www.mdpi.com/2072-6643/10/4/423">mdpi.com/2072-6643/10/4/423</a></li>
-          <li id="ref-10">Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. <em>British Journal of Sports Medicine.</em> 2018. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/">pmc.ncbi.nlm.nih.gov/articles/PMC5867436</a></li>
+          <li id="ref-10">Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. <em>British Journal of Sports Medicine.</em> 2018. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/">pmc.ncbi.nlm.nih.gov/articles/PMC5867436</a></li>
           <li id="ref-11">Wilding JPH, et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: the STEP 1 trial extension. <em>Diabetes, Obesity &amp; Metabolism.</em> 2022. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9542252/">pmc.ncbi.nlm.nih.gov/articles/PMC9542252</a></li>
         </ol>
       </div>
@@ -298,17 +297,42 @@
 
 <footer>
   <div class="wrap">
-    <p class="foot-disclaimer">This article is educational and does not constitute medical advice. It gives no medical, dosing or sourcing advice. GLP-1 medications are prescription drugs; decisions about them, and about menopause-related therapies, belong to you and your clinician. Consult a qualified healthcare provider before beginning any exercise or nutrition program, particularly while taking a GLP-1 medication.</p>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/"><svg class="brand-logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#FFC72C"/><circle cx="16" cy="16" r="10" fill="none" stroke="#16181D" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#16181D"/></svg> Lift While You Lose</a>
+        <p>Strength training and protein for people taking a GLP-1.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h2>Do</h2>
+          <a href="/start/">Home strength sessions</a>
+          <a href="/protein-calculator/">Protein calculator</a>
+          <a href="/protein-food-calculator/">Protein in foods</a>
+          <a href="/muscle-strength-check/">Strength check</a>
+          <a href="/tools/">All calculators</a>
+        </div>
+        <div class="foot-col">
+          <h2>Read</h2>
+          <a href="/learn/">Articles</a>
+          <a href="/evidence/">Evidence library</a>
+          <a href="/research/">Weekly research</a>
+          <a href="/learn/glossary/">Glossary</a>
+          <a href="/guides/">Guides</a>
+        </div>
+        <div class="foot-col">
+          <h2>About</h2>
+          <a href="/about/">Who runs this site</a>
+          <a href="/editorial-policy/">Editorial policy</a>
+          <a href="/contact/">Contact and corrections</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+        </div>
+      </div>
+    </div>
+    <p class="foot-disclaimer">This site is for education. It is not medical advice, diagnosis or treatment, and nobody here is your clinician. Ask your prescriber before you start an exercise program or change how you eat, and never change a medication because of something you read here. The site gives no advice on getting, dosing or sourcing any medicine.</p>
     <div class="foot-legal">
-      <span>&copy; 2026 Lift While You Lose. All rights reserved.</span>
-      <span><a href="/terms/">Terms of Service</a></span>
-      <span><a href="/about/">About</a></span>
-      <span><a href="/contact/">Contact</a></span>
-      <span><a href="/editorial-policy/">Editorial policy</a></span>
-      <span><a href="/for-clinicians/">For clinicians</a></span>
-      <span><a href="/learn/glossary/">Glossary</a></span>
-      <span><a href="/privacy/">Privacy</a></span>
-      <span>Not affiliated with Novo Nordisk, Eli Lilly, or any medication manufacturer.</span>
+      <span>&copy; 2026 Purplelink LLC, publisher of Lift While You Lose.</span>
+      <span>Not affiliated with Novo Nordisk, Eli Lilly or any other medicine maker.</span>
     </div>
   </div>
 </footer>

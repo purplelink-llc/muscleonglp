@@ -9,13 +9,9 @@
 //    select itself, so calc.js's unit conversion (which checks e.target.id)
 //    runs exactly as it did for a real select.
 //
-// 2. Shareable results. The form's fields are written to the URL query as the
-//    visitor edits (replaceState, no history spam), and read back on load.
-//    calc.js seeds only EMPTY inputs, and a select always has a value, so
-//    values restored here before calc.js runs survive its seeding. A
-//    "Copy link to these results" button shares that URL; on a phone it opens
-//    the share sheet. Restored numbers are the visitor's own, so the
-//    "these are example numbers" notes are hidden for a restored link.
+// 2. Shared numbers. Weight, height and so on are remembered in this tab's
+//    sessionStorage, so the next calculator opens with them. They are never put
+//    in a URL. A button prints the results for an appointment.
 (function () {
   var form = document.getElementById("calc");
   if (!form) return;
@@ -27,8 +23,15 @@
     });
   }
 
-  // ---- 2a. Restore from the query string (runs first, before calc.js seeds).
+  // ---- 2a. Restore what another calculator remembered in this tab (runs first,
+  // before calc.js seeds). Links shared before 2026-12-28 carry numbers in the
+  // query string: use them once, then take them out of the address bar.
   var params = new URLSearchParams(location.search);
+  if (fields().some(function (el) { return params.has(el.name); })) {
+    try { history.replaceState(null, "", location.pathname); } catch (e) { /* sandboxed */ }
+  } else {
+    try { params = new URLSearchParams(JSON.parse(sessionStorage.getItem("lwyl-calc") || "{}")); } catch (e) { /* storage blocked */ }
+  }
   var restored = false;
   fields().forEach(function (el) {
     if (!params.has(el.name)) return;
@@ -132,92 +135,29 @@
     document.addEventListener("DOMContentLoaded", sync);
   });
 
-  // ---- 2b. Keep the URL in step with the form, and offer a share link.
-  function stateUrl() {
-    var q = new URLSearchParams();
-    fields().forEach(function (el) { if (el.value !== "") q.set(el.name, el.value); });
-    return location.origin + location.pathname + "?" + q.toString();
-  }
-  var urlTimer = null;
-  function writeUrl() {
-    clearTimeout(urlTimer);
-    urlTimer = setTimeout(function () {
-      try { history.replaceState(null, "", stateUrl().slice(location.origin.length)); } catch (e) { /* sandboxed */ }
-    }, 400);
-  }
-  form.addEventListener("input", writeUrl);
-  form.addEventListener("change", writeUrl);
-
-  // ---- 2c. Carry shared numbers to the other calculators. Once the visitor
-  // has typed something (or arrived with numbers in the URL), links on this
-  // page to another calculator get the fields the calculators share (same
-  // names everywhere) as a query string, so the next tool opens with their
-  // weight, height and so on. The target's
-  // own restore step ignores fields it does not have and select values it
-  // does not offer. Links stay clean until then, for crawlers and for anyone
-  // who has not entered anything.
+  // ---- 2b. Carry shared numbers to the other calculators. They stay in this
+  // tab's sessionStorage and never go into a URL: a query string with someone's
+  // weight and medicine would reach the ad script, the server log and any
+  // "Referer" header. (Until 2026-12-28 this file wrote them to the address bar.)
   var SHARED = ["sex", "age", "height", "heightUnit", "weight", "weightUnit", "goal", "med"];
-  var TOOLS = ["/protein-calculator/", "/muscle-loss-calculator/", "/lean-body-mass-calculator/", "/protein-food-calculator/",
-    "/weight-loss-calculator/", "/off-ramp-calculator/", "/muscle-strength-check/"];
-  var carryTimer = null;
-  function carryLinks() {
-    clearTimeout(carryTimer);
-    carryTimer = setTimeout(function () {
-      var q = new URLSearchParams();
-      fields().forEach(function (el) { if (SHARED.indexOf(el.name) >= 0 && el.value !== "") q.set(el.name, el.value); });
-      var qs = q.toString();
-      Array.prototype.forEach.call(document.querySelectorAll("a[href^='/']"), function (a) {
-        var base = a.getAttribute("data-base") || a.getAttribute("href");
-        if (TOOLS.indexOf(base) < 0 || base === location.pathname) return;
-        a.setAttribute("data-base", base);
-        a.setAttribute("href", qs ? base + "?" + qs : base);
-      });
-    }, 400);
+  function remember() {
+    try {
+      var o = JSON.parse(sessionStorage.getItem("lwyl-calc") || "{}");
+      fields().forEach(function (el) { if (SHARED.indexOf(el.name) >= 0 && el.value !== "") o[el.name] = el.value; });
+      sessionStorage.setItem("lwyl-calc", JSON.stringify(o));
+    } catch (e) { /* storage blocked */ }
   }
-  form.addEventListener("input", carryLinks);
-  form.addEventListener("change", carryLinks);
-  // A page opened with numbers in its URL (a share link, or a link carried
-  // from another calculator) passes them on too, so a chain of tools keeps them.
-  if (restored) document.addEventListener("DOMContentLoaded", carryLinks);
+  form.addEventListener("input", remember);
+  form.addEventListener("change", remember);
 
   var bar = document.createElement("div");
   bar.className = "calc-share";
-  bar.innerHTML =
-    '<button type="button" class="calc-share-b">Copy link to these results</button>' +
-    '<button type="button" class="calc-share-b calc-print-b">Print for your appointment</button>' +
-    '<button type="button" class="calc-share-b calc-mail-b">Email to myself</button>' +
-    '<span class="calc-share-s" role="status" aria-live="polite"></span>';
-  var btn = bar.querySelector("button"), status = bar.querySelector("span");
+  bar.innerHTML = '<button type="button" class="calc-share-b calc-print-b">Print for your appointment</button>';
   // A one-page printout (print CSS in styles.css drops the nav, ads, sign-up
   // and gear blocks) for people who want to take their numbers to a clinician.
   bar.querySelector(".calc-print-b").addEventListener("click", function () {
     if (window.mogTrack) window.mogTrack("calc_print", tool);
     window.print();
-  });
-  // Opens the visitor's own mail app with the results link in the body, so the
-  // numbers never pass through this site (phones also get this via share).
-  bar.querySelector(".calc-mail-b").addEventListener("click", function () {
-    if (window.mogTrack) window.mogTrack("calc_email", tool);
-    var h1 = document.querySelector("h1"), name = h1 ? h1.textContent.trim() : document.title;
-    location.href = "mailto:?subject=" + encodeURIComponent("My numbers: " + name) +
-      "&body=" + encodeURIComponent("My results from the " + name + ":\n" + stateUrl() + "\n");
-  });
-  var clearT = null;
-  btn.addEventListener("click", function () {
-    var url = stateUrl();
-    if (window.mogTrack) window.mogTrack("calc_share", tool);
-    if (navigator.share && matchMedia("(pointer: coarse)").matches) {
-      navigator.share({ title: document.title, url: url }).catch(function () {});
-      return;
-    }
-    function done(ok) {
-      status.textContent = ok ? "Link copied. Anyone who opens it sees these numbers." : url;
-      clearTimeout(clearT);
-      clearT = setTimeout(function () { status.textContent = ""; }, 6000);
-    }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(url).then(function () { done(true); }, function () { done(false); });
-    } else { done(false); }
   });
   var body = form.querySelector(".price-body") || form;
   body.appendChild(bar);

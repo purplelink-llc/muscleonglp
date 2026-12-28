@@ -199,18 +199,18 @@
     }
   ],
   "citation": [
-    "Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728",
-    "Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436",
+    "Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. Diabetes, Obesity & Metabolism. 2024. doi.org/10.1111/dom.15728",
+    "Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. British Journal of Sports Medicine. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5867436",
     "Mozaffarian D, Agarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. 2025. pmc.ncbi.nlm.nih.gov/articles/PMC12304835",
     "Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. Nutrients. 2018;10(4):423. mdpi.com/2072-6643/10/4/423",
     "Investigating nutrient intake during use of GLP-1 receptor agonist: a cross-sectional study. Frontiers in Nutrition. 2025. frontiersin.org/journals/nutrition/articles/10.3389/fnut.2025.1566498/full",
     "Wharton S, et al. Gastrointestinal tolerability of once-weekly semaglutide 2.4 mg (STEP 1–3 pooled analysis). Diabetes, Obesity & Metabolism. 2022. pmc.ncbi.nlm.nih.gov/articles/PMC9293236",
     "Schoenfeld BJ, Aragon AA. How much protein can the body use in a single meal for muscle-building? Journal of the International Society of Sports Nutrition. 2018. pmc.ncbi.nlm.nih.gov/articles/PMC5828430",
     "Wilding JPH, et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: the STEP 1 trial extension. Diabetes, Obesity & Metabolism. 2022. pmc.ncbi.nlm.nih.gov/articles/PMC9542252",
-    "Trends in 1-year persistence and adherence among initiators of weight-loss-indicated GLP-1 receptor agonists. 2024. pmc.ncbi.nlm.nih.gov/articles/PMC12948759",
+    "Marshall LZ, et al. Trends in 1-year persistence and adherence among initiators of high-potency, weight loss-indicated glucagon-like peptide 1 receptor agonists. <em>Journal of Managed Care &amp; Specialty Pharmacy.</em> 2026. pmc.ncbi.nlm.nih.gov/articles/PMC12948759",
     "Wilding JPH, et al. Once-weekly semaglutide in adults with overweight or obesity (STEP 1). New England Journal of Medicine. 2021;384:989–1002. doi.org/10.1056/NEJMoa2032183",
     "Jastreboff AM, et al. Tirzepatide once weekly for the treatment of obesity (SURMOUNT-1). New England Journal of Medicine. 2022;387:205–216. doi.org/10.1056/NEJMoa2206038",
-    "Davies M, et al. Semaglutide 2.4 mg once a week in adults with overweight or obesity, and type 2 diabetes (STEP 2). The Lancet. 2021;397:971–984. doi.org/10.1016/S0140-6736(21)00213-0",
+    "Davies M, et al. Semaglutide 2.4 mg once a week in adults with overweight or obesity, and type 2 diabetes (STEP 2): a randomised, double-blind, double-dummy, placebo-controlled, phase 3 trial. The Lancet. 2021;397:971–984. doi.org/10.1016/S0140-6736(21)00213-0",
     "Aronne LJ, et al. Continued treatment with tirzepatide for maintenance of weight reduction in adults with obesity: the SURMOUNT-4 randomized clinical trial. JAMA. 2024;331(1):38–48. doi.org/10.1001/jama.2023.24945",
     "Wharton S, et al. Once-weekly semaglutide 7.2 mg in adults with obesity (STEP UP). Lancet Diabetes & Endocrinology. 2025;13(11):949–963. doi.org/10.1016/S2213-8587(25)00226-8",
     "Dodds RM, et al. Grip strength across the life course: normative data from twelve British studies. PLOS ONE. 2014;9(12):e113637. doi.org/10.1371/journal.pone.0113637",
@@ -221,6 +221,7 @@
 }
 </script>
 <link rel="icon" type="image/png" href="/assets/brand-favicon.png">
+<link rel="preload" href="/assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/motion.css">
 <script src="/motion.js" defer></script>
@@ -231,14 +232,13 @@
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="/"><img class="brand-logo" src="/assets/brand-64.png" alt="" width="32" height="32"> Lift While You Lose</a>
+    <a class="brand" href="/"><svg class="brand-logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#16181D"/><circle cx="16" cy="16" r="10" fill="none" stroke="#FFC72C" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#FFC72C"/></svg> Lift While You Lose</a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="/research/">Research</a>
-      <a href="/learn/">Learn</a>
+      <a href="/start/">Start</a>
+      <a href="/protein-calculator/">Protein</a>
+      <a href="/learn/" aria-current="true">Learn</a>
+      <a href="/evidence/">Evidence</a>
       <a href="/guides/">Guides</a>
-      <a href="/tools/">Calculators</a>
-      <a href="/#evidence">The Evidence</a>
-      <a class="btn btn-primary nav-cta" href="/#pricing">The Full Handbook</a>
     </nav>
   </div>
 </header>
@@ -263,7 +263,7 @@
       <aside class="calc-cta" aria-label="Free calculators">
         <p class="k">Free calculators</p>
         <h2>Run your own numbers</h2>
-        <ul><li><a href="/muscle-loss-calculator/">GLP-1 muscle loss calculator</a>: <span>the share of your weight loss likely to be lean mass, with and without enough protein and training.</span></li><li><a href="/protein-calculator/">GLP-1 calorie, protein and macro calculator</a>: <span>your calorie target, daily protein target and grams per meal.</span></li></ul>
+        <ul><li><a href="/learn/tirzepatide-lifting-trial/">Does lifting work while you take tirzepatide?</a>: <span>what the 2026 trial found, and what it leaves open.</span></li><li><a href="/protein-calculator/">GLP-1 calorie, protein and macro calculator</a>: <span>your calorie target, daily protein target and grams per meal.</span></li></ul>
         <p class="calc-cta-note">Estimates from published ranges, not medical advice. Nothing you enter leaves your browser.</p>
       </aside>
       <div style="display:grid;gap:16px">
@@ -291,7 +291,7 @@
 
         <div class="calc-stat stat-row" id="stat-orforglipron-loss" style="flex-direction:row;align-items:baseline;gap:18px;padding:20px 22px">
           <span class="calc-n" style="font-size:2.2rem;flex:0 0 auto">11.2%</span>
-          <span style="color:var(--ink)">average body-weight loss on orforglipron 36 mg, a once-daily GLP-1 pill, over 72 weeks in ATTAIN-1, versus 2.1% on placebo. No body-composition data has been published; see <a href="/learn/orforglipron-muscle-loss/">orforglipron and muscle loss</a>.<sup><a href="#ref-4">4</a></sup>
+          <span style="color:var(--ink)">average body-weight loss on orforglipron 36 mg, a once-daily GLP-1 pill, over 72 weeks in ATTAIN-1, versus 2.1% on placebo. In a 171-person scan substudy, the manufacturer reported that lean mass was about 27% of the weight lost across all doses combined; see <a href="/learn/orforglipron-muscle-loss/">orforglipron and muscle loss</a>.<sup><a href="#ref-4">4</a></sup>
             <a class="stat-link" href="#stat-orforglipron-loss" aria-label="Permalink to this statistic">#</a>
           </span>
         </div>
@@ -483,12 +483,12 @@
             <g font-size="13" font-weight="700" fill="currentColor"><text x="352" y="190" text-anchor="end">&minus;17.3%</text><text x="594" y="100" text-anchor="end">&minus;5.6% at week 120</text></g>
             <g font-size="11" fill="currentColor" opacity="0.7" text-anchor="middle"><text x="60" y="214">Week 0</text><text x="366" y="214">68</text><text x="600" y="214">120</text></g>
           </svg>
-          <figcaption class="calc-l" style="margin-top:6px">STEP 1 extension: about two thirds of the lost weight returned within a year of stopping semaglutide. Lines join the three measured averages; the path between them was not reported in this form. Source: Wilding 2022.<sup><a href="#ref-15">15</a></sup> Run your own numbers with the <a href="/off-ramp-calculator/">weight-regain calculator</a>.</figcaption>
+          <figcaption class="calc-l" style="margin-top:6px">STEP 1 extension: about two thirds of the lost weight returned within a year of stopping semaglutide. Lines join the three measured averages; the path between them was not reported in this form. Source: Wilding 2022.<sup><a href="#ref-15">15</a></sup> Run your own numbers with the <a href="/off-ramp-calculator/">weight regain table</a>.</figcaption>
         </figure>
       </div>
 
       <aside class="inline-capture">
-        <p><strong>Keeping muscle on a GLP-1 starts with hitting a protein target on an appetite that is gone.</strong> The Protein Playbook is the $5 guide to exactly that &mdash; your daily number, a four-meal system, a food table and three sample days, every figure cited &mdash; and it is free for your email. A short weekly digest of new research comes with it.</p>
+        <p><strong>Keeping muscle on a GLP-1 starts with hitting a protein target on an appetite that is gone.</strong> The free Protein Playbook covers that: a daily range, a four-meal system, a food table and three sample days. A short weekly digest of new research comes with it.</p>
         <form data-subscribe data-source="inline:glp1-muscle-loss-statistics" class="subscribe-form" novalidate>
           <input type="email" name="email" data-email placeholder="you@example.com" aria-label="Email address" autocomplete="email" required>
           <button type="submit" class="btn btn-primary">Email me the Protein Playbook</button>
@@ -523,7 +523,7 @@
         <p class="k">Go deeper</p>
         <h3>Preserving Lean Mass on GLP-1 Therapy</h3>
         <p>The complete, fully-cited handbook turns these numbers into a protocol: the protein system, two gym routines plus a bodyweight-only program, side-effect and maintenance strategy.</p>
-        <a class="btn btn-primary btn-lg" href="/#pricing">See the handbook &mdash; $19 &rarr;</a>
+        <a class="btn btn-primary btn-lg" href="/guides/">See the handbook &mdash; $19 &rarr;</a>
       </div>
 
       <!-- research-updates:start -->
@@ -579,7 +579,7 @@
           <li><a href="/learn/ozempic-vs-mounjaro-vs-zepbound-muscle/">Ozempic vs Mounjaro vs Zepbound</a></li>
           <li><a href="/learn/retatrutide-muscle-loss/">Retatrutide and muscle loss</a></li>
           <li><a href="/learn/muscle-after-stopping-ozempic/">What happens to muscle when you stop</a></li>
-          <li><a href="/muscle-loss-calculator/">GLP-1 muscle loss calculator (free tool)</a></li>
+          <li><a href="/learn/tirzepatide-lifting-trial/">Does lifting work while you take tirzepatide? The 2026 trial</a></li>
           <li><a href="/evidence/">Every study behind these articles</a></li>
         </ul>
       </nav>
@@ -590,20 +590,20 @@
           <li id="ref-2">Wharton S, Freitas P, Hjelmesæth J, et al. Once-weekly semaglutide 7.2 mg in adults with obesity (STEP UP): a randomised, controlled, phase 3b trial. <em>Lancet Diabetes &amp; Endocrinology.</em> 2025;13(11):949&ndash;963. <a href="https://doi.org/10.1016/S2213-8587(25)00226-8">doi.org/10.1016/S2213-8587(25)00226-8</a></li>
           <li id="ref-3">Jastreboff AM, et al. Tirzepatide once weekly for the treatment of obesity (SURMOUNT-1). <em>New England Journal of Medicine.</em> 2022;387:205&ndash;216. <a href="https://doi.org/10.1056/NEJMoa2206038">doi.org/10.1056/NEJMoa2206038</a></li>
           <li id="ref-4">Wharton S, Aronne LJ, Stefanski A, et al. Orforglipron, an oral small-molecule GLP-1 receptor agonist for obesity treatment (ATTAIN-1). <em>New England Journal of Medicine.</em> 2025;393(18):1796&ndash;1806. <a href="https://doi.org/10.1056/NEJMoa2511774">doi.org/10.1056/NEJMoa2511774</a></li>
-          <li id="ref-5">Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. <em>Diabetes, Obesity &amp; Metabolism.</em> 2024. <a href="https://doi.org/10.1111/dom.15728">doi.org/10.1111/dom.15728</a></li>
+          <li id="ref-5">Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. <em>Diabetes, Obesity &amp; Metabolism.</em> 2024. <a href="https://doi.org/10.1111/dom.15728">doi.org/10.1111/dom.15728</a></li>
           <li id="ref-6">Wilding JPH, Batterham RL, Calanna S, et al. Impact of semaglutide on body composition in adults with overweight or obesity: exploratory analysis of the STEP 1 study. <em>Journal of the Endocrine Society.</em> 2021;5(Suppl 1):A16. <a href="https://doi.org/10.1210/jendso/bvab048.030">doi.org/10.1210/jendso/bvab048.030</a></li>
-          <li id="ref-7">Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance-training-induced gains. <em>British Journal of Sports Medicine.</em> 2018. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/">pmc.ncbi.nlm.nih.gov/articles/PMC5867436</a></li>
+          <li id="ref-7">Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. <em>British Journal of Sports Medicine.</em> 2018. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/">pmc.ncbi.nlm.nih.gov/articles/PMC5867436</a></li>
           <li id="ref-8">Mozaffarian D, Agarwal M, et al. Nutritional priorities to support GLP-1 therapy for obesity: a joint advisory. 2025. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12304835/">pmc.ncbi.nlm.nih.gov/articles/PMC12304835</a></li>
           <li id="ref-9">U.S. Department of Agriculture and U.S. Department of Health and Human Services. <em>Dietary Guidelines for Americans, 2025&ndash;2030.</em> 2026. <a href="https://cdn.realfood.gov/DGA.pdf">realfood.gov</a></li>
           <li id="ref-10">Sardeli AV, et al. Resistance training prevents muscle loss induced by caloric restriction in obese elderly: a systematic review and meta-analysis. <em>Nutrients.</em> 2018;10(4):423. <a href="https://www.mdpi.com/2072-6643/10/4/423">mdpi.com/2072-6643/10/4/423</a></li>
           <li id="ref-11">Dodds RM, Syddall HE, Cooper R, et al. Grip strength across the life course: normative data from twelve British studies. <em>PLOS ONE.</em> 2014;9(12):e113637. <a href="https://doi.org/10.1371/journal.pone.0113637">doi.org/10.1371/journal.pone.0113637</a></li>
           <li id="ref-12">Investigating nutrient intake during use of GLP-1 receptor agonist: a cross-sectional study. <em>Frontiers in Nutrition.</em> 2025. <a href="https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2025.1566498/full">frontiersin.org/journals/nutrition/articles/10.3389/fnut.2025.1566498/full</a></li>
           <li id="ref-13">Wharton S, et al. Gastrointestinal tolerability of once-weekly semaglutide 2.4 mg (STEP 1&ndash;3 pooled analysis). <em>Diabetes, Obesity &amp; Metabolism.</em> 2022. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9293236/">pmc.ncbi.nlm.nih.gov/articles/PMC9293236</a></li>
-          <li id="ref-14">Schoenfeld BJ, Aragon AA. How much protein can the body use in a single meal for muscle-building? <em>Journal of the International Society of Sports Nutrition.</em> 2018. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/">pmc.ncbi.nlm.nih.gov/articles/PMC5828430</a></li>
+          <li id="ref-14">Schoenfeld BJ, Aragon AA. How much protein can the body use in a single meal for muscle-building? Implications for daily protein distribution. <em>Journal of the International Society of Sports Nutrition.</em> 2018. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5828430/">pmc.ncbi.nlm.nih.gov/articles/PMC5828430</a></li>
                   <li id="ref-15">Wilding JPH, et al. Weight regain and cardiometabolic effects after withdrawal of semaglutide: the STEP 1 trial extension. <em>Diabetes, Obesity &amp; Metabolism.</em> 2022. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9542252/">pmc.ncbi.nlm.nih.gov/articles/PMC9542252</a></li>
           <li id="ref-16">Aronne LJ, Sattar N, Horn DB, et al. Continued treatment with tirzepatide for maintenance of weight reduction in adults with obesity: the SURMOUNT-4 randomized clinical trial. <em>JAMA.</em> 2024;331(1):38&ndash;48. <a href="https://doi.org/10.1001/jama.2023.24945">doi.org/10.1001/jama.2023.24945</a></li>
-          <li id="ref-17">Trends in 1-year persistence and adherence among initiators of weight-loss-indicated GLP-1 receptor agonists. 2024. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12948759/">pmc.ncbi.nlm.nih.gov/articles/PMC12948759</a></li>
-          <li id="ref-18">Davies M, et al. Semaglutide 2.4 mg once a week in adults with overweight or obesity, and type 2 diabetes (STEP 2). <em>The Lancet.</em> 2021;397:971&ndash;984. <a href="https://doi.org/10.1016/S0140-6736(21)00213-0">doi.org/10.1016/S0140-6736(21)00213-0</a></li>
+          <li id="ref-17">Marshall LZ, et al. Trends in 1-year persistence and adherence among initiators of high-potency, weight loss-indicated glucagon-like peptide 1 receptor agonists. <em>Journal of Managed Care &amp; Specialty Pharmacy.</em> 2026. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12948759/">pmc.ncbi.nlm.nih.gov/articles/PMC12948759</a></li>
+          <li id="ref-18">Davies M, et al. Semaglutide 2.4 mg once a week in adults with overweight or obesity, and type 2 diabetes (STEP 2): a randomised, double-blind, double-dummy, placebo-controlled, phase 3 trial. <em>The Lancet.</em> 2021;397:971&ndash;984. <a href="https://doi.org/10.1016/S0140-6736(21)00213-0">doi.org/10.1016/S0140-6736(21)00213-0</a></li>
         </ol>
         <p style="color:var(--ink-soft);font-size:0.9rem;margin-top:14px">Citing these figures? A link to this page or the underlying study is appreciated. This page is educational and not medical advice.</p>
       </div>
@@ -614,17 +614,42 @@
 
 <footer>
   <div class="wrap">
-    <p class="foot-disclaimer">This page is educational and does not constitute medical advice. The figures are population-level research findings, not guidance for any individual, and give no medical, dosing or sourcing advice. Consult a qualified healthcare provider before changing your nutrition or exercise program, particularly while taking a GLP-1 medication.</p>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/"><svg class="brand-logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#FFC72C"/><circle cx="16" cy="16" r="10" fill="none" stroke="#16181D" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#16181D"/></svg> Lift While You Lose</a>
+        <p>Strength training and protein for people taking a GLP-1.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h2>Do</h2>
+          <a href="/start/">Home strength sessions</a>
+          <a href="/protein-calculator/">Protein calculator</a>
+          <a href="/protein-food-calculator/">Protein in foods</a>
+          <a href="/muscle-strength-check/">Strength check</a>
+          <a href="/tools/">All calculators</a>
+        </div>
+        <div class="foot-col">
+          <h2>Read</h2>
+          <a href="/learn/">Articles</a>
+          <a href="/evidence/">Evidence library</a>
+          <a href="/research/">Weekly research</a>
+          <a href="/learn/glossary/">Glossary</a>
+          <a href="/guides/">Guides</a>
+        </div>
+        <div class="foot-col">
+          <h2>About</h2>
+          <a href="/about/">Who runs this site</a>
+          <a href="/editorial-policy/">Editorial policy</a>
+          <a href="/contact/">Contact and corrections</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+        </div>
+      </div>
+    </div>
+    <p class="foot-disclaimer">This site is for education. It is not medical advice, diagnosis or treatment, and nobody here is your clinician. Ask your prescriber before you start an exercise program or change how you eat, and never change a medication because of something you read here. The site gives no advice on getting, dosing or sourcing any medicine.</p>
     <div class="foot-legal">
-      <span>&copy; 2026 Lift While You Lose. All rights reserved.</span>
-      <span><a href="/terms/">Terms of Service</a></span>
-      <span><a href="/about/">About</a></span>
-      <span><a href="/contact/">Contact</a></span>
-      <span><a href="/editorial-policy/">Editorial policy</a></span>
-      <span><a href="/for-clinicians/">For clinicians</a></span>
-      <span><a href="/learn/glossary/">Glossary</a></span>
-      <span><a href="/privacy/">Privacy</a></span>
-      <span>Not affiliated with Novo Nordisk, Eli Lilly, or any medication manufacturer.</span>
+      <span>&copy; 2026 Purplelink LLC, publisher of Lift While You Lose.</span>
+      <span>Not affiliated with Novo Nordisk, Eli Lilly or any other medicine maker.</span>
     </div>
   </div>
 </footer>

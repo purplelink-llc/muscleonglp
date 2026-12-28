@@ -26,6 +26,7 @@
 <meta name="twitter:image" content="https://liftwhileyoulose.com/assets/og/muscle-after-stopping-ozempic.jpg">
 
 <link rel="icon" type="image/png" href="/assets/brand-favicon.png">
+<link rel="preload" href="/assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/motion.css">
 <script src="/motion.js" defer></script>
@@ -106,14 +107,13 @@
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="/"><img class="brand-logo" src="/assets/brand-64.png" alt="" width="32" height="32"> Lift While You Lose</a>
+    <a class="brand" href="/"><svg class="brand-logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#16181D"/><circle cx="16" cy="16" r="10" fill="none" stroke="#FFC72C" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#FFC72C"/></svg> Lift While You Lose</a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="/research/">Research</a>
-      <a href="/learn/">Learn</a>
+      <a href="/start/">Start</a>
+      <a href="/protein-calculator/">Protein</a>
+      <a href="/learn/" aria-current="true">Learn</a>
+      <a href="/evidence/">Evidence</a>
       <a href="/guides/">Guides</a>
-      <a href="/tools/">Calculators</a>
-      <a href="/#evidence">The Evidence</a>
-      <a class="btn btn-primary nav-cta" href="/#pricing">The Full Handbook</a>
     </nav>
   </div>
 </header>
@@ -128,7 +128,7 @@
       <p class="article-dek">Almost everything written about GLP-1 medications concerns the part where you are taking them. The harder problem starts on the day you stop. Here is what the trial data shows about weight regain, and why the muscle you keep now is the variable that matters most.</p>
       <div class="article-meta">
         <span>Updated October 28, 2026</span>
-        <span class="badge-cited"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg> Evidence-based, every claim cited</span>
+        <span class="badge-cited"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg> With linked references</span>
       </div>
     </div>
   </header>
@@ -154,7 +154,7 @@
       <aside class="calc-cta" aria-label="Free calculators">
         <p class="k">Free calculators</p>
         <h2>Run your own numbers</h2>
-        <ul><li><a href="/off-ramp-calculator/">GLP-1 weight-regain calculator</a>: <span>how much weight you are likely to regain after stopping, and how preserved muscle changes it.</span></li><li><a href="/protein-calculator/">GLP-1 calorie, protein and macro calculator</a>: <span>your calorie target, daily protein target and grams per meal.</span></li></ul>
+        <ul><li><a href="/off-ramp-calculator/">weight regain table</a>: <span>how much weight you are likely to regain after stopping, and how preserved muscle changes it.</span></li><li><a href="/protein-calculator/">GLP-1 calorie, protein and macro calculator</a>: <span>your calorie target, daily protein target and grams per meal.</span></li></ul>
         <p class="calc-cta-note">Estimates from published ranges, not medical advice. Nothing you enter leaves your browser.</p>
       </aside>
       <div class="article">
@@ -168,7 +168,7 @@
         <p>Whatever the reason, the numbers say the same thing. If you are on one of these medications, planning for a future without it is planning for the likely case, not the unusual one.</p>
 
       <aside class="inline-capture">
-        <p><strong>Keeping muscle on a GLP-1 starts with hitting a protein target on an appetite that is gone.</strong> The Protein Playbook is the $5 guide to exactly that &mdash; your daily number, a four-meal system, a food table and three sample days, every figure cited &mdash; and it is free for your email. A short weekly digest of new research comes with it.</p>
+        <p><strong>Keeping muscle on a GLP-1 starts with hitting a protein target on an appetite that is gone.</strong> The free Protein Playbook covers that: a daily range, a four-meal system, a food table and three sample days. A short weekly digest of new research comes with it.</p>
         <form data-subscribe data-source="inline:muscle-after-stopping-ozempic" class="subscribe-form" novalidate>
           <input type="email" name="email" data-email placeholder="you@example.com" aria-label="Email address" autocomplete="email" required>
           <button type="submit" class="btn btn-primary">Email me the Protein Playbook</button>
@@ -191,7 +191,7 @@
             <g font-size="13" font-weight="700" fill="currentColor"><text x="352" y="190" text-anchor="end">&minus;17.3%</text><text x="594" y="100" text-anchor="end">&minus;5.6% at week 120</text></g>
             <g font-size="11" fill="currentColor" opacity="0.7" text-anchor="middle"><text x="60" y="214">Week 0</text><text x="366" y="214">68</text><text x="600" y="214">120</text></g>
           </svg>
-          <figcaption class="calc-l" style="margin-top:6px">STEP 1 extension: average weight change at the start, at week 68 when semaglutide stopped, and one year later. Lines join the three measured averages.<sup><a href="#ref-1">1</a></sup> Estimate your own regain risk with the <a href="/off-ramp-calculator/">weight-regain calculator</a>.</figcaption>
+          <figcaption class="calc-l" style="margin-top:6px">STEP 1 extension: average weight change at the start, at week 68 when semaglutide stopped, and one year later. Lines join the three measured averages.<sup><a href="#ref-1">1</a></sup> Estimate your own regain risk with the <a href="/off-ramp-calculator/">weight regain table</a>.</figcaption>
         </figure>
         <p>This is not a reason to avoid the medication or to feel defeated if it happens to you. It is the documented behavior of the intervention. What you can influence is not whether appetite returns, but the body you bring into that moment.</p>
 
@@ -218,7 +218,7 @@
       <div class="article-cta">
         <p class="k">Plan the exit</p>
         <h3>The GLP-1 Off-Ramp mini-guide</h3>
-        <p>Our $5 mini-guide turns this page into a plan: a twelve-week timeline built around a stop date you agree with your prescriber, a four-pillar protocol for holding your results, and a simple table of what to monitor and what to ignore. Every claim is cited to the research.</p>
+        <p>Our $5 mini-guide turns this page into a plan: a twelve-week timeline built around a stop date you agree with your prescriber, a four-pillar protocol for holding your results, and a simple table of what to monitor and what to ignore. References are included.</p>
         <a class="btn btn-primary btn-lg" href="/guides/off-ramp/">Get The GLP-1 Off-Ramp, $5 &rarr;</a>
       </div>
 
@@ -227,7 +227,7 @@
         <p>Two honest limits are worth stating plainly. First, as above, the STEP trials did not track fat-versus-muscle composition during weight regain, so those trials cannot tell you what the regained weight is made of. Second, no long-term trial has isolated the effect of a structured resistance-training and protein program specifically during GLP-1 discontinuation. The training and protein evidence is strong, but it is extrapolated from broader weight-loss populations rather than measured in people coming off these drugs. Treat the protocol as well-founded, not as proven in this exact setting.</p>
 
         <h2>The bottom line</h2>
-        <p>When you stop Ozempic, appetite returns and weight tends to follow, about two-thirds of it within a year in the best-documented trial.<sup><a href="#ref-1">1</a></sup> Most people will face that transition, since about 65 percent of people without diabetes stop within twelve months.<sup><a href="#ref-2">2</a></sup> You cannot control the appetite that comes back, but you can control the muscle you carry into that moment. Preserving muscle is not a way to prevent all regain. It is a way to make regain less costly and recovery more possible. If you want the full training, protein, and maintenance system rather than the exit alone, the <a href="/#pricing">complete handbook</a> covers it end to end.</p>
+        <p>When you stop Ozempic, appetite returns and weight tends to follow, about two-thirds of it within a year in the best-documented trial.<sup><a href="#ref-1">1</a></sup> Most people will face that transition, since about 65 percent of people without diabetes stop within twelve months.<sup><a href="#ref-2">2</a></sup> You cannot control the appetite that comes back, but you can control the muscle you carry into that moment. Preserving muscle is not a way to prevent all regain. It is a way to make regain less costly and recovery more possible. If you want the full training, protein, and maintenance system rather than the exit alone, the <a href="/guides/">complete handbook</a> covers it end to end.</p>
       </div>
 
       <aside class="gear" aria-labelledby="gear-h">
@@ -269,7 +269,7 @@
           <li><a href="/learn/glp1-muscle-loss-statistics/">GLP-1 muscle loss by the numbers</a></li>
           <li><a href="/learn/signs-of-muscle-loss-glp1/">Signs you're losing muscle, not fat</a></li>
           <li><a href="/learn/ozempic-loose-skin-vs-muscle/">Loose skin vs. muscle loss</a></li>
-          <li><a href="/off-ramp-calculator/">Project your weight regain after stopping (free tool)</a></li>
+          <li><a href="/off-ramp-calculator/">What trials found after people stopped</a></li>
           <li><a href="/learn/ozempic-muscle-loss/">Does Ozempic cause muscle loss? What the research shows</a></li>
           <li><a href="/evidence/">Every study behind these articles</a></li>
         </ul>
@@ -295,17 +295,42 @@
 
 <footer>
   <div class="wrap">
-    <p class="foot-disclaimer">This article is educational and does not constitute medical advice. It gives no medical, dosing or sourcing advice for any medication. GLP-1 medications are prescription drugs; decisions about starting, changing, or stopping them belong to you and your clinician. Consult a qualified healthcare provider before beginning any exercise or nutrition program, particularly while taking or discontinuing a GLP-1 medication.</p>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/"><svg class="brand-logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#FFC72C"/><circle cx="16" cy="16" r="10" fill="none" stroke="#16181D" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#16181D"/></svg> Lift While You Lose</a>
+        <p>Strength training and protein for people taking a GLP-1.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h2>Do</h2>
+          <a href="/start/">Home strength sessions</a>
+          <a href="/protein-calculator/">Protein calculator</a>
+          <a href="/protein-food-calculator/">Protein in foods</a>
+          <a href="/muscle-strength-check/">Strength check</a>
+          <a href="/tools/">All calculators</a>
+        </div>
+        <div class="foot-col">
+          <h2>Read</h2>
+          <a href="/learn/">Articles</a>
+          <a href="/evidence/">Evidence library</a>
+          <a href="/research/">Weekly research</a>
+          <a href="/learn/glossary/">Glossary</a>
+          <a href="/guides/">Guides</a>
+        </div>
+        <div class="foot-col">
+          <h2>About</h2>
+          <a href="/about/">Who runs this site</a>
+          <a href="/editorial-policy/">Editorial policy</a>
+          <a href="/contact/">Contact and corrections</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+        </div>
+      </div>
+    </div>
+    <p class="foot-disclaimer">This site is for education. It is not medical advice, diagnosis or treatment, and nobody here is your clinician. Ask your prescriber before you start an exercise program or change how you eat, and never change a medication because of something you read here. The site gives no advice on getting, dosing or sourcing any medicine.</p>
     <div class="foot-legal">
-      <span>&copy; 2026 Lift While You Lose. All rights reserved.</span>
-      <span><a href="/terms/">Terms of Service</a></span>
-      <span><a href="/about/">About</a></span>
-      <span><a href="/contact/">Contact</a></span>
-      <span><a href="/editorial-policy/">Editorial policy</a></span>
-      <span><a href="/for-clinicians/">For clinicians</a></span>
-      <span><a href="/learn/glossary/">Glossary</a></span>
-      <span><a href="/privacy/">Privacy</a></span>
-      <span>Not affiliated with Novo Nordisk, Eli Lilly, or any medication manufacturer.</span>
+      <span>&copy; 2026 Purplelink LLC, publisher of Lift While You Lose.</span>
+      <span>Not affiliated with Novo Nordisk, Eli Lilly or any other medicine maker.</span>
     </div>
   </div>
 </footer>

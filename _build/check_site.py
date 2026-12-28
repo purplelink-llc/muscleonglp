@@ -11,6 +11,7 @@ Warnings (exit 0):
   - <title> over 65 characters or meta description outside 70-160, on indexable pages
   - references not numbered in the order they are first cited
 """
+import subprocess
 import glob, html, json, os, re, sys
 from pathlib import Path
 
@@ -130,6 +131,13 @@ def main():
             target = Path(loc) / "index.html" if loc.endswith("/") or loc == "" else Path(loc)
             if not target.exists():
                 errors.append(f"sitemap.xml lists /{loc}, which has no file")
+
+    # One nav and footer everywhere (_build/chrome.py), and drawings that match figures.js.
+    for cmd, fix in ((["python3", "_build/chrome.py", "--check"], "python3 _build/chrome.py"),
+                     (["node", "_build/figures.mjs", "--check"], "node _build/figures.mjs")):
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        if r.returncode:
+            errors.append(f"{r.stdout.strip() or r.stderr.strip()} (fix: {fix})")
 
     for w in warnings:
         print("warning:", w)

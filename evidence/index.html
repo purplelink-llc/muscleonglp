@@ -12,12 +12,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lift While You Lose">
 <meta property="og:title" content="The Evidence Library: Studies Behind Lift While You Lose">
-<meta property="og:description" content="A filterable library of the peer-reviewed studies behind the guide and tools. Every recommendation traces to primary literature.">
+<meta property="og:description" content="A filterable library of the peer-reviewed studies behind the guide and tools. The studies behind our main health claims.">
 <meta property="og:url" content="https://liftwhileyoulose.com/evidence/">
 <meta property="og:image" content="https://liftwhileyoulose.com/assets/og/evidence.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The GLP-1 Muscle Evidence Library: every study behind every claim">
+<meta property="og:image:alt" content="The GLP-1 Muscle Evidence Library: the studies we cite">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="The Evidence Library: Studies Behind Lift While You Lose">
 <meta name="twitter:description" content="A filterable library of the peer-reviewed studies behind the guide and tools.">
@@ -39,36 +39,33 @@
 }
 </script>
 <link rel="icon" type="image/png" href="/assets/brand-favicon.png">
+<link rel="preload" href="/assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <style>
 /* Evidence library — page-local styles (CSP allows 'unsafe-inline' sitewide for AdSense) */
 .ev-controls { margin: 8px 0 26px; }
 .ev-search-row { margin-bottom: 18px; }
-.ev-search-label { display: block; font-weight: 650; font-size: 0.9rem; margin-bottom: 6px; color: var(--ink); }
-.ev-search { width: 100%; box-sizing: border-box; max-width: 480px; padding: 12px 14px; font: inherit; font-size: 0.95rem; border: 1.5px solid var(--line); border-radius: 10px; background: var(--bg-alt); color: var(--ink); }
-.ev-search:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(47,111,94,.15); }
+.ev-search-label { display: block; font-weight: 650; font-size: 1rem; margin-bottom: 6px; color: var(--ink); }
+.ev-search { width: 100%; box-sizing: border-box; max-width: 480px; padding: 12px 14px; font: inherit; font-size: 0.95rem; border: 1.5px solid var(--line); border-radius: 0; background: var(--bg-alt); color: var(--ink); }
+.ev-search:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--plate); }
 .ev-filters { display: flex; flex-wrap: wrap; gap: 8px; }
-.ev-filter { font: inherit; font-size: 0.9rem; font-weight: 600; padding: 8px 16px; border-radius: 100px; border: 1.5px solid var(--line); background: var(--bg-alt); color: var(--ink-soft); cursor: pointer; transition: background .15s ease, border-color .15s ease, color .15s ease; }
+.ev-filter { font: inherit; font-size: 1rem; font-weight: 600; padding: 12px 16px; border-radius: 0; border: 1.5px solid var(--line); background: var(--bg-alt); color: var(--ink-soft); cursor: pointer; transition: background .15s ease, border-color .15s ease, color .15s ease; }
 .ev-filter:hover { border-color: var(--accent); color: var(--accent); }
 .ev-filter:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .ev-filter[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
-.ev-count { font-size: 0.9rem; color: var(--ink-soft); margin: 0 0 18px; }
+.ev-count { font-size: 1rem; color: var(--ink-soft); margin: 0 0 18px; }
 .ev-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
-.ev-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; }
+.ev-card { background: var(--bg-alt); border: 0; border-radius: 0; padding: 20px 22px; }
 .ev-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
-.ev-tag { font-size: 0.72rem; font-weight: 700; letter-spacing: .02em; color: var(--accent-dark); background: var(--accent-light); padding: 4px 10px; border-radius: 100px; }
+.ev-tag { font-size: 1rem; font-weight: 700; letter-spacing: .02em; color: var(--accent-dark); background: none; padding: 0; border-radius: 0; }
 .ev-title { font-size: 1.06rem; line-height: 1.35; margin: 0 0 6px; }
 .ev-title a { color: var(--ink); text-decoration: none; }
 .ev-title a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
-.ev-meta { font-size: 0.86rem; color: var(--ink-soft); margin: 0 0 8px; font-style: italic; }
+.ev-meta { font-size: 1rem; color: var(--ink-soft); margin: 0 0 8px; font-style: italic; }
 .ev-note { font-size: 0.95rem; line-height: 1.55; color: var(--ink); margin: 0; }
-.ev-empty { display: none; padding: 26px 22px; background: var(--bg-alt); border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink-soft); font-size: 0.95rem; }
-.ev-note-box { max-width: 720px; margin: 0 auto 26px; padding: 16px 20px; background: var(--accent-light); border-radius: var(--radius); font-size: 0.92rem; line-height: 1.55; color: var(--ink-soft); }
-@media (prefers-color-scheme: dark) {
-  .ev-card { background: #172420; }
-  .ev-title a { color: var(--ink); }
-  .ev-tag { color: var(--accent-bright); }
-}
+.ev-empty { display: none; padding: 26px 22px; background: var(--bg-alt); border: 1px solid var(--line); border-radius: 0; color: var(--ink-soft); font-size: 0.95rem; }
+.ev-note-box { max-width: 720px; margin: 0 auto 26px; padding: 16px 20px; background: var(--accent-light); border-radius: 0; font-size: 0.92rem; line-height: 1.55; color: var(--ink-soft); }
+
 </style>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6407975157274256" crossorigin="anonymous"></script>
 </head>
@@ -77,14 +74,13 @@
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="/"><img class="brand-logo" src="/assets/brand-64.png" alt="" width="32" height="32"> Lift While You Lose</a>
+    <a class="brand" href="/"><svg class="brand-logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#16181D"/><circle cx="16" cy="16" r="10" fill="none" stroke="#FFC72C" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#FFC72C"/></svg> Lift While You Lose</a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="/research/">Research</a>
+      <a href="/start/">Start</a>
+      <a href="/protein-calculator/">Protein</a>
       <a href="/learn/">Learn</a>
+      <a href="/evidence/" aria-current="page">Evidence</a>
       <a href="/guides/">Guides</a>
-      <a href="/tools/">Calculators</a>
-      <a href="/#evidence">The Evidence</a>
-      <a class="btn btn-primary nav-cta" href="/#pricing">The Full Handbook</a>
     </nav>
   </div>
 </header>
@@ -96,7 +92,7 @@
       <p class="crumbs"><a href="/">Home</a><span>/</span>Evidence library</p>
       <p class="article-eyebrow">The receipts</p>
       <h1>The evidence behind the guide</h1>
-      <p class="article-dek">Every recommendation in the handbook, the calculators, and the articles traces back to primary literature. This is that literature, in one place. Filter by topic or search by author, journal, or title.</p>
+      <p class="article-dek">These are the studies cited in the handbook, the calculators and the articles. This is that literature, in one place. Filter by topic or search by author, journal, or title.</p>
     </div>
   </header>
 
@@ -128,7 +124,7 @@
 
         <li class="ev-card" data-cat="muscle-loss">
           <div class="ev-tags"><span class="ev-tag">Muscle loss on GLP-1</span></div>
-          <h3 class="ev-title"><a href="https://doi.org/10.1111/dom.15728" rel="noopener" target="_blank">Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies</a></h3>
+          <h3 class="ev-title"><a href="https://doi.org/10.1111/dom.15728" rel="noopener" target="_blank">Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies</a></h3>
           <p class="ev-meta">Neeland IJ, et al. Diabetes, Obesity &amp; Metabolism, 2024.</p>
           <p class="ev-note">The review most of this site rests on. It puts lean mass at anywhere from about 15 percent to 40 to 60 percent of the weight lost on a GLP-1, and lays out ways to blunt it.</p>
         </li>
@@ -165,7 +161,7 @@
           <div class="ev-tags"><span class="ev-tag">Muscle loss on GLP-1</span></div>
           <h3 class="ev-title"><a href="https://doi.org/10.1056/NEJMoa2511774" rel="noopener" target="_blank">Orforglipron, an oral small-molecule GLP-1 receptor agonist for obesity treatment (ATTAIN-1)</a></h3>
           <p class="ev-meta">Wharton S, et al. New England Journal of Medicine, 2025.</p>
-          <p class="ev-note">The trial behind Foundayo, the GLP-1 pill: 11.2% average weight loss at 72 weeks on 36 mg versus 2.1% on placebo. It reported no body-composition data, so its muscle cost is unmeasured.</p>
+          <p class="ev-note">The trial behind Foundayo, the GLP-1 pill: 11.2% average weight loss at 72 weeks on 36 mg versus 2.1% on placebo. The maker also reports a 171-person DXA substudy, in which lean mass was about 27 percent of the weight lost across all doses combined.</p>
         </li>
 
         <li class="ev-card" data-cat="muscle-loss">
@@ -334,7 +330,7 @@
           <div class="ev-tags"><span class="ev-tag">Resistance training</span></div>
           <h3 class="ev-title"><a href="https://www.mdpi.com/2072-6643/10/4/423" rel="noopener" target="_blank">Resistance training prevents muscle loss induced by caloric restriction in obese elderly (meta-analysis)</a></h3>
           <p class="ev-meta">Sardeli AV, et al. Nutrients, 2018;10(4):423.</p>
-          <p class="ev-note">The finding behind the calculator green line. Resistance training offset about 93.5 percent of the lean mass that dieting alone would cost.</p>
+          <p class="ev-note">In older adults who were dieting without a GLP-1, resistance training offset about 93.5 percent of the lean mass that dieting alone would cost. The 2026 tirzepatide trial found a smaller effect.</p>
         </li>
 
         <li class="ev-card" data-cat="training">
@@ -388,7 +384,7 @@
 
         <li class="ev-card" data-cat="training">
           <div class="ev-tags"><span class="ev-tag">Resistance training</span></div>
-          <h3 class="ev-title"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8891239/" rel="noopener" target="_blank">Compatibility of concurrent aerobic and strength training for muscle size and function (meta-analysis)</a></h3>
+          <h3 class="ev-title"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8891239/" rel="noopener" target="_blank">Compatibility of concurrent aerobic and strength training for skeletal muscle size and function (meta-analysis)</a></h3>
           <p class="ev-meta">Schumann M, et al. Sports Medicine, 2022.</p>
           <p class="ev-note">You can combine cardio and lifting without cancelling out muscle gains, if you set it up sensibly.</p>
         </li>
@@ -416,7 +412,7 @@
 
         <li class="ev-card" data-cat="maintenance">
           <div class="ev-tags"><span class="ev-tag">Weight regain &amp; maintenance</span></div>
-          <h3 class="ev-title"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12948759/" rel="noopener" target="_blank">Trends in 1-year persistence and adherence among initiators of weight-loss-indicated GLP-1 receptor agonists</a></h3>
+          <h3 class="ev-title"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12948759/" rel="noopener" target="_blank">Trends in 1-year persistence and adherence among initiators of high-potency, weight loss-indicated glucagon-like peptide 1 receptor agonists</a></h3>
           <p class="ev-meta">2024.</p>
           <p class="ev-note">Shows how many people stop these drugs within the first year, which makes planning for the stop essential.</p>
         </li>
@@ -451,7 +447,7 @@
 
         <li class="ev-card" data-cat="safety">
           <div class="ev-tags"><span class="ev-tag">Side effects &amp; safety</span></div>
-          <h3 class="ev-title"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10054094/" rel="noopener" target="_blank">Creatine supplementation and kidney function: a narrative review</a></h3>
+          <h3 class="ev-title"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10054094/" rel="noopener" target="_blank">Is it time for a requiem for creatine supplementation-induced kidney failure? A narrative review</a></h3>
           <p class="ev-meta">Longobardi I, et al. Nutrients, 2023.</p>
           <p class="ev-note">Controlled trials show no harm to kidney function in healthy people. Creatine raises the creatinine marker without changing the kidney.</p>
         </li>
@@ -523,7 +519,7 @@
           <div class="ev-tags"><span class="ev-tag">Methods</span></div>
           <h3 class="ev-title"><a href="https://pubmed.ncbi.nlm.nih.gov/6496691/" rel="noopener" target="_blank">Estimated lean body mass as an index for normalization of body fluid volumes in humans</a></h3>
           <p class="ev-meta">Boer P. American Journal of Physiology, 1984.</p>
-          <p class="ev-note">One of the two equations the lean body mass calculator averages to estimate lean mass from height, weight and sex.</p>
+          <p class="ev-note">A published equation for estimating lean mass from height, weight and sex.</p>
         </li>
 
         <li class="ev-card" data-cat="methods">
@@ -565,7 +561,7 @@
           <div class="ev-tags"><span class="ev-tag">Methods</span></div>
           <h3 class="ev-title"><a href="https://pubmed.ncbi.nlm.nih.gov/2305711/" rel="noopener" target="_blank">A new predictive equation for resting energy expenditure in healthy individuals</a></h3>
           <p class="ev-meta">Mifflin MD, St Jeor ST, et al. American Journal of Clinical Nutrition, 1990.</p>
-          <p class="ev-note">The Mifflin-St Jeor equation that the calculator uses for basal metabolic rate, validated as most accurate for healthy adults.</p>
+          <p class="ev-note">The Mifflin-St Jeor equation that the calculator uses for basal metabolic rate.</p>
         </li>
 
         <li class="ev-card" data-cat="methods">
@@ -597,7 +593,7 @@
         <p class="k">Put the evidence to work</p>
         <h3>The complete handbook</h3>
         <p>The studies above are the foundation. The handbook turns them into a system you can follow: protein targets built for a gone appetite, home and gym training routines, and a maintenance phase for after you stop.</p>
-        <a class="btn btn-primary btn-lg" href="/#pricing">See the full handbook</a>
+        <a class="btn btn-primary btn-lg" href="/guides/">See the full handbook</a>
         <p class="cta-secondary">Only need one piece? <a href="/guides/no-gym-plan/?utm_source=evidence-block">The No-Gym Plan</a> and <a href="/guides/creatine-glp1/?utm_source=evidence-block">Creatine on a GLP-1</a> are $5 each.</p>
         <p class="cta-secondary" style="margin-top:14px;font-size:0.95rem;color:var(--ink-soft)">New research lands weekly. Follow the <a href="/research/">research roundups</a> for the studies we add as they publish.</p>
       </div>
@@ -624,17 +620,42 @@
 
 <footer>
   <div class="wrap">
-    <p class="foot-disclaimer">This library is educational and does not constitute medical advice. The studies listed are summarized in plain language for orientation, and the one-line notes are not a substitute for reading the source. Nothing here is medical or dosing advice. Consult a qualified healthcare provider before changing your nutrition, exercise, or medication program, particularly while taking a GLP-1 medication.</p>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/"><svg class="brand-logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#FFC72C"/><circle cx="16" cy="16" r="10" fill="none" stroke="#16181D" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#16181D"/></svg> Lift While You Lose</a>
+        <p>Strength training and protein for people taking a GLP-1.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h2>Do</h2>
+          <a href="/start/">Home strength sessions</a>
+          <a href="/protein-calculator/">Protein calculator</a>
+          <a href="/protein-food-calculator/">Protein in foods</a>
+          <a href="/muscle-strength-check/">Strength check</a>
+          <a href="/tools/">All calculators</a>
+        </div>
+        <div class="foot-col">
+          <h2>Read</h2>
+          <a href="/learn/">Articles</a>
+          <a href="/evidence/">Evidence library</a>
+          <a href="/research/">Weekly research</a>
+          <a href="/learn/glossary/">Glossary</a>
+          <a href="/guides/">Guides</a>
+        </div>
+        <div class="foot-col">
+          <h2>About</h2>
+          <a href="/about/">Who runs this site</a>
+          <a href="/editorial-policy/">Editorial policy</a>
+          <a href="/contact/">Contact and corrections</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+        </div>
+      </div>
+    </div>
+    <p class="foot-disclaimer">This site is for education. It is not medical advice, diagnosis or treatment, and nobody here is your clinician. Ask your prescriber before you start an exercise program or change how you eat, and never change a medication because of something you read here. The site gives no advice on getting, dosing or sourcing any medicine.</p>
     <div class="foot-legal">
-      <span>&copy; 2026 Lift While You Lose. All rights reserved.</span>
-      <span><a href="/terms/">Terms of Service</a></span>
-      <span><a href="/about/">About</a></span>
-      <span><a href="/contact/">Contact</a></span>
-      <span><a href="/editorial-policy/">Editorial policy</a></span>
-      <span><a href="/for-clinicians/">For clinicians</a></span>
-      <span><a href="/learn/glossary/">Glossary</a></span>
-      <span><a href="/privacy/">Privacy</a></span>
-      <span>Not affiliated with Novo Nordisk, Eli Lilly, or any medication manufacturer.</span>
+      <span>&copy; 2026 Purplelink LLC, publisher of Lift While You Lose.</span>
+      <span>Not affiliated with Novo Nordisk, Eli Lilly or any other medicine maker.</span>
     </div>
   </div>
 </footer>

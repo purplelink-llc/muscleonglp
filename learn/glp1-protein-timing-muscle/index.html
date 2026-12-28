@@ -26,6 +26,7 @@
 <meta name="twitter:image" content="https://liftwhileyoulose.com/assets/og/protein-timing.jpg">
 
 <link rel="icon" type="image/png" href="/assets/brand-favicon.png">
+<link rel="preload" href="/assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/motion.css">
 <script src="/motion.js" defer></script>
@@ -98,14 +99,13 @@
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="/"><img class="brand-logo" src="/assets/brand-64.png" alt="" width="32" height="32"> Lift While You Lose</a>
+    <a class="brand" href="/"><svg class="brand-logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#16181D"/><circle cx="16" cy="16" r="10" fill="none" stroke="#FFC72C" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#FFC72C"/></svg> Lift While You Lose</a>
     <nav class="nav-links" aria-label="Primary">
-      <a href="/research/">Research</a>
-      <a href="/learn/">Learn</a>
+      <a href="/start/">Start</a>
+      <a href="/protein-calculator/">Protein</a>
+      <a href="/learn/" aria-current="true">Learn</a>
+      <a href="/evidence/">Evidence</a>
       <a href="/guides/">Guides</a>
-      <a href="/tools/">Calculators</a>
-      <a href="/#evidence">The Evidence</a>
-      <a class="btn btn-primary nav-cta" href="/#pricing">The Full Handbook</a>
     </nav>
   </div>
 </header>
@@ -120,7 +120,7 @@
       <p class="article-dek">You already know roughly how much protein you need. This page is about a different question: does spreading it out, hitting a per-meal threshold, or eating close to a workout actually change how much muscle you keep, or is the daily total all that matters? Here is what the research shows, separated from the "anabolic window" folklore.</p>
       <div class="article-meta">
         <span>Updated 2026-10-28</span>
-        <span class="badge-cited"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg> Evidence-based, every claim cited</span>
+        <span class="badge-cited"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg> With linked references</span>
       </div>
     </div>
   </header>
@@ -152,7 +152,7 @@
         <p>"Protein timing" gets used loosely to mean at least three separate things, and they have different answers. First, distribution across the day: does spreading your total intake across several meals beat concentrating it into one or two. Second, the per-meal threshold: is there a minimum amount a single meal needs to supply before it meaningfully contributes to muscle protein synthesis. Third, the post-workout window: does protein specifically around a training session matter more than protein eaten at other times. Reviews of GLP-1 trial data place lean mass at anywhere from about 15 percent to 40 to 60 percent of total weight lost, which is the backdrop that makes squeezing out every reasonable advantage worth doing carefully rather than by folklore.<sup><a href="#ref-6">6</a></sup></p>
 
       <aside class="inline-capture">
-        <p><strong>Keeping muscle on a GLP-1 starts with hitting a protein target on an appetite that is gone.</strong> The Protein Playbook is the $5 guide to exactly that &mdash; your daily number, a four-meal system, a food table and three sample days, every figure cited &mdash; and it is free for your email. A short weekly digest of new research comes with it.</p>
+        <p><strong>Keeping muscle on a GLP-1 starts with hitting a protein target on an appetite that is gone.</strong> The free Protein Playbook covers that: a daily range, a four-meal system, a food table and three sample days. A short weekly digest of new research comes with it.</p>
         <form data-subscribe data-source="inline:glp1-protein-timing-muscle" class="subscribe-form" novalidate>
           <input type="email" name="email" data-email placeholder="you@example.com" aria-label="Email address" autocomplete="email" required>
           <button type="submit" class="btn btn-primary">Email me the Protein Playbook</button>
@@ -247,7 +247,7 @@
           <li id="ref-3">Mamerow MM, Mettler JA, English KL, et al. Dietary protein distribution positively influences 24-h muscle protein synthesis in healthy adults. <em>The Journal of Nutrition.</em> 2014;144(6):876-880. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4018950/">pmc.ncbi.nlm.nih.gov/articles/PMC4018950</a></li>
           <li id="ref-4">Schoenfeld BJ, Aragon AA, Krieger JW. The effect of protein timing on muscle strength and hypertrophy: a meta-analysis. <em>Journal of the International Society of Sports Nutrition.</em> 2013;10:53. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3879660/">pmc.ncbi.nlm.nih.gov/articles/PMC3879660</a></li>
           <li id="ref-5">Areta JL, Burke LM, Ross ML, et al. Timing and distribution of protein ingestion during prolonged recovery from resistance exercise alters myofibrillar protein synthesis. <em>The Journal of Physiology.</em> 2013;591(9):2319-2331. <a href="https://pubmed.ncbi.nlm.nih.gov/23459753/">pubmed.ncbi.nlm.nih.gov/23459753</a></li>
-          <li id="ref-6">Neeland IJ, et al. Changes in lean body mass with established and emerging GLP-1-based therapies and mitigation strategies. <em>Diabetes, Obesity &amp; Metabolism.</em> 2024. <a href="https://doi.org/10.1111/dom.15728">doi.org/10.1111/dom.15728</a></li>
+          <li id="ref-6">Neeland IJ, et al. Changes in lean body mass with glucagon-like peptide-1-based therapies and mitigation strategies. <em>Diabetes, Obesity &amp; Metabolism.</em> 2024. <a href="https://doi.org/10.1111/dom.15728">doi.org/10.1111/dom.15728</a></li>
         </ol>
       </div>
     </div>
@@ -257,17 +257,42 @@
 
 <footer>
   <div class="wrap">
-    <p class="foot-disclaimer">This article is educational and does not constitute medical advice. It gives no medical, dosing or sourcing advice. GLP-1 medications are prescription drugs; decisions about them belong to you and your clinician. Consult a qualified healthcare provider before beginning any exercise or nutrition program, particularly while taking a GLP-1 medication.</p>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="/"><svg class="brand-logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#FFC72C"/><circle cx="16" cy="16" r="10" fill="none" stroke="#16181D" stroke-width="3"/><circle cx="16" cy="16" r="3.5" fill="#16181D"/></svg> Lift While You Lose</a>
+        <p>Strength training and protein for people taking a GLP-1.</p>
+      </div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h2>Do</h2>
+          <a href="/start/">Home strength sessions</a>
+          <a href="/protein-calculator/">Protein calculator</a>
+          <a href="/protein-food-calculator/">Protein in foods</a>
+          <a href="/muscle-strength-check/">Strength check</a>
+          <a href="/tools/">All calculators</a>
+        </div>
+        <div class="foot-col">
+          <h2>Read</h2>
+          <a href="/learn/">Articles</a>
+          <a href="/evidence/">Evidence library</a>
+          <a href="/research/">Weekly research</a>
+          <a href="/learn/glossary/">Glossary</a>
+          <a href="/guides/">Guides</a>
+        </div>
+        <div class="foot-col">
+          <h2>About</h2>
+          <a href="/about/">Who runs this site</a>
+          <a href="/editorial-policy/">Editorial policy</a>
+          <a href="/contact/">Contact and corrections</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+        </div>
+      </div>
+    </div>
+    <p class="foot-disclaimer">This site is for education. It is not medical advice, diagnosis or treatment, and nobody here is your clinician. Ask your prescriber before you start an exercise program or change how you eat, and never change a medication because of something you read here. The site gives no advice on getting, dosing or sourcing any medicine.</p>
     <div class="foot-legal">
-      <span>&copy; 2026 Lift While You Lose. All rights reserved.</span>
-      <span><a href="/terms/">Terms of Service</a></span>
-      <span><a href="/about/">About</a></span>
-      <span><a href="/contact/">Contact</a></span>
-      <span><a href="/editorial-policy/">Editorial policy</a></span>
-      <span><a href="/for-clinicians/">For clinicians</a></span>
-      <span><a href="/learn/glossary/">Glossary</a></span>
-      <span><a href="/privacy/">Privacy</a></span>
-      <span>Not affiliated with Novo Nordisk, Eli Lilly, or any medication manufacturer.</span>
+      <span>&copy; 2026 Purplelink LLC, publisher of Lift While You Lose.</span>
+      <span>Not affiliated with Novo Nordisk, Eli Lilly or any other medicine maker.</span>
     </div>
   </div>
 </footer>
