@@ -13,6 +13,16 @@
   ],
   "glp1-off-ramp-older-adults": [
     {
+      "date": "2026-12-28",
+      "title": "Oral GLP-1 Receptor Agonists in Older Adults: Navigating Polypharmacy, Frailty and Real-World Use.",
+      "venue": "Drugs & aging",
+      "is_preprint": false,
+      "pub_date": "2026-12-23",
+      "url": "https://doi.org/10.1007/s40266-026-01359-w",
+      "summary": "A critical narrative review of oral GLP-1 receptor agonists in adults aged 65 and older, covering oral semaglutide and the small-molecule agonist orforglipron. The authors note that evidence on lean mass is derived mainly from injectable GLP-1 receptor agonists and dual-incretin therapies, and that direct data on oral agents, muscle strength, physical performance, and disability remain limited. Use in frail, cognitively impaired, or malnourished older adults is flagged as requiring greater caution and prospective study.",
+      "why": "The paper identifies a specific evidence gap for lean mass, muscle strength, and physical performance with oral GLP-1 agents in older adults, a population at elevated baseline risk for sarcopenia."
+    },
+    {
       "date": "2026-12-21",
       "title": "Clinical utility of the SARC-F questionnaire for assessing sarcopenic obesity in community-dwelling older adults with diabetes and obesity.",
       "venue": "Journal article",
@@ -51,19 +61,19 @@
       "url": "https://doi.org/10.64898/2026.11.11.766063",
       "summary": "This preprint mouse study treated 21-month-old obese C57BL/6J mice with semaglutide for 3 weeks and assessed skeletal muscle mass and strength. Semaglutide induced dose-dependent weight loss in both sexes. Lean-mass loss was substantially greater in females (8.6\u20138.3%) than males (2.3\u20136.6%), and female mice showed up to 14.2% reduction in quadriceps mass at the higher dose. Muscle force-generating capacity was not compromised in females but was reduced by 19.2% in males at the higher dose. The authors note this contrasts with findings in young mice and highlight age as a potentially important modifier. As a preprint animal study, findings require confirmation in humans.",
       "why": "Provides preclinical evidence that aging may amplify semaglutide-induced skeletal muscle loss and functional impairment, with notable sex differences, raising questions about risk in older adults on GLP-1 therapy."
-    },
-    {
-      "date": "2026-11-09",
-      "title": "Falls, fractures, lean mass and age with GLP-1receptor agonists and tirzepatide: meta-analysis of 162 placebo-controlled trials andage-subgroup data for adults aged 75 years orolder",
-      "venue": "Preprint",
-      "is_preprint": true,
-      "pub_date": "2026-11-04",
-      "url": "https://doi.org/10.21203/rs.3.rs-11601462/v1",
-      "summary": "This preprint meta-analysis of 162 placebo-controlled trials (over 83,000 participants on GLP-1 RAs or tirzepatide) found that serious falls, any serious fracture, and hip/femur fracture were not increased overall, and meta-regression found no association between trial mean age and fall or fracture risk. However, within the large SELECT trial, fracture risk rose with age: at 75 years or older, hip and pelvis fractures occurred in 17 of 703 treated participants versus 4 of 663 on placebo. Lean mass fell by a mean of 2.76 kg more than placebo across 9 DXA trials, and by 4.12 kg in semaglutide or tirzepatide trials specifically. Six-minute walk distance improved by a mean of 15.2 m. Notably, no placebo-controlled trial reported grip strength, gait speed, or the Short Physical Performance Battery. This is a preprint.",
-      "why": "This is the largest systematic synthesis to date of falls, fractures, and lean-mass loss with GLP-1 RAs and tirzepatide, and the age-stratified fracture signal in SELECT at 75+ years is a clinically important finding that has not previously been quantified at this scale."
     }
   ],
   "ozempic-muscle-loss": [
+    {
+      "date": "2026-12-28",
+      "title": "Evolving landscape of obesity pharmacotherapy: from traditional agents to next-generation incretin therapies-a narrative review.",
+      "venue": "Journal of Yeungnam medical science",
+      "is_preprint": false,
+      "pub_date": "2026-12-28",
+      "url": "https://doi.org/10.12701/jyms.2027.44.4",
+      "summary": "A narrative review of anti-obesity pharmacotherapy from older agents through current incretin-based therapies. It notes that the increasing use of GLP-1 receptor agonist-based therapies has drawn greater attention to their safety profiles, explicitly flagging potential effects on lean mass and sarcopenia as concerns that should be interpreted in the context of preclinical and clinical trial evidence and post-marketing surveillance. Semaglutide and tirzepatide are highlighted for producing greater mean weight loss and demonstrating cardiovascular benefits.",
+      "why": "The review explicitly identifies lean mass loss and sarcopenia as safety signals warranting ongoing scrutiny with GLP-1-based obesity pharmacotherapy."
+    },
     {
       "date": "2026-12-07",
       "title": "Sarcopenic obesity and incretin-based therapies: Interpreting lean-mass loss during pharmacological weight loss.",
@@ -103,16 +113,6 @@
       "url": "https://doi.org/10.1016/S0140-6736(26)01953-7",
       "summary": "The COURAGE phase 2 RCT (975 participants with obesity, BMI \u226530) tested antibodies blocking myostatin (trevogrumab) and activin A (garetosmab) added to semaglutide 2.4 mg weekly for 26 weeks (Part A) or 52 weeks (Part B). In Part A, the semaglutide-plus-placebo group lost 6.6% of lean mass; trevogrumab at both doses attenuated this loss, with an estimated treatment difference of +3.1% (95% CI 1.9 to [truncated]) versus placebo. The combination of trevogrumab and garetosmab was also evaluated. This is a phase 2 trial; full efficacy and safety data are pending.",
       "why": "This is the first large phase 2 RCT to quantify semaglutide-induced lean-mass loss and demonstrate that pharmacological blockade of negative muscle regulators can meaningfully attenuate it."
-    },
-    {
-      "date": "2026-11-09",
-      "title": "GLP-1 and GIP receptor agonism does not directly drive skeletal muscle atrophy or impair myogenesis in primary human myotubes.",
-      "venue": "GeroScience",
-      "is_preprint": false,
-      "pub_date": "2026-11-04",
-      "url": "https://doi.org/10.1007/s11357-026-02625-w",
-      "summary": "This cell study used primary human myotubes isolated from older adults with obesity to test whether semaglutide or GIP peptide directly causes muscle atrophy. Neither drug altered atrophy-related gene expression, the muscle cell secretome, myotube thickness, or differentiation. Semaglutide modestly reduced glycolytic ATP production and lactate secretion, but mitochondrial parameters were unaffected; GIP actually increased myotube thickness after 8 days. The authors conclude that the lean-mass loss seen clinically with these drugs is likely an indirect consequence of caloric restriction and reduced mechanical loading rather than a direct pharmacological effect on muscle.",
-      "why": "This is the first primary human myotube study to directly test whether semaglutide or GIP cause muscle atrophy, and its finding that the mechanism appears indirect has important implications for whether behavioral countermeasures like resistance training and adequate protein intake could offset lean-mass loss."
     }
   ],
   "glp1-muscle-loss-statistics": [
@@ -429,6 +429,18 @@
       "url": "https://doi.org/10.1038/s41366-026-02306-w",
       "summary": "This systematic review and meta-analysis (15 studies, 9 in the meta-analysis) found that GLP-1-based therapies are associated with a modest but statistically significant reduction in resting metabolic rate of roughly 80\u201383 kcal/day compared with control. Changes in body weight, fat mass, and fat-free mass each explained 43\u201364% of the RMR decline in meta-regression, though no single factor remained significant after removing the most influential trial. The authors conclude the RMR drop largely tracks concurrent body-composition loss rather than a drug-specific effect, and note that whether preserving lean mass attenuates this decline requires dedicated trials. Certainty of evidence was rated very low.",
       "why": "A reduction in resting metabolic rate tied to fat-free mass loss during GLP-1 therapy is a concrete mechanism by which muscle loss could impair long-term weight maintenance."
+    }
+  ],
+  "glp1-bone-density-fracture-risk": [
+    {
+      "date": "2026-12-28",
+      "title": "Net skeletal effects of GLP-1-based therapy: Direct action, indirect pathways and clinical context.",
+      "venue": "Metabolism: clinical and experimental",
+      "is_preprint": false,
+      "pub_date": "2026-12-26",
+      "url": "https://doi.org/10.1016/j.metabol.2026.156910",
+      "summary": "A mechanistic and clinical review assessing the net skeletal effects of GLP-1-based therapies, distinguishing direct bone-cell receptor action from systemic and weight-loss-mediated pathways. The authors note that functional GLP-1 receptors in mature human bone cells remain insufficiently demonstrated, and that clinical trials report variable bone-turnover and bone-density changes depending on population, weight loss, and exercise. Combination trials report less lean-mass loss without consistent preservation of bone density or improvement in strength, and fracture analyses remain inconsistent.",
+      "why": "The paper directly addresses lean mass loss, bone density, and muscle strength as distinct outcomes during GLP-1 therapy, highlighting that current evidence does not establish uniform skeletal protection and that muscle function and fractures require separate assessment."
     }
   ]
 }
