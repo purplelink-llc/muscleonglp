@@ -94,7 +94,8 @@ export default async function handler(request) {
     until,
     note:
       "Counts only. Self-selected, self-reported sample. Do not publish until n is " +
-      "large enough to describe honestly, and always publish the limitations with it.",
+      "large enough to describe honestly, and always publish the limitations with it. " +
+      "The privacy page promises no group under five, and none that can be worked out from the others.",
     results,
     crosstabs,
   });
