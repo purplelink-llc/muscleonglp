@@ -39,7 +39,7 @@
         html += "<div class='stats-card'><span class='n'>" + (t.checkoutClicks || 0) + "</span><span>checkout clicks</span></div>";
         html += "<div class='stats-card'><span class='n'>" + (t.checkoutConfirms || 0) + "</span><span>went to payment</span></div>";
         html += "<div class='stats-card'><span class='n'>" + (t.affiliateClicks || 0) + "</span><span>Amazon clicks</span></div>";
-        html += "<div class='stats-card'><span class='n'>" + (t.calcRuns || 0) + "</span><span>calculator runs</span></div>";
+        html += "<div class='stats-card'><span class='n'>" + (t.calcRuns || 0) + "</span><span>calculators started</span></div>";
         html += "<div class='stats-card'><span class='n'>" + (t.calcShares || 0) + "</span><span>result links copied</span></div>";
         html += "<div class='stats-card'><span class='n'>" + (t.calcPrints || 0) + "</span><span>results printed</span></div>";
         html += "<div class='stats-card'><span class='n'>" + (t.calcEmails || 0) + "</span><span>results emailed to self</span></div>";
@@ -49,7 +49,7 @@
           var v = d.byDay[day];
           return [day, v.pageviews, v.uniques, v.subscribes, v.checkoutClicks, v.checkoutConfirms || 0, v.calcRuns || 0];
         });
-        html += table("Day by day", byDay, ["Day", "Views", "Visitors", "Signups", "Checkout clicks", "To payment", "Calculator runs"]);
+        html += table("Day by day", byDay, ["Day", "Views", "Visits", "Signups", "Checkout clicks", "To payment", "Calculator runs"]);
         html += table("Most-viewed pages", (d.topPaths || []).map(function (x) { return [x.key, x.count]; }), ["Page", "Views"]);
         html += table("Where visitors came from", (d.topReferrers || []).map(function (x) { return [x.key, x.count]; }), ["Site", "Views"]);
         html += table("Campaign tags", (d.topUtm || []).map(function (x) { return [x.key, x.count]; }), ["utm_source", "Views"]);
@@ -59,7 +59,9 @@
         html += table("Amazon clicks by page", (d.affiliateByPath || []).map(function (x) { return [x.key, x.count]; }), ["Page", "Clicks"]);
         html += table("Signups by page", (d.subscribeBySource || []).map(function (x) { return [x.key, x.count]; }), ["Page", "Signups"]);
         html += table("Result links copied", (d.shareByTool || []).map(function (x) { return [x.key, x.count]; }), ["Calculator", "Copies"]);
-        html += table("Calculator runs", (d.calcByTool || []).map(function (x) { return [x.key, x.count]; }), ["Calculator", "Runs"]);
+        html += table("Calculators started", (d.calcByTool || []).map(function (x) { return [x.key, x.count]; }), ["Calculator", "Starts"]);
+        html += table("Region", (d.byRegion || []).map(function (x) { return [x.key, x.count]; }), ["Region", "Views"]);
+        html += table("Weekly totals, last nine weeks or more", Object.entries(d.weeklyReport || {}), ["What", "Count"]);
         html += "<p class='guarantee' style='text-align:left;margin-top:24px'>Updated " + esc(d.generatedAt || "") + "</p>";
         out.innerHTML = html;
       })
