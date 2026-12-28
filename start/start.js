@@ -2,7 +2,7 @@
 (function () {
   var S = window.LWYL, $ = function (id) { return document.getElementById(id); };
   if (!S || !$("session")) return;
-  var type = "full", started = false;
+  var type = "full", started = false, ended = false;
   var moves = Array.prototype.slice.call(document.querySelectorAll(".move"));
   function track(t, m) { if (window.mogTrack) window.mogTrack(t, m); }
   function today() { var d = new Date(); return new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10); }
@@ -38,8 +38,13 @@
     this.setAttribute("aria-pressed", this.getAttribute("aria-pressed") === "true" ? "false" : "true");
     if (!started) { started = true; track("session_start", type); }
   }
+  // The furthest move with a set ticked, 1 to 5. Only this number is sent, never which sets or how many.
+  function far() { return moves.reduce(function (n, m, i) { return m.querySelector('[aria-pressed="true"]') ? i + 1 : n; }, 0); }
+  function leave() { if (started && !ended && far()) { ended = true; track("session_leave", type + "|" + far()); } }
+  window.addEventListener("pagehide", leave);
+
   function choose(t) {
-    type = t; started = false; $("session").hidden = false; $("done").hidden = true; $("resting").hidden = true; paint();
+    leave(); type = t; started = ended = false; $("session").hidden = false; $("done").hidden = true; $("resting").hidden = true; paint();
     $("session-h").focus(); $("session-h").scrollIntoView();
   }
 
@@ -78,9 +83,14 @@
     vis.forEach(function (m) { n += m.querySelectorAll('[aria-pressed="true"]').length; });
     if (!n) { $("finish-note").textContent = "Tap at least one set you finished, then press this again."; return; }
     var d = S.load(), first = d.sessions[0], day = today();
-    // Aggregate counts only: how many finished, and how many came back on another day.
-    var back = first && first.d !== day ? (days(first.d, day) <= 14 ? "back-14" : "back-later") : first ? "same-day" : "first";
-    d.sessions.push({ d: day, t: type }); S.save(d); track("session_finish", type + "|" + back);
+    // For the weekly totals: "first" for the first finish in this browser, "back-14" once, for the first return on another
+    // day within 14 days, with how many calendar weeks ago the first one was (0 to 2). Every later one says "again".
+    function week(x) { return Math.floor((Date.parse(x) / 864e5 + 3) / 7); }
+    var before = d.sessions.some(function (s) { return first && s.d !== first.d; });
+    var back = !first ? "first" : first.d === day ? "same-day" : before ? "again" : days(first.d, day) <= 14 ? "back-14" : "back-later";
+    var ago = first ? week(day) - week(first.d) : 0;
+    ended = true;
+    d.sessions.push({ d: day, t: type }); S.save(d); track("session_finish", [type, back, ago, far()].join("|"));
     $("session").hidden = true; $("done").hidden = false; refresh(true); $("done-h").focus(); $("done").scrollIntoView();
   });
 

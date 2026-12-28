@@ -58,6 +58,8 @@ FOOT = f'''<footer>
           <a href="/editorial-policy/">Editorial policy</a>
           <a href="/contact/">Contact and corrections</a>
           <a href="/privacy/">Privacy</a>
+          <a href="/privacy/#count">Do not count my visits</a>
+          <a href="/consumer-health-data/">Consumer health data</a>
           <a href="/terms/">Terms</a>
         </div>
       </div>

@@ -44,7 +44,7 @@
         <h2>Before you start</h2>
         <ul>
           <li><strong>It is completely anonymous.</strong> We do not ask for your name or email, and there is nowhere to type free text, so you cannot accidentally send us anything identifying.</li>
-          <li><strong>We do not store your IP address.</strong> We keep only a one-way daily hash of it, purely so one person cannot submit fifty times. It cannot be reversed or linked across days.</li>
+          <li><strong>We do not store your IP address.</strong> To stop one person submitting fifty times, we keep a scrambled form of it for up to two days, made with a secret key and kept apart from your answers.</li>
           <li><strong>Nothing here is medical advice</strong>, and no answer you give changes anything about your care. If a question does not apply, skip it.</li>
           <li><strong>We will publish the aggregate</strong>, including the results that do not flatter us, with the sample size, the dates, and the limitations stated plainly.</li>
         </ul>
@@ -119,6 +119,9 @@
 
           <p class="sv-hp" aria-hidden="true"><label>Leave this field empty<input type="text" name="hp" tabindex="-1" autocomplete="off"></label></p>
 
+          <label class="sv-ok"><input type="checkbox" name="ok" value="1"> <span>I agree to Lift While You Lose collecting my answers about the medicine I take and for how long, my training and protein, whether a clinician raised muscle loss, whether I plan to stop, and any change in strength, to publish totals. A scrambled IP address limits repeat answers for up to two days.</span></label>
+          <label class="sv-ok"><input type="checkbox" name="share" value="1"> <span>I agree to Lift While You Lose storing my answers and that scrambled IP address with its host, Netlify.</span></label>
+          <p class="sv-note">You can change your mind until you submit. After that we may be unable to tell which answers are yours. To withdraw your consent for the future, email <a href="mailto:ben@purplelink.llc">ben@purplelink.llc</a>. See the <a href="/consumer-health-data/">consumer health data policy</a>.</p>
           <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;margin-top:8px">Submit my answers</button>
           <p class="subscribe-status" id="sv-status" role="status" aria-live="polite" style="margin-top:12px"></p>
         </div>
@@ -167,6 +170,8 @@
           <a href="/editorial-policy/">Editorial policy</a>
           <a href="/contact/">Contact and corrections</a>
           <a href="/privacy/">Privacy</a>
+          <a href="/privacy/#count">Do not count my visits</a>
+          <a href="/consumer-health-data/">Consumer health data</a>
           <a href="/terms/">Terms</a>
         </div>
       </div>

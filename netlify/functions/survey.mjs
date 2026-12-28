@@ -15,16 +15,16 @@
  *     free-text input anywhere, so a respondent cannot type a name, a dose, or
  *     a medical detail even if they want to.
  *   - No email, no name, no PII is collected. Nothing here identifies a person.
- *   - The raw IP is never stored. As in track.mjs we keep only a daily-salted,
- *     truncated SHA-256 of it, used to limit one response per person per day
- *     and for nothing else. It cannot be reversed or linked across days.
+ *   - The answers are stored with the day and nothing else. To stop flooding, a
+ *     counter keyed by an HMAC of the address (the key is a server secret) is
+ *     kept apart from the answers and deleted the next day (prune.mjs).
  *
  * Hardening mirrors subscribe.mjs: POST-only, per-IP daily rate limit via
  * Netlify Blobs, a honeypot field, a bot user-agent check, and a hard cap on
  * body size. Reading the results is gated separately (survey-results.mjs).
  */
 
-import { createHash, randomUUID } from "node:crypto";
+import { createHmac, randomUUID } from "node:crypto";
 import { getStore } from "@netlify/blobs";
 
 const BOT_RE = /bot|spider|crawl|slurp|bingpreview|headless|lighthouse|preview|facebookexternalhit|embedly/i;
@@ -53,8 +53,10 @@ function json(status, body) {
 }
 
 async function rateLimited(clientIp) {
+  const secret = Netlify.env.get("MAGNET_SIGNING_SECRET");
+  if (!secret) return false;
   const day = new Date().toISOString().slice(0, 10);
-  const digest = createHash("sha256").update(clientIp).digest("hex").slice(0, 16);
+  const digest = createHmac("sha256", secret).update(`survey|${day}|${clientIp}`).digest("hex").slice(0, 16);
   const key = `rl:survey:${day}:${digest}`;
   const store = getStore("rate-limits");
   const raw = await store.get(key);
@@ -82,6 +84,9 @@ export default async function handler(request) {
 
   // Honeypot: a real person never fills a field they cannot see.
   if (b.hp) return json(200, { ok: true });
+
+  // Health answers need a clear yes first (the two tick boxes above the button).
+  if (b.ok !== "1" || b.share !== "1") return json(400, { error: "no_consent", detail: "Please tick both boxes to agree before submitting." });
 
   // Validate strictly. Anything not on the allowlist is rejected outright
   // rather than coerced, so the stored data needs no cleaning later.
@@ -113,14 +118,12 @@ export default async function handler(request) {
     // A rate-limit backend hiccup should not block a legitimate response.
   }
 
+  // The answers and the day, and nothing that points to a person or a moment: no address, hash, time or time-ordered key.
   const day = new Date().toISOString().slice(0, 10);
-  // Same construction as track.mjs: daily-salted, truncated, irreversible.
-  const vid = createHash("sha256").update(`${day}|mog-survey|${ip}`).digest("hex").slice(0, 16);
-
-  const record = { ...answers, vid, day, ts: Date.now() };
+  const record = { ...answers, day };
 
   try {
-    await getStore("survey").setJSON(`resp/${day}/${Date.now()}-${randomUUID().slice(0, 8)}`, record);
+    await getStore("survey").setJSON(`resp/${day}/${randomUUID()}`, record);
   } catch (_) {
     return json(500, { error: "store_failed", detail: "We could not record that. Please try again shortly." });
   }

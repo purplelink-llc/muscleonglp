@@ -430,6 +430,13 @@ img { max-width: 100%; display: block; }
 .legal h2 { font-size: 1.4rem; margin: 38px 0 10px; color: var(--ink); }
 .legal p { color: var(--ink-soft); margin-bottom: 14px; max-width: 72ch; }
 .legal strong { color: var(--ink); }
+.legal h3 { font-size: 1.15rem; margin: 26px 0 8px; color: var(--ink); }
+.legal ul { margin: 0 0 18px; padding-left: 1.3em; }
+.sv-ok { display: flex; gap: 10px; align-items: flex-start; margin: 18px 0 4px; }
+.sv-note { margin: 12px 0 4px; font-size: 1rem; }
+.sv-note a { text-decoration: underline; }
+.sv-ok input { flex: 0 0 auto; width: 22px; height: 22px; margin-top: 3px; }
+.legal li { color: var(--ink-soft); margin-bottom: 8px; max-width: 70ch; }
 .legal-meta { font-size: 1.0625rem; color: var(--ink-soft); }
 .legal-callout { margin: 26px 0 8px; padding: 20px 24px; background: var(--accent-light); border-radius: 0; }
 .legal-callout p { margin: 0; color: var(--ink); }

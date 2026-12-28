@@ -8,6 +8,10 @@
  * top referrers, UTM sources, and conversion events (subscribe, checkout_click)
  * broken down by product/meta. The /stats/ dashboard page renders this.
  *
+ * Since 2026-12-29 no record carries a visitor code. "uniques" is now visits: page views that arrived from outside the
+ * site (entry). Older records keep the old meaning until they pass 90 days. Calculators, home sessions and page use are
+ * weekly totals (lib/counts.mjs), returned as `weekly`; for the day table a week's calculator starts sit on its Monday.
+ *
  * Gated by STATS_TOKEN (set it on the Netlify site). Without a matching token
  * the endpoint 401s, so the data is not public.
  *
@@ -17,6 +21,7 @@
  */
 
 import { getStore } from "@netlify/blobs";
+import { STORE, clean, mondayOf, report, weekOf } from "./lib/counts.mjs";
 
 function json(status, body) {
   return new Response(JSON.stringify(body), {
@@ -54,6 +59,14 @@ export default async function handler(request) {
     return json(401, { error: "unauthorized" });
   }
 
+  // ?weekly=1: every weekly total we still hold and nothing else, for the return-rate model.
+  if (url.searchParams.get("weekly")) {
+    const store = getStore(STORE), weekly = {};
+    const { blobs } = await store.list({ prefix: "w/" });
+    await Promise.all(blobs.map(async (x) => { weekly[x.key.slice(2)] = clean(await store.get(x.key, { type: "json" })); }));
+    return json(200, { weekly });
+  }
+
   let days = parseInt(url.searchParams.get("days") || "14", 10);
   if (!Number.isFinite(days) || days < 1) days = 14;
   if (days > 90) days = 90;
@@ -72,6 +85,7 @@ export default async function handler(request) {
     calcByTool: {},
     shareByTool: {},
     sessions: {},
+    byRegion: {},
     byDay: {},          // day -> { pageviews, uniques, subscribes, checkoutClicks, checkoutConfirms, calcRuns }
   };
   const uniquesPerDay = {}; // day -> Set(vid)
@@ -102,6 +116,8 @@ export default async function handler(request) {
       if (rec.type === "pageview") {
         summary.totals.pageviews++;
         summary.byDay[day].pageviews++;
+        if (rec.entry) summary.byDay[day].uniques++;
+        bump(summary.byRegion, rec.region);
         bump(summary.byPath, rec.path);
         if (rec.refHost) bump(summary.byReferrer, rec.refHost);
         if (rec.utm) bump(summary.byUtm, rec.utm);
@@ -153,10 +169,36 @@ export default async function handler(request) {
         summary.totals.calcEmails++;
       }
     }
-    summary.byDay[day].uniques = uniquesPerDay[day].size;
+    summary.byDay[day].uniques += uniquesPerDay[day].size;
   }
 
+  // Weekly totals, newest first: every week that overlaps the range, and never fewer than the last nine, which the
+  // return rate needs.
+  const weekly = {}, first = new Date(now - (days - 1) * 86400000).toISOString().slice(0, 10);
+  try {
+    const store = getStore(STORE);
+    for (let i = 0; i < Math.max(9, Math.ceil(days / 7) + 1); i++) {
+      const week = weekOf(new Date(now), i), rec = clean(await store.get(`w/${week}`, { type: "json" })), monday = mondayOf(week);
+      if (Object.keys(rec).length) weekly[week] = rec;
+      if (monday < first) continue;
+      for (const [k, v] of Object.entries(rec)) {
+        const m = /^calc\.(start\.|share$|print$|email$)(.*)$/.exec(k);
+        if (!m) continue;
+        if (m[1] === "share") summary.totals.calcShares += v;
+        else if (m[1] === "print") summary.totals.calcPrints += v;
+        else if (m[1] === "email") summary.totals.calcEmails += v;
+        else {
+          summary.totals.calcRuns += v; bump(summary.calcByTool, m[2], v);
+          (summary.byDay[monday] ||= { pageviews: 0, uniques: 0, subscribes: 0, checkoutClicks: 0, checkoutConfirms: 0, affiliateClicks: 0, calcRuns: 0 }).calcRuns += v;
+        }
+      }
+    }
+  } catch (_) { /* the page views above still count */ }
+
   return json(200, {
+    weekly,
+    weeklyReport: report(weekly),
+    byRegion: topN(summary.byRegion),
     generatedAt: new Date().toISOString(),
     totals: summary.totals,
     // Full path list, not the default top-N. The dashboard derives its

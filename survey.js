@@ -50,6 +50,17 @@
       return;
     }
 
+    var need = ["ok", "share"];
+    for (var i = 0; i < need.length; i++) {
+      var box = form.querySelector('input[name="' + need[i] + '"]');
+      if (!box || !box.checked) {
+        setStatus("Please tick both boxes to agree before submitting.", true);
+        if (box) box.focus();
+        return;
+      }
+      payload[need[i]] = "1";
+    }
+
     if (btn) { btn.textContent = "Sending…"; btn.setAttribute("aria-disabled", "true"); }
     setStatus("", false);
 

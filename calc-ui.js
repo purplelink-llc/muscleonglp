@@ -147,6 +147,17 @@
       sessionStorage.setItem("lwyl-calc", JSON.stringify(o));
     } catch (e) { /* storage blocked */ }
   }
+  // Weekly totals only (analytics.js): this calculator was started, and an entry was finished with every field valid.
+  // Never a value or a result. The other calculators send "started" themselves.
+  var name = tool === "muscle-strength-check" ? "strength-check" : tool, begun = false, ran = false;
+  form.addEventListener("input", function () {
+    if (!begun && tool === "weight-loss" && window.mogTrack) window.mogTrack("calc_use", name);
+    begun = true;
+  });
+  // Leaving a field, or choosing an option. Not "change" alone: a page that rewrites a value while you type loses that event.
+  function finished() { if (begun && !ran && form.checkValidity() && window.mogTrack) { ran = true; window.mogTrack("calc_run", name); } }
+  form.addEventListener("focusout", finished);
+  form.addEventListener("change", finished);
   form.addEventListener("input", remember);
   form.addEventListener("change", remember);
 

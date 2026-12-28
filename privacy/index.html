@@ -61,51 +61,70 @@
     <p class="lead">This policy explains what Lift While You Lose collects, why, and what choices you have. Lift While You Lose is published by Purplelink LLC. Questions: <a href="mailto:ben@purplelink.llc">ben@purplelink.llc</a>.</p>
 
     <h2>1. The short version</h2>
-    <p>We do not use cookies for our own analytics, we do not sell your personal information, and we do not build advertising profiles ourselves. We collect the minimum needed to run the site, deliver what you buy, and understand roughly how many people visit. We show no ads.</p>
+    <p>We do not use cookies for our own analytics, we do not sell your personal information, and we do not build advertising profiles. We collect information to run the site, deliver purchases and the emails you ask for, prevent abuse, run a voluntary survey, and measure how our pages, calculators and home sessions are used. We show no display ads. Section 6 covers affiliate links.</p>
 
-    <h2>2. Analytics: first-party and cookieless</h2>
-    <p>We run our own analytics rather than embedding a third-party tracker. For each page view we record the page path, the type of event, the referring website's host name (the host only, never the full URL or its query string), and a <code>utm_source</code> value if one is present in the link you arrived from.</p>
-    <p>To count unique visits without identifying you, we compute a one-way SHA-256 hash of your IP address combined with a daily-rotating value. We store only that truncated hash. We do not store your raw IP address, the hash cannot be reversed, and because the value rotates every day it cannot be used to link your visits across days. We do not use cookies, local storage, or device fingerprinting for analytics.</p>
-    <p>We honour Do Not Track. If your browser sends a Do Not Track signal, no analytics event is sent or recorded.</p>
+    <h2 id="count">2. What we count</h2>
+    <p>We count visits ourselves and use no third-party tracker. These counts carry no name, visitor number, cookie, IP address or code made from one. Page views carry a broad region worked out from the address. Separate records do use a scrambled IP address: the limits on repeat forms and the order record. Sections 3, 8 and 10 describe them.</p>
+    <p><button type="button" class="btn btn-ghost" data-nocount hidden>Do not count my visits</button></p>
+    <p data-nocount-say role="status"></p>
+    <noscript><p>With JavaScript off, our counting does not run.</p></noscript>
+    <p>The button saves one marker in this browser and stops every request described in this section from then on. This page view may already have been counted when you press it. Global Privacy Control and Do Not Track do the same, and our server checks those two signals again.</p>
+    <h3>Page views</h3>
+    <p>For each page view we keep the page, the name of the site you came from (never its full address), a campaign tag if the link carried one of ours, a region (US, Europe or other), whether your browser said you came from another site, and the day. Our host works out the region from your IP address and we do not keep the address. We keep the same for a sign-up, a free download, a click on a buy button, a confirmed checkout and a click on an Amazon link, with the name of the form or product. For the survey and the strength check we keep only the page, the day and whether your browser said you came from another site. These records are deleted after 90 days.</p>
+    <h3>Weekly totals</h3>
+    <p>These are running totals. They hold no record of a single event. Some actions, such as a click on a buy button, are also recorded separately as described above. We delete the totals after about 13 months.</p>
+    <ul>
+      <li><strong>Home and guides pages:</strong> how far down the page counted visits got, how many clicks land on a header or footer link, another link, a button, the buy button or something else, how many clicks land on a picture or heading that does nothing, and how often someone clicks one spot three times quickly. On guides pages we also count how often the buy button appeared on screen, and how long it was on screen during the first look, in four bands.</li>
+      <li><strong>Articles:</strong> how far down the page counted visits got, as one total for all articles together. A total for each article could describe a single reader.</li>
+      <li><strong>Home sessions:</strong> full or short sessions started, rest choices, sessions finished or left and the furthest move reached, and whether the first finish recorded in a browser was followed by another on a different day within 14 days. Your browser works out that last answer from the record it keeps for you. The record itself is never sent.</li>
+      <li><strong>Calculators, the strength check and counts:</strong> for each tool, how many times it was started, finished, timed or printed, and how many times a count was saved, first or repeat. What you type into a calculator and what you get back stay in your browser. We also count survey submissions. Section 8 covers the answers.</li>
+    </ul>
+    <p>Our visit counts never include what you type or choose in a form, which question you opened, where on the screen you clicked, or how you used the survey, the strength check or the calculators beyond the totals above.</p>
+    <h3>A correction</h3>
+    <p>From July to 29 December 2026 each record also held a scrambled form (a hash) of the visitor's IP address, and this page said it could not be reversed. That was wrong. The method was in our public code, so anyone holding the records could have found an ordinary (IPv4) address by trying them all. We are deleting those hashes from our records on 29 December 2026. Records from before that date also hold the time of the visit until they are deleted at 90 days. The records were private, on our host Netlify, and we gave them to nobody else. We have no sign that anyone else saw them. The survey was built the same way, but it held no answers when we changed it.</p>
+    <p>Our hosting account also added Google Analytics to these pages, although this page said we used no third-party tracker. We blocked it on 28 December 2026 and then removed it. While it ran, Google received page addresses and technical details of visits, including IP addresses, and may have set cookies in your browser. You can delete them in your browser settings.</p>
 
     <h2>3. Purchases</h2>
-    <p>If you buy a guide, we process your email address and a record of your agreement to our Terms, including the time and version accepted, so that we can deliver your download and meet our legal obligations. Payment card details are collected and processed by <strong>Stripe</strong> under its own terms and privacy policy. We never see or store your full card number.</p>
+    <p>If you buy a guide, we process your email address and a record of your agreement to our Terms, including the time, the version accepted, your browser's description of itself and a scrambled form of your IP address, so that we can deliver your download and meet our legal obligations. Stripe receives your email address, the guide, the price and technical details of your visit to its payment page, including your IP address and browser. Payment card details are collected and processed by <strong>Stripe</strong> under its own terms and privacy policy. We never see or store your full card number. Someone with the order record may be able to recover an ordinary (IPv4) address from the scrambled form, so we treat it as an IP address and keep it private.</p>
 
     <h2>4. Email list</h2>
-    <p>If you join our email list or the app waitlist, we keep your email address, a general note of where you signed up and the dates you signed up and confirmed in a private store on our host, <strong>Netlify</strong>. Emails are delivered by <strong>Resend</strong>, our email delivery provider. When you sign up we send one email with your free guide and a confirmation link. You get the research digest and related updates only after you click that link. Every email includes an unsubscribe link, and you can unsubscribe at any time. When you unsubscribe we delete your address and keep only a one-way code of it, so we never email you again by mistake. We do not sell or rent our list.</p>
-    <p>If our email delivery is unavailable (for example during an outage), we keep your email address and a general note of where you signed up in a separate private store on Netlify, so you still get the free guide. Nobody else can read that store. Once delivery works again we send you the confirmation email and then delete the stored copy.</p>
+    <p>If you join our email list or the app waitlist, we keep your email address, a general note of where you signed up and the dates you signed up and confirmed in a private store on our host, <strong>Netlify</strong>. Emails are delivered by <strong>Resend</strong>, our email delivery provider. When you sign up we send one email with your free guide and a confirmation link. You get the research digest and related updates only after you click that link. Every email includes an unsubscribe link, and you can unsubscribe at any time. When you unsubscribe we take your address off the list and keep a code made from it, so that we do not email you again by mistake. If you bought a guide, the order record still holds your address. If you never confirm, your sign-up stays unconfirmed, we send you no digest, and you can ask us to delete it. We do not sell or rent our list.</p>
+    <p>If our email delivery is unavailable (for example during an outage), we keep your email address and a general note of where you signed up in a separate private store on Netlify, so you still get the free guide. The store is private. Once delivery works again we send you the confirmation email and then delete the stored copy.</p>
 
     <p>When you send the sign-up form, the page may ask <strong>Cloudflare Turnstile</strong> whether you are a person. Cloudflare then receives your IP address and technical details about your browser. We do not send it your email address. Its <a href="https://www.cloudflare.com/turnstile-privacy-policy/" target="_blank" rel="noopener">Turnstile privacy notice</a> covers what it does with them.</p>
 
     <h2>5. Cookies and advertising</h2>
-    <p>This site shows no ads and loads no advertising scripts. It did carry Google ads until 28 December 2026. Google may have set cookies in your browser then, and you can delete them in your browser settings.</p>
+    <p>This site shows no display ads and loads no advertising scripts. It did carry Google ads until 28 December 2026. Google may have set cookies in your browser then, and you can delete them in your browser settings.</p>
 
     <h2>6. Affiliate links</h2>
     <p>A small number of pages link to products on Amazon. As an Amazon Associate we earn from qualifying purchases, at no extra cost to you. If you follow such a link, Amazon may set its own cookies and will handle your data under its own privacy policy. We do not receive your Amazon account details.</p>
 
     <h2>7. Our calculators</h2>
-    <p>The figures you enter into our <a href="/tools/">calculators</a> (weight, age, medication, training habits, and similar) are processed in your browser to produce a result. We never receive the values you enter. Your browser keeps them until you close the tab, so the next calculator can open with them. The <a href="/start/">home sessions</a> page keeps your sessions and counts in your browser&rsquo;s local storage, and you can delete them there. We receive only an event that says a session was started or finished, whether it was the full or short one, and whether it was a first session or a return. We never receive your counts.</p>
+    <p>The figures you enter into our <a href="/tools/">calculators</a> (weight, age, medication, training habits, and similar) are processed in your browser to produce a result. We never receive the values you enter. Your browser keeps them for that tab, so the next calculator can open with them. The <a href="/start/">home sessions</a> page keeps your sessions and counts in your browser&rsquo;s local storage, and you can delete them there. Section 2 lists the totals we count for both. We never receive the numbers you count.</p>
 
     <h2>8. The GLP-1 muscle survey</h2>
-    <p>If you choose to take part in our survey, we record only your answers, which are fixed multiple-choice options. There is no free-text field anywhere in it, so nothing you type can reach us. We do not ask for, and do not store, your name, email address, or any other identifying detail, and survey answers are never joined to your email address if you happen to be on our list.</p>
-    <p>As with our analytics, we do not store your IP address. We keep a one-way, daily-rotating hash of it for one purpose only: to stop a single person submitting repeatedly. It cannot be reversed and cannot be linked across days. Results are published only in aggregate, with the sample size, the collection dates, and the limitations stated.</p>
+    <p>If you choose to take part in our survey, we record your answers, which are fixed multiple-choice options, and the day you submit them. It has no free-text field. We do not ask for your name or email address, and we never join survey answers to our email list or orders.</p>
+    <p>To stop one person flooding the survey, we keep a scrambled form of the IP address for up to two days, made with a secret key and kept apart from the answers. We publish nothing from fewer than five responses. Results are published only as totals, with no group smaller than five responses and none that could be worked out from the others, and with the sample size, the dates and the limits stated.</p>
 
     <h2>9. Hosting and service providers</h2>
-    <p>The site is hosted by <strong>Netlify</strong>, which processes standard server request data in order to deliver pages and to protect the service. Our analytics records are stored using Netlify's storage. Our processors are Netlify (hosting and storage), Stripe (payments), Resend (email delivery), and Cloudflare (spam check on the sign-up form).</p>
+    <p>The site is hosted by <strong>Netlify</strong>, which processes standard server request data (your IP address, browser, the page, the page you came from and the time) in order to deliver pages and to protect the service. Our analytics records are stored using Netlify's storage. Netlify sets how long its own server logs are kept. Our service providers are Netlify (hosting and storage), Stripe (payments), Resend (email delivery), and Cloudflare (spam check on the sign-up form). Stripe also uses some information for its own purposes, including fraud prevention and legal compliance.</p>
 
     <h2>10. How long we keep things</h2>
-    <p>Aggregated analytics records are retained to understand traffic trends over time and contain no directly identifying data. Order records, including the email address and the record of your acceptance of the Terms, are kept as long as needed for support, refunds, tax, and legal purposes. Email subscribers are kept until you unsubscribe.</p>
+    <p>Page-view records are deleted after 90 days and weekly totals after about 13 months. The sign-up, checkout and survey limits use a scrambled form of the IP address, which is deleted within two days. Survey answers are stored without your name, email address or IP address, and we keep them for as long as we use the results. Order records, including the email address, the separate scrambled IP address described in section 3 and the record of your acceptance of the Terms, are kept as long as needed for support, refunds, tax, and legal purposes. Your place on the email list is kept until you unsubscribe, and the code that stops further emails is kept after that.</p>
 
     <h2>11. Your choices and rights</h2>
-    <p>You can unsubscribe from emails at any time and send a Do Not Track signal from your browser to stop analytics collection entirely. Depending on where you live, you may have the right to request access to, correction of, or deletion of the personal data we hold about you. Email <a href="mailto:ben@purplelink.llc">ben@purplelink.llc</a> and we will respond. We do not sell personal information.</p>
+    <p>You can unsubscribe from emails at any time and <a href="#count">stop us counting your visits</a>. You can ask for a copy, a correction or the deletion of the personal data we hold about you, wherever you live. Email <a href="mailto:ben@purplelink.llc">ben@purplelink.llc</a> and we will respond. We do not sell personal information.</p>
 
-    <h2>12. Children</h2>
-    <p>This site is intended for adults. It is not directed at children under 13, and we do not knowingly collect personal information from them. If you believe a child has provided us with personal information, email us and we will delete it.</p>
+    <h2>12. Consumer health data</h2>
+    <p>Washington and Nevada give people rights over data that could say something about their health. Our <a href="/consumer-health-data/">consumer health data policy</a> covers it. The visit counts in section 2 hold no name, address or visitor number. We do not use them to identify anyone, and we do not combine them with order, email or survey records.</p>
 
-    <h2>13. Changes to this policy</h2>
-    <p>We may update this policy as the site changes. Material changes will be reflected here, and the practices described above apply from the date of publication.</p>
+    <h2>13. Children</h2>
+    <p>This site is intended for adults. It is not directed at anyone under 18, and we do not knowingly collect personal information from them. If you believe a child has provided us with personal information, email us and we will delete it.</p>
 
-    <h2>14. Contact</h2>
+    <h2>14. Changes to this policy</h2>
+    <p>We may update this policy as the site changes. We post material changes here, with their date, before they take effect.</p>
+
+    <h2>15. Contact</h2>
     <p>Purplelink LLC, publisher of Lift While You Lose. Email <a href="mailto:ben@purplelink.llc">ben@purplelink.llc</a>. See also our <a href="/terms/">Terms of Service</a>, <a href="/editorial-policy/">editorial policy</a>, and <a href="/contact/">contact page</a>.</p>
   </div>
 </section>
@@ -141,6 +160,8 @@
           <a href="/editorial-policy/">Editorial policy</a>
           <a href="/contact/">Contact and corrections</a>
           <a href="/privacy/">Privacy</a>
+          <a href="/privacy/#count">Do not count my visits</a>
+          <a href="/consumer-health-data/">Consumer health data</a>
           <a href="/terms/">Terms</a>
         </div>
       </div>
