@@ -140,7 +140,7 @@ test("prune deletes what the privacy page says and nothing else", async () => {
 test("a survey answer is stored with the day only, and its limit key is keyed and kept apart", async () => {
   reset();
   const r = await survey(new Request("https://x/.netlify/functions/survey", { method: "POST", headers: { "user-agent": UA, "x-nf-client-connection-ip": IP },
-    body: JSON.stringify({ med: "semaglutide", duration: "lt3", training: "never", tracks: "no", clinician: "no", stopping: "unsure", ok: "1" }) }));
+    body: JSON.stringify({ med: "semaglutide", duration: "lt3", training: "never", tracks: "no", clinician: "no", stopping: "unsure", ok: "1", share: "1" }) }));
   assert.equal(r.status, 200);
   const rec = JSON.parse([...stores.survey.values()][0]);
   assert.ok(!("vid" in rec) && !("ts" in rec) && rec.day);

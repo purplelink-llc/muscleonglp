@@ -85,8 +85,8 @@ export default async function handler(request) {
   // Honeypot: a real person never fills a field they cannot see.
   if (b.hp) return json(200, { ok: true });
 
-  // Health answers need a clear yes first (the tick box above the button).
-  if (b.ok !== "1") return json(400, { error: "no_consent", detail: "Please tick the box to agree before submitting." });
+  // Health answers need a clear yes first (the two tick boxes above the button).
+  if (b.ok !== "1" || b.share !== "1") return json(400, { error: "no_consent", detail: "Please tick both boxes to agree before submitting." });
 
   // Validate strictly. Anything not on the allowlist is rejected outright
   // rather than coerced, so the stored data needs no cleaning later.
