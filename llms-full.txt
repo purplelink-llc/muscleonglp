@@ -2503,7 +2503,7 @@ Writing a story on GLP-1 and muscle? We are happy to point you to the primary li
 
 Read together, these figures tell one story. A large share of GLP-1 weight loss is muscle rather than fat, the medication makes hitting a protective protein target harder by cutting intake, and the two levers that reverse it are a higher protein target from complete sources and resistance training. None of these numbers is a verdict on any individual; they are population findings, and body composition, kidney health, and clinician judgment all shape what is right for a given person.
 
-Want the number scaled to your own weight? The free calculator applies the protein range and projects muscle retention with versus without training. For the full protocol behind these figures, the protein guide and the exercise guide walk through the how.
+Want the protein range for your own weight? The free calculator works it out in grams per day and per meal. For the full protocol behind these figures, the protein guide and the exercise guide walk through the how.
 
 ## What newer research adds
 
@@ -4792,7 +4792,7 @@ The scale alone cannot answer this. Body weight is one number standing in for tw
 
 A structured weekly log makes this much easier to see than trying to remember from memory whether last month's lifts were heavier. Our printable Muscle-on-GLP-1 Tracker is built around exactly this: a simple weekly log for protein intake against your target, training sessions completed, a basic strength check, and the body-weight trend side by side, so a plateau in one column against continued progress or regression in another becomes visible instead of invisible.
 
-If you want your protein and calorie targets calculated from your own numbers rather than a general range, the free GLP-1 calorie, protein and macro calculator applies published equations to project what a plateau period looks like with versus without adequate protein and resistance training.
+If you want your protein and calorie targets calculated from your own numbers rather than a general range, the free GLP-1 calorie, protein and macro calculator works them out with published equations, and splits the protein across your meals.
 
 ## What to actually do at a plateau
 
