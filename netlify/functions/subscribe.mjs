@@ -33,6 +33,7 @@
 
 import { createHash } from "node:crypto";
 import { getStore } from "@netlify/blobs";
+import { limitKey } from "./lib/limit.mjs";
 import { magnetToken, magnetDownloadUrl } from "./lib/products.mjs";
 import {
   DAY_MS, STORE, TOKEN_STORE, newToken, parseRecord, isExpiredPending, removeRecord,
@@ -92,9 +93,8 @@ function jsonResponse(status, body) {
 }
 
 async function overLimit(kind, value, limit) {
-  const day = new Date().toISOString().slice(0, 10);
-  const digest = createHash("sha256").update(value).digest("hex").slice(0, 16);
-  const key = `rl:${kind}:${day}:${digest}`;
+  const key = limitKey(kind, value);
+  if (!key) return false;
   const store = getStore("rate-limits");
   const raw = await store.get(key);
   const current = raw ? parseInt(raw, 10) || 0 : 0;
