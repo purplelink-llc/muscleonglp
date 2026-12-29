@@ -39,8 +39,8 @@
  * link from the session_id, so a customer is never stranded if email fails.
  */
 
-import { createHash } from "node:crypto";
 import { getStore } from "@netlify/blobs";
+import { limitKey } from "./lib/limit.mjs";
 import { PRODUCTS, TERMS_VERSION, TOS_STORE, tosKey } from "./lib/products.mjs";
 import { checkoutAccount } from "./lib/stripe-keys.mjs";
 
@@ -66,9 +66,8 @@ const FALLBACK_ORIGIN = "https://muscleonglp.netlify.app";
 const CHECKOUT_DAILY_LIMIT = 25;
 
 async function checkoutRateLimited(clientIp) {
-  const day = new Date().toISOString().slice(0, 10); // YYYY-MM-DD (UTC)
-  const digest = createHash("sha256").update(clientIp).digest("hex").slice(0, 16);
-  const key = `rl:checkout:${day}:${digest}`;
+  const key = limitKey("checkout", clientIp);
+  if (!key) return false;
   const store = getStore("rate-limits");
   const raw = await store.get(key);
   const current = raw ? parseInt(raw, 10) || 0 : 0;
@@ -218,14 +217,13 @@ export default async function handler(request) {
   // Persist the agreement BEFORE the buyer can pay. If this write fails we
   // must not hand back the Checkout URL: download.mjs requires the record, so
   // the buyer would pay and then be unable to retrieve the file. The unused
-  // session simply expires.
+  // session simply expires. No IP address or code made from one (2026-12-29): Stripe keeps its own record of the payer.
   try {
     await getStore(TOS_STORE).setJSON(tosKey(data.id), {
       sessionId: data.id,
       product,
       termsVersion: TERMS_VERSION,
       acceptedAt: new Date().toISOString(),
-      ipHash: createHash("sha256").update(clientIp).digest("hex").slice(0, 32),
       userAgent: (request.headers.get("user-agent") || "").slice(0, 200),
     });
   } catch (err) {

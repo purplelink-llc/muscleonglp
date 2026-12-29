@@ -82,3 +82,22 @@ test("a past buyer of a retired guide still gets the file", async () => {
   assert.equal(r.status, 200);
   assert.equal(await r.text(), PRODUCTS.workbook.file);
 });
+
+test("checkout keeps no address: none in the Terms record, and a keyed limit name", async () => {
+  const { createHash } = await import("node:crypto");
+  const IP = "203.0.113.9", plain = createHash("sha256").update(IP).digest("hex").slice(0, 16);
+  stores["tos-acceptances"].clear(); stores["rate-limits"]?.clear();
+  session = { id: "cs_test_noaddress12345", url: "https://checkout.stripe.com/c/pay/y" };
+  const r = await checkout(new Request("https://liftwhileyoulose.com/.netlify/functions/checkout", {
+    method: "POST",
+    headers: { "content-type": "application/json", origin: "https://liftwhileyoulose.com", "x-nf-client-connection-ip": IP },
+    body: JSON.stringify({ product: "complete-pack", accept_terms: true }),
+  }));
+  assert.equal(r.status, 200);
+  const rec = [...stores["tos-acceptances"].values()][0];
+  assert.deepEqual(Object.keys(rec).sort(), ["acceptedAt", "product", "sessionId", "termsVersion", "userAgent"]);
+  assert.ok(!JSON.stringify(rec).includes(IP) && !JSON.stringify(rec).includes(plain));
+  const name = [...stores["rate-limits"].keys()][0];
+  assert.match(name, /^rl:checkout:\d{4}-\d\d-\d\d:[0-9a-f]{16}$/);
+  assert.ok(!name.includes(plain));
+});

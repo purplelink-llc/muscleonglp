@@ -290,7 +290,7 @@ export default async function handler(request) {
     await sendEmail({
       to: OPERATOR_EMAIL,
       subject: `[Lift While You Lose] Sale: ${entry.title} to ${buyerEmail}`,
-      text: `New sale.\nProduct: ${product} (${entry.title})\nBuyer: ${buyerEmail}\nSession: ${session.id || "unknown"}\nAmount: ${session.amount_total ?? "unknown"} ${session.currency || ""}\nDownload link sent: ${link}\n\n--- Terms of Service acceptance ---\nAccepted: yes\nVersion: ${acceptance.termsVersion || TERMS_VERSION}\nAccepted at: ${acceptance.acceptedAt}\nIP (sha256, truncated): ${acceptance.ipHash}\nUser agent: ${acceptance.userAgent || "(none)"}\nTerms: ${"https://liftwhileyoulose.com/terms/"}\nCustomer email send status: ${customerResult.status}${customerResult.detail ? ` (${customerResult.detail})` : ""}`,
+      text: `New sale.\nProduct: ${product} (${entry.title})\nBuyer: ${buyerEmail}\nSession: ${session.id || "unknown"}\nAmount: ${session.amount_total ?? "unknown"} ${session.currency || ""}\nDownload link sent: ${link}\n\n--- Terms of Service acceptance ---\nAccepted: yes\nVersion: ${acceptance.termsVersion || TERMS_VERSION}\nAccepted at: ${acceptance.acceptedAt}\nUser agent: ${acceptance.userAgent || "(none)"}\nTerms: ${"https://liftwhileyoulose.com/terms/"}\nCustomer email send status: ${customerResult.status}${customerResult.detail ? ` (${customerResult.detail})` : ""}`,
       html: undefined,
     });
   } catch (_) {

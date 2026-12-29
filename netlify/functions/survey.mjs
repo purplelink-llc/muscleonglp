@@ -24,8 +24,9 @@
  * body size. Reading the results is gated separately (survey-results.mjs).
  */
 
-import { createHmac, randomUUID } from "node:crypto";
+import { randomUUID } from "node:crypto";
 import { getStore } from "@netlify/blobs";
+import { limitKey } from "./lib/limit.mjs";
 
 const BOT_RE = /bot|spider|crawl|slurp|bingpreview|headless|lighthouse|preview|facebookexternalhit|embedly/i;
 const DAILY_LIMIT = 5;      // generous for shared IPs, tight enough to stop flooding
@@ -53,11 +54,8 @@ function json(status, body) {
 }
 
 async function rateLimited(clientIp) {
-  const secret = Netlify.env.get("MAGNET_SIGNING_SECRET");
-  if (!secret) return false;
-  const day = new Date().toISOString().slice(0, 10);
-  const digest = createHmac("sha256", secret).update(`survey|${day}|${clientIp}`).digest("hex").slice(0, 16);
-  const key = `rl:survey:${day}:${digest}`;
+  const key = limitKey("survey", clientIp);
+  if (!key) return false;
   const store = getStore("rate-limits");
   const raw = await store.get(key);
   const current = raw ? parseInt(raw, 10) || 0 : 0;
